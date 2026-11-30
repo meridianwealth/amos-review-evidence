@@ -139,3 +139,11 @@ It confers **no** trading, deployment, amendment or capital authority.
 - The tool outputs are marked `DERIVED_TOOL_OUTPUT`.
 - The one serialised registry is marked `DERIVED_FROM_RELEASE_CODE`.
 - This README and the index describe the files. They are not evidence.
+
+## Reports
+
+Dated reports written in answer to the review team's questions. Each one states its own observation window and grades every item.
+
+| Report | Question | Observed |
+|---|---|---|
+| [`reports/R01_external_connections_2026-11-30.md`](reports/R01_external_connections_2026-11-30.md) | External connections requiring confirmation: Kraken, IBKR, EODHD, secondary source, infrastructure, LLM providers, backup | 2026-11-30 15:54-16:15 UTC, read-only, on the production machine |
