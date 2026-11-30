@@ -147,3 +147,4 @@ Dated reports written in answer to the review team's questions. Each one states 
 | Report | Question | Observed |
 |---|---|---|
 | [`reports/R01_external_connections_2026-11-30.md`](reports/R01_external_connections_2026-11-30.md) | External connections requiring confirmation: Kraken, IBKR, EODHD, secondary source, infrastructure, LLM providers, backup | 2026-11-30 15:54-16:15 UTC, read-only, on the production machine |
+| [`reports/R02_market_information_coverage_2026-11-30_DRAFT.md`](reports/R02_market_information_coverage_2026-11-30_DRAFT.md) | Missing or insufficiently verified market information, D01-D20 (DRAFT, verification in progress) | 2026-11-30 16:34-17:08 UTC, read-only, on the production machine |
