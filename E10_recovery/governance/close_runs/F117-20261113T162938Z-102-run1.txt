@@ -1,0 +1,11 @@
+HANDOFF CHECK F117-STAGE-CENSUS-RECEIPTS (session A2, HEAD 9c5e9394): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_cl134_salted_hash_seeds.py::test_the_real_tree_has_no_unexplained_hash_call_and_no_stale_allowance [red at HEAD and in the live tree] - AssertionError: ['scripts/mc_f21_ninth_fold.py:84 hash(msg)']
+  ok  A  addendum 1191, 9 cited commit(s) at HEAD
+  ok  L  6 line(s), each tagged
+  ok  H  report received 2026-11-13
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_cl134_salted_hash_seeds.py::test_the_real_tree_has_no_unexplained_hash_call_and_no_stale_allowance over 144 commit(s) (18 code, 126 vault)
+RED CAUSE {"candidates": [], "cluster": "F182-LIVE-DISK-UNWATCHED", "commit": "982867746158b36795a91b0de97b810c1a78741a", "evidence": "turned red by code commit 9828677461 of A5 (F182-LIVE-DISK-UNWATCHED); refined from the selected commit 2562ac3b8e over 54 unselected commits", "kind": "test", "label": "PEER", "probes": ["144:red", "144:unlinked red", "0:green", "72:red", "36:green", "54:green", "63:red", "58:green", "60:green", "61:red", "60:green", "61:red", "refine 27:green", "refine 40:red", "refine 33:red", "refine 30:red", "refine 28:red", "refine 27:green", "refine 28:red"], "red": "tests/test_cl134_salted_hash_seeds.py::test_the_real_tree_has_no_unexplained_hash_call_and_no_stale_allowance", "repo": "code", "session": "A5"}
+NOT CLOSED: F117-STAGE-CENSUS-RECEIPTS stays OPEN to A2 — finish what is listed above

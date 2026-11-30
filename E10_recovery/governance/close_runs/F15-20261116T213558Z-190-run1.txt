@@ -1,0 +1,11 @@
+HANDOFF CHECK F15-PREMIUM-AND-BUCKET-ROUTE (session A10, HEAD 6f571e7e): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_protocol_lens.py::test_k17_is_a_class_twinned_and_the_nine_reference_rows_moved_to_it [red at HEAD and in the live tree] - AssertionError: assert ['CL-14', 'CL... 'CL-44', ...] == ['CL-14', 'CL... 'CL-44', ...]; read LIVE, out of git by ruling (CL-167, CL-400): data/prospecting/bucket_odds_v1.json
+  ok  A  addendum 1264, 2 cited commit(s) at HEAD
+  ok  L  2 line(s), each tagged
+  ok  H  report received 2026-11-16
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_protocol_lens.py::test_k17_is_a_class_twinned_and_the_nine_reference_rows_moved_to_it over 210 commit(s) (129 code, 81 vault)
+RED CAUSE {"candidates": [], "cluster": "F193-GATE-MEASUREMENT-UNCALLED", "commit": "b5ca020144bd566a82ab6733d8d22dd150d1e7c5", "evidence": "turned red by code commit b5ca020144 of amos-assistant (F193-GATE-MEASUREMENT-UNCALLED)", "kind": "test", "label": "PEER", "probes": ["210:red", "210:unlinked red", "0:green", "105:green", "157:green", "183:green", "196:red", "189:red", "186:green", "187:green", "188:green", "188:green", "189:red"], "red": "tests/test_protocol_lens.py::test_k17_is_a_class_twinned_and_the_nine_reference_rows_moved_to_it", "repo": "code", "session": "amos-assistant"}
+NOT CLOSED: F15-PREMIUM-AND-BUCKET-ROUTE stays OPEN to A10 — finish what is listed above

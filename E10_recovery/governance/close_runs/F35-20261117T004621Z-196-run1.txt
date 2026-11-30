@@ -1,0 +1,128 @@
+  gate record: 41 of 79 head gate(s) read from the record for f301232f58 (41 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-zi0l5x1s\estate_copy ... 15 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export f301232f58ad -> <HOME>\AppData\Local\Temp\amos-release-inventory-zi0l5x1s\releases\r20261117-f301232 ... 12 s, 3528 files, the folder is the commit
+  gate-slot WAIT scripts/mc_f100_vault_readers.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f100_vault_readers\82e438f6f6dbd45a; slot-0 pid 44388 scripts/mc_f100_vault_readers.py (same bytes in flight) since 2026-11-17T20:33:56Z
+  gate scripts/mc_cl313_ruling_anchor.py: RED rc 1 in 66.6 s
+  gate scripts/mc_cl400_live_store_head.py: RED rc 1 in 18.3 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 122.2 s
+  gate scripts/mc_commit_route.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f105_money_path_root.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f108_environment_pins.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f10_late_inputs.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f121_agent_law.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f129_activity_feed.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl730_one_hand.py: RED rc 1 in 81.3 s
+  gate scripts/mc_f139_selector_reach.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f21_ninth_fold.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f21_ninth_fold\b6ffa130e678a132; slot-0 pid 44388 scripts/mc_f21_ninth_fold.py (same bytes in flight) since 2026-11-17T21:02:31Z
+  gate scripts/mc_f21_governance_tooling.py: RED rc 1 in 84.6 s
+  gate scripts/mc_f51_register_order_eol.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f52_executor_writes.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f54_opportunity_stage.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f55_order_admission.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 8.9 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.5 s
+  gate scripts/mc_f21_ninth_fold.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_fault_intake.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_fix_loop_detector.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_git_promotion.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_git_promotion\9617601393da7535; slot-0 pid 44388 scripts/mc_git_promotion.py (same bytes in flight) since 2026-11-17T21:08:10Z
+  gate scripts/mc_git_promotion.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_governance_interval.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_health_visibility.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_live_dispatcher.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_orchestration.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_orchestration\dc0896f2353404c6; slot-0 pid 44388 scripts/mc_orchestration.py (same bytes in flight) since 2026-11-17T21:12:12Z
+  gate scripts/mc_orchestration.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.5 s
+  gate scripts/mc_rulings_queue.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f100_vault_readers.py (same bytes in flight): 960 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f100_vault_readers\82e438f6f6dbd45a; slot-0 pid 44388 scripts/mc_f100_vault_readers.py (same bytes in flight) since 2026-11-17T20:33:56Z
+  gate-slot WAIT scripts/mc_s28f_tree_binding.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_s28f_tree_binding\7e8e073c5bc8d32b; slot-0 pid 44388 scripts/mc_s28f_tree_binding.py (same bytes in flight) since 2026-11-17T21:14:52Z
+  gate scripts/mc_s28f_tree_binding.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_s28f_worktree_tool.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_s28f_worktree_tool\ef95461653925ed5; slot-0 pid 44388 scripts/mc_s28f_worktree_tool.py (same bytes in flight) since 2026-11-17T21:16:32Z
+  gate scripts/mc_cl242_sitting_reach.py: RED rc 1 in 1203.0 s
+  gate scripts/mc_f109_adopt_authority.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f21_commit_route.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f91_session_accountability.py: TIMEOUT rc None in 900.8 s
+  gate-slot WAIT scripts/mc_f46_register_shape.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f46_register_shape\2f7cbe86a2bbf3b7; slot-0 pid 44388 scripts/mc_f46_register_shape.py (same bytes in flight) since 2026-11-17T21:11:50Z
+  gate scripts/mc_s28f_worktree_tool.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f100_vault_readers.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f56_done_credit.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f56_done_credit\4badbcc410ce931b; slot-0 pid 44388 scripts/mc_f56_done_credit.py (same bytes in flight) since 2026-11-17T21:21:25Z
+  gate scripts/mc_f46_register_shape.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f56_done_credit.py: GREEN read from the record (same bytes ran meanwhile)
+  base: 10 of 79 gate(s), those failing at the head
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-slf5se8e\estate_copy ... 12 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 14e32727077d -> <HOME>\AppData\Local\Temp\amos-release-inventory-slf5se8e\releases\r20261117-14e3272 ... 9 s, 3153 files, the folder is the commit
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 8.5 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 58.0 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 9.7 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.5 s
+  gate scripts/mc_f21_governance_tooling.py: GREEN rc 0 in 67.2 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.5 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 100.6 s
+  gate scripts/mc_f91_session_accountability.py: TIMEOUT rc None in 900.6 s
+  gate scripts/mc_cl242_sitting_reach.py: GREEN rc 0 in 1016.3 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-ov_l2s7p\estate_copy ... 14 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 14e32727077d -> <HOME>\AppData\Local\Temp\amos-release-inventory-ov_l2s7p\releases\r20261117-14e3272 ... 10 s, 3153 files, the folder is the commit
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 8.3 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 53.7 s
+  gate scripts/mc_cl242_sitting_reach.py: GREEN rc 0 in 1003.8 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-i_r6_fbj\estate_copy ... 14 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 309cf18448e4 -> <HOME>\AppData\Local\Temp\amos-release-inventory-i_r6_fbj\releases\r20261117-309cf18 ... 9 s, 3153 files, the folder is the commit
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 8.6 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 51.3 s
+  gate scripts/mc_cl242_sitting_reach.py: GREEN rc 0 in 1004.9 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-q_2x89qr\estate_copy ... 13 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 51ce333ddaa0 -> <HOME>\AppData\Local\Temp\amos-release-inventory-q_2x89qr\releases\r20261117-51ce333 ... 9 s, 3177 files, the folder is the commit
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 9.9 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 52.3 s
+  gate scripts/mc_cl242_sitting_reach.py: GREEN rc 0 in 1008.9 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-s9_sd6_d\estate_copy ... 13 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export aeebc572a2aa -> <HOME>\AppData\Local\Temp\amos-release-inventory-s9_sd6_d\releases\r20261117-aeebc57 ... 9 s, 3180 files, the folder is the commit
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 8.0 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 51.5 s
+  gate scripts/mc_cl242_sitting_reach.py: RED rc 1 in 1009.4 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-pu5szm7g\estate_copy ... 12 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export f9ac0f8117d4 -> <HOME>\AppData\Local\Temp\amos-release-inventory-pu5szm7g\releases\r20261117-f9ac0f8 ... 9 s, 3190 files, the folder is the commit
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 11.0 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 56.2 s
+  gate scripts/mc_f21_governance_tooling.py: RED rc 1 in 60.2 s
+  gate scripts/mc_cl242_sitting_reach.py: RED rc 1 in 1029.0 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-pr78adtv\estate_copy ... 13 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export e8f5d5abaf56 -> <HOME>\AppData\Local\Temp\amos-release-inventory-pr78adtv\releases\r20261117-e8f5d5a ... 9 s, 3190 files, the folder is the commit
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 10.5 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 56.0 s
+  gate scripts/mc_f21_governance_tooling.py: RED rc 1 in 59.3 s
+  gate scripts/mc_cl242_sitting_reach.py: RED rc 1 in 1025.2 s
+HANDOFF CHECK F35-SITTING-RULING-ROUTE (session A9, HEAD f301232f): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  228 file(s): 3644 passed, 1 skipped, 1 warning in 1129.30s (0:18:49)
+  ok  A  addendum 1195, 3 cited commit(s) at HEAD
+  ok  L  1 line(s), each tagged
+  ok  H  report received 2026-11-13
+  BAD G  69 of 79 selected gate(s) pass at the fold's head; the FOLD'S OWN regression: scripts/mc_cl242_sitting_reach.py: RED at the fold's head, GREEN at its base (FOLD: 309cf184 GREEN->GREEN, aeebc572 GREEN->RED, e8f5d5ab RED->RED) [head: budget 3065 s, ran 1203.0 s, rc 1; base: budget 3065 s, ran 1016.3 s, rc 0]; RED before the fold, named: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 122.2 s, rc 1; base: budget 900 s, ran 100.6 s, rc 1]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 8.9 s, rc 1; base: budget 900 s, ran 9.7 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 5.5 s, rc 1; base: budget 900 s, ran 5.5 s, rc 1]; scripts/mc_f91_session_accountability.py (TIMEOUT at base and head; NO fault row names it) [head: budget 900 s, ran 900.8 s, rc None; base: budget 900 s, ran 900.6 s, rc None]; scripts/mc_register_row_shape.py (RED at base and head; CL-509, CL-764) [head: budget 900 s, ran 1.5 s, rc 1; base: budget 900 s, ran 1.5 s, rc 1]; NOT the fold's (CL-441), named: scripts/mc_cl313_ruling_anchor.py (RED at the fold's head, GREEN at its base; no fold commit turns it failing against its own parent: 309cf184 GREEN->GREEN, aeebc572 GREEN->GREEN, e8f5d5ab GREEN->GREEN; NO fault row names it) [head: budget 900 s, ran 66.6 s, rc 1; base: budget 900 s, ran 58.0 s, rc 0]; scripts/mc_cl400_live_store_head.py (RED at the fold's head, GREEN at its base; no fold commit turns it failing against its own parent: 309cf184 GREEN->GREEN, aeebc572 GREEN->GREEN, e8f5d5ab GREEN->GREEN; NO fault row names it) [head: budget 900 s, ran 18.3 s, rc 1; base: budget 900 s, ran 8.5 s, rc 0]; scripts/mc_cl730_one_hand.py (RED at the fold's head, absent at its base; no fold commit turns it failing against its own parent: 309cf184 ABSENT->ABSENT, aeebc572 ABSENT->ABSENT, e8f5d5ab ABSENT->ABSENT; NO fault row names it) [head: budget 900 s, ran 81.3 s, rc 1]; scripts/mc_f21_governance_tooling.py (RED at the fold's head, GREEN at its base; no fold commit turns it failing against its own parent: e8f5d5ab RED->RED; NO fault row names it) [head: budget 900 s, ran 84.6 s, rc 1; base: budget 900 s, ran 67.2 s, rc 0]; 23 commit(s) set aside for their own close: F114-STATED-GAPS-SHAPE, F140-CLOSE-COST, F27-FAULT-INTAKE, F80-CAPTURE-HOLE-BACKFILL, F94-ROLL-READS-PRINT-BOUNCE
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "the fold's own regression by its (parent, commit) window: scripts/mc_cl242_sitting_reach.py: RED at the fold's head, GREEN at its base (FOLD: 309cf184 GREEN->GREEN, aeebc572 GREEN->RED, e8f5d5ab RED->RED) [head: budget 3065 s, ran 1203.0 s, rc 1; base: budge", "kind": "gate", "label": "OWN", "probes": [], "red": "scripts/mc_cl242_sitting_reach.py", "repo": null, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "red at base and head, older than the fold: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 122.2 s, rc 1; base: budget 900 s, ran 100.6 s, rc 1]", "kind": "gate", "label": "UNKNOWN", "probes": [], "red": "scripts/mc_cl307_ruling_record.py", "repo": null, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "red at base and head, older than the fold: scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 8.9 s, rc 1; base: budget 900 s, ran 9.7 s, rc 1]", "kind": "gate", "label": "UNKNOWN", "probes": [], "red": "scripts/mc_f86_build_retirement.py", "repo": null, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "red at base and head, older than the fold: scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 5.5 s, rc 1; base: budget 900 s, ran 5.5 s, rc 1]", "kind": "gate", "label": "UNKNOWN", "probes": [], "red": "scripts/mc_f86_order_retirement.py", "repo": null, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "red at base and head, older than the fold: scripts/mc_f91_session_accountability.py (TIMEOUT at base and head; NO fault row names it) [head: budget 900 s, ran 900.8 s, rc None; base: budget 900 s, ran 900.6 s, rc None]", "kind": "gate", "label": "UNKNOWN", "probes": [], "red": "scripts/mc_f91_session_accountability.py", "repo": null, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "red at base and head, older than the fold: scripts/mc_register_row_shape.py (RED at base and head; CL-509, CL-764) [head: budget 900 s, ran 1.5 s, rc 1; base: budget 900 s, ran 1.5 s, rc 1]", "kind": "gate", "label": "UNKNOWN", "probes": [], "red": "scripts/mc_register_row_shape.py", "repo": null, "session": null}
+RED CAUSE {"candidates": ["f301232f58", "712974e693", "7849a4ec45", "6f571e7ee5", "0b24ff8977", "b5ca020144", "16c5564e2d", "b5081add13", "1f0be837d4", "2932057c07", "1121dd179a", "93c2667757", "bdd3f28bdc", "113f9cf757", "2803785785", "5f5bdcf241", "ca4654b9aa", "51fb4ebf2c", "ce92df4071", "64564307a9", "08d27956d0", "11fe83fbfc", "06b6ad4744", "d6118f40f9", "d929b251a7", "3673ed714b", "e11177bf27", "5bfca6c721", "527707693d", "955777cd8e", "9a5d42611a", "d702ec8cd0", "d1229b5b8a", "eb5515b449", "49249c3fc2", "d38817a82b", "a993a44169", "3077a2e274", "f3bf4999f5", "4be552ae9d", "9ff3bf8b37", "0d9e3b85cb", "71967d30e0", "f568f4bec7", "deebca13e4", "051f5e7e45", "0f30434630", "9d98ae2e9c", "56a56b9881", "3d902686e8", "7286da7378", "a8a2cf6f83", "e6ad049389", "820763e3db", "5174cfac2e", "5168522e31", "bb6d50a53d", "9e5049c7d0", "5419f1638a", "7637f781fc", "c974d720d0", "4016f1665d", "c7e8d62640", "4d09187147", "bd42c7ade3", "e5d4cdc965", "5df7466ca7", "2138e89e38", "ec9904cd69", "887ca5e061", "8c4e7425ce", "0070d78b77", "24c2fdb5ef", "feb4119f93", "ce196b4072", "ee485b97e2", "fc844b135f", "cb56c561d1", "a678d1ddf3", "9715155d0c", "374709559d", "f5a560e50d", "e796679a7d", "d496debea5", "daf9f84a58", "cdf959c062", "d5a29f9049", "f56ccbde40", "9ac2f4770c", "5d3396380e", "9367d8aa8d", "f5568309f6", "e184463c02", "0858d5845c", "472fafc774", "d682950f84", "02d17913df", "6653ed2024", "586d0d8ddd", "2dd392a8c6", "a6ac2f38d4", "493404d535", "36f9242205", "5fc2f30e38", "58b9faa3ab", "f9ac0f8117", "e2a92d06be", "6bfa9f4921", "874d59da60", "256371bdf3", "35ef28e0d0", "91e63856be", "b3ba5815db", "6703fa7dbd", "91d3b78f6b", "d931b7e7e1", "92ad88bbc3", "11c1b6bbea", "af361c58cb", "b18965f368", "bbb44dc3b4", "81fd47f3b9", "b23b12356d", "4b82fe69b8", "8ed902d0e1", "c512452ba2", "d76321be52", "929779df6b", "20d0fb3c63"], "cluster": null, "commit": null, "evidence": "129 commit(s) by A1, A10, A2, A3, A4, A5, A6, A7, A8, A9, amos-assistant select it", "kind": "gate", "label": "UNKNOWN", "probes": [], "red": "scripts/mc_cl313_ruling_anchor.py", "repo": null, "session": null}
+RED CAUSE {"candidates": ["f301232f58", "712974e693", "7849a4ec45", "6f571e7ee5", "0b24ff8977", "b5ca020144", "16c5564e2d", "b5081add13", "1f0be837d4", "2932057c07", "1121dd179a", "93c2667757", "5d4ffcda10", "bdd3f28bdc", "113f9cf757", "2803785785", "5f5bdcf241", "ca4654b9aa", "51fb4ebf2c", "ce92df4071", "6de01f4110", "64564307a9", "08d27956d0", "11fe83fbfc", "06b6ad4744", "d6118f40f9", "d929b251a7", "3673ed714b", "e11177bf27", "5bfca6c721", "527707693d", "955777cd8e", "9a5d42611a", "d702ec8cd0", "d1229b5b8a", "eb5515b449", "49249c3fc2", "d38817a82b", "a993a44169", "3077a2e274", "f3bf4999f5", "4be552ae9d", "9ff3bf8b37", "0d9e3b85cb", "71967d30e0", "f568f4bec7", "f9f3313cb7", "deebca13e4", "051f5e7e45", "0f30434630", "9d98ae2e9c", "56a56b9881", "3d902686e8", "7286da7378", "b6c9dcfd27", "a8a2cf6f83", "e6ad049389", "820763e3db", "5174cfac2e", "5168522e31", "bb6d50a53d", "9e5049c7d0", "5419f1638a", "7637f781fc", "c974d720d0", "4016f1665d", "c7e8d62640", "4d09187147", "bd42c7ade3", "e5d4cdc965", "5df7466ca7", "2138e89e38", "ec9904cd69", "887ca5e061", "8c4e7425ce", "0070d78b77", "24c2fdb5ef", "feb4119f93", "ce196b4072", "1a2f26db55", "ee485b97e2", "fc844b135f", "cb56c561d1", "a678d1ddf3", "9715155d0c", "374709559d", "f5a560e50d", "e796679a7d", "732d4ed71d", "d496debea5", "daf9f84a58", "cdf959c062", "d5a29f9049", "f56ccbde40", "9ac2f4770c", "5d3396380e", "9367d8aa8d", "afdd76931d", "f5568309f6", "e184463c02", "0858d5845c", "472fafc774", "d682950f84", "02d17913df", "6653ed2024", "586d0d8ddd", "2dd392a8c6", "a6ac2f38d4", "493404d535", "36f9242205", "5fc2f30e38", "58b9faa3ab", "f9ac0f8117", "e2a92d06be", "6bfa9f4921", "874d59da60", "256371bdf3", "35ef28e0d0", "91e63856be", "b3ba5815db", "6703fa7dbd", "91d3b78f6b", "d931b7e7e1", "92ad88bbc3", "11c1b6bbea", "af361c58cb", "b18965f368", "bbb44dc3b4", "81fd47f3b9", "b23b12356d", "c60a0de9e6", "4b82fe69b8", "8ed902d0e1", "c512452ba2", "d76321be52", "929779df6b", "20d0fb3c63"], "cluster": null, "commit": null, "evidence": "137 commit(s) by A1, A10, A2, A3, A4, A5, A6, A7, A8, A9, amos-assistant select it", "kind": "gate", "label": "UNKNOWN", "probes": [], "red": "scripts/mc_cl400_live_store_head.py", "repo": null, "session": null}
+RED CAUSE {"candidates": ["f301232f58", "712974e693", "7849a4ec45", "6f571e7ee5", "0b24ff8977", "b5ca020144", "16c5564e2d", "b5081add13", "1f0be837d4", "2932057c07", "1121dd179a", "93c2667757", "bdd3f28bdc", "113f9cf757", "2803785785", "5f5bdcf241", "ca4654b9aa", "51fb4ebf2c", "ce92df4071", "64564307a9", "08d27956d0", "11fe83fbfc", "06b6ad4744", "d6118f40f9", "d929b251a7", "3673ed714b", "e11177bf27", "5bfca6c721", "527707693d", "955777cd8e", "9a5d42611a", "d702ec8cd0", "d1229b5b8a", "eb5515b449", "49249c3fc2", "d38817a82b", "a993a44169", "3077a2e274", "f3bf4999f5", "4be552ae9d", "9ff3bf8b37", "0d9e3b85cb", "71967d30e0", "f568f4bec7", "deebca13e4", "051f5e7e45", "0f30434630", "9d98ae2e9c", "56a56b9881", "3d902686e8", "7286da7378", "a8a2cf6f83", "e6ad049389", "820763e3db", "5174cfac2e", "5168522e31", "bb6d50a53d", "9e5049c7d0", "5419f1638a", "7637f781fc", "c974d720d0", "4016f1665d", "c7e8d62640", "4d09187147", "bd42c7ade3", "e5d4cdc965", "5df7466ca7", "2138e89e38", "ec9904cd69", "887ca5e061", "8c4e7425ce", "0070d78b77", "24c2fdb5ef", "feb4119f93", "ce196b4072", "ee485b97e2", "fc844b135f", "cb56c561d1", "a678d1ddf3", "9715155d0c", "374709559d", "f5a560e50d", "e796679a7d", "d496debea5", "daf9f84a58", "cdf959c062", "d5a29f9049", "f56ccbde40", "9ac2f4770c", "5d3396380e", "9367d8aa8d", "f5568309f6", "e184463c02", "0858d5845c", "472fafc774", "d682950f84", "02d17913df", "6653ed2024", "586d0d8ddd", "2dd392a8c6", "a6ac2f38d4", "493404d535", "36f9242205", "5fc2f30e38", "58b9faa3ab", "f9ac0f8117", "e2a92d06be", "6bfa9f4921", "874d59da60", "256371bdf3", "35ef28e0d0", "91e63856be", "b3ba5815db", "6703fa7dbd", "91d3b78f6b", "d931b7e7e1", "92ad88bbc3", "11c1b6bbea", "af361c58cb", "b18965f368", "bbb44dc3b4", "81fd47f3b9", "b23b12356d", "4b82fe69b8", "8ed902d0e1", "c512452ba2", "d76321be52", "929779df6b", "20d0fb3c63"], "cluster": null, "commit": null, "evidence": "129 commit(s) by A1, A10, A2, A3, A4, A5, A6, A7, A8, A9, amos-assistant select it", "kind": "gate", "label": "UNKNOWN", "probes": [], "red": "scripts/mc_cl730_one_hand.py", "repo": null, "session": null}
+RED CAUSE {"candidates": ["f301232f58", "6f571e7ee5", "1f0be837d4", "1121dd179a", "bdd3f28bdc", "ca4654b9aa", "ce92df4071", "64564307a9", "d6118f40f9", "e11177bf27", "5bfca6c721", "527707693d", "9a5d42611a", "d1229b5b8a", "eb5515b449", "d38817a82b", "f3bf4999f5", "4be552ae9d", "9ff3bf8b37", "71967d30e0", "051f5e7e45", "0f30434630", "56a56b9881", "7286da7378", "820763e3db", "9e5049c7d0", "4d09187147", "e5d4cdc965", "5df7466ca7", "2138e89e38", "ec9904cd69", "8c4e7425ce", "feb4119f93", "ce196b4072", "fc844b135f", "a678d1ddf3", "9715155d0c", "374709559d", "f5a560e50d", "e796679a7d", "d496debea5", "f56ccbde40", "5d3396380e", "9367d8aa8d", "f5568309f6", "0858d5845c", "02d17913df", "493404d535", "36f9242205", "5fc2f30e38", "58b9faa3ab", "e2a92d06be", "6bfa9f4921", "256371bdf3", "91e63856be", "6703fa7dbd", "91d3b78f6b", "d931b7e7e1", "af361c58cb", "b18965f368", "bbb44dc3b4", "81fd47f3b9", "b23b12356d", "edba2e4d15", "4b82fe69b8", "8ed902d0e1", "c512452ba2"], "cluster": null, "commit": null, "evidence": "67 commit(s) by A1, A10, A2, A3, A4, A5, A6, A7, A8, A9 select it", "kind": "gate", "label": "UNKNOWN", "probes": [], "red": "scripts/mc_f21_governance_tooling.py", "repo": null, "session": null}
+NOT CLOSED: F35-SITTING-RULING-ROUTE stays OPEN to A9 — finish what is listed above

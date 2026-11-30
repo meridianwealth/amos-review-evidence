@@ -1,0 +1,51 @@
+  gate record: 47 of 71 head gate(s) read from the record for eff59b32 (47 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-abg3syft\estate_copy ... 16 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export eff59b32a4a6 -> <HOME>\AppData\Local\Temp\amos-release-inventory-abg3syft\releases\r20261112-eff59b3 ... 14 s, 3040 files, the folder is the commit
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 2.9 s
+  gate scripts/mc_f21_governance_tooling.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f51_register_order_eol.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f100_vault_readers.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f100_vault_readers\ba256acbdd322661; slot-0 pid 37296 scripts/mc_f100_vault_readers.py (same bytes in flight) since 2026-11-12T03:14:29Z  gate-slot WAIT scripts/mc_f56_done_credit.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f56_done_credit\38b5c2262534606f; slot-0 pid 37296 scripts/mc_f56_done_credit.py (same bytes in flight) since 2026-11-12T03:14:56Z
+
+  gate-slot WAIT scripts/mc_f52_executor_writes.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f52_executor_writes\f34adce362c6da59; slot-0 pid 37296 scripts/mc_f52_executor_writes.py (same bytes in flight) since 2026-11-12T03:23:16Z
+  gate scripts/mc_f52_executor_writes.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 92.9 s
+  gate scripts/mc_f54_opportunity_stage.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 8.4 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.2 s
+  gate scripts/mc_f55_order_admission.py: GREEN rc 0 in 37.3 s
+  gate scripts/mc_fault_intake.py: GREEN rc 0 in 43.8 s
+  gate scripts/mc_fix_loop_detector.py: GREEN rc 0 in 1.0 s
+  gate scripts/mc_f91_session_accountability.py: GREEN rc 0 in 280.0 s
+  gate scripts/mc_governance_interval.py: GREEN rc 0 in 2.0 s
+  gate scripts/mc_health_visibility.py: GREEN rc 0 in 0.9 s
+  gate scripts/mc_live_dispatcher.py: GREEN rc 0 in 1.0 s
+  gate scripts/mc_git_promotion.py: GREEN rc 0 in 245.7 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.1 s
+  gate scripts/mc_rulings_queue.py: GREEN rc 0 in 2.0 s
+  gate scripts/mc_s28f_tree_binding.py: GREEN rc 0 in 78.7 s
+  gate scripts/mc_orchestration.py: GREEN rc 0 in 116.4 s
+  gate scripts/mc_f56_done_credit.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_s28f_worktree_tool.py: GREEN rc 0 in 226.5 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.5 s
+  base: 6 of 71 gate(s), those failing at the head
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-f0c9uvgt\estate_copy ... 14 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export f9817dc0b24e -> <HOME>\AppData\Local\Temp\amos-release-inventory-f0c9uvgt\releases\r20261112-f9817dc ... 10 s, 3010 files, the folder is the commit
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 2.8 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 4.7 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 8.0 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.1 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 91.0 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.8 s
+HANDOFF CHECK F27-FAULT-INTAKE (session A4, HEAD eff59b32): PASS
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  4 file(s): 113 passed in 19.80s
+  ok  A  addendum 1154, 6 cited commit(s) at HEAD
+  ok  L  7 line(s), each tagged
+  ok  H  report received 2026-11-11
+  ok  G  65 of 71 selected gate(s) pass at the fold's head; RED before the fold, named: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 92.9 s, rc 1; base: budget 900 s, ran 91.0 s, rc 1]; scripts/mc_cl394_ruled_negation.py (RED at base and head; CL-585) [head: budget 900 s, ran 2.9 s, rc 1; base: budget 900 s, ran 2.8 s, rc 1]; scripts/mc_f100_vault_readers.py (TIMEOUT at base and head; CL-462, CL-562) [head: budget 900 s, ran 900.5 s, rc None; base: budget 900 s, ran 900.8 s, rc None]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 8.4 s, rc 1; base: budget 900 s, ran 8.0 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 5.2 s, rc 1; base: budget 900 s, ran 4.7 s, rc 1]; scripts/mc_register_row_shape.py (RED at base and head; CL-509) [head: budget 900 s, ran 1.1 s, rc 1; base: budget 900 s, ran 1.1 s, rc 1]; 5 commit(s) set aside for their own close: F20-HEALTH-ESTATE
+CLOSED F27-FAULT-INTAKE (A4, 2026-11-12); the nightly re-verifies it

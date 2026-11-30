@@ -1,0 +1,34 @@
+  gate record: 61 of 71 head gate(s) read from the record for c26b0d9b (61 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-kl46zlj9\estate_copy ... 14 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export c26b0d9bf2ef -> <HOME>\AppData\Local\Temp\amos-release-inventory-kl46zlj9\releases\r20261112-c26b0d9 ... 10 s, 3061 files, the folder is the commit
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 2.9 s
+  gate scripts/mc_cl615_continuity_spine.py: GREEN rc 0 in 12.2 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 9.4 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 6.1 s
+  gate scripts/mc_live_dispatcher.py: GREEN rc 0 in 0.9 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.2 s
+  gate scripts/mc_f121_agent_law.py: GREEN rc 0 in 46.1 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 100.2 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 901.0 s
+  base: 6 of 71 gate(s), those failing at the head
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-b860mo91\estate_copy ... 18 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 8bf8c42e6f3b -> <HOME>\AppData\Local\Temp\amos-release-inventory-b860mo91\releases\r20261112-8bf8c42 ... 13 s, 2984 files, the folder is the commit
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 3.0 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 6.7 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 10.4 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.3 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 100.7 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.6 s
+HANDOFF CHECK F160-LIVE-DISPATCHER (session A10, HEAD c26b0d9b): PASS
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  24 file(s): 685 passed in 106.78s (0:01:46)
+  ok  A  addendum 1151, 4 cited commit(s) at HEAD
+  ok  L  4 line(s), each tagged
+  ok  H  report received 2026-11-11
+  ok  G  65 of 71 selected gate(s) pass at the fold's head; RED before the fold, named: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 100.2 s, rc 1; base: budget 900 s, ran 100.7 s, rc 1]; scripts/mc_cl394_ruled_negation.py (RED at base and head; CL-585) [head: budget 900 s, ran 2.9 s, rc 1; base: budget 900 s, ran 3.0 s, rc 1]; scripts/mc_f100_vault_readers.py (TIMEOUT at base and head; CL-562) [head: budget 900 s, ran 901.0 s, rc None; base: budget 900 s, ran 900.6 s, rc None]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 9.4 s, rc 1; base: budget 900 s, ran 10.4 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 6.1 s, rc 1; base: budget 900 s, ran 6.7 s, rc 1]; scripts/mc_register_row_shape.py (RED at base and head; CL-509) [head: budget 900 s, ran 1.2 s, rc 1; base: budget 900 s, ran 1.3 s, rc 1]; 3 commit(s) set aside for their own close: F155-CLOSE-SERIAL-LANE
+CLOSED F160-LIVE-DISPATCHER (A10, 2026-11-12); the nightly re-verifies it

@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_protocol_lens.py::test_k17_is_a_class_twinned_and_the_nine_reference_rows_moved_to_it` reads red since code commit cb56c561d1 by A3 (F182-LIVE-DISK-UNWATCHED)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F58-TRACKED-LIVE-STORES close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit cb56c561d1 of A3 (F182-LIVE-DISK-UNWATCHED); probes 598:red, 598:unlinked red, 0:green, 299:red, 149:green, 224:green, 261:green, 280:green, 289:green, 294:green, 296:green, 297:green, 298:red, 297:green, 298:red, refine 1:green, refine 1:green, refine 2:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F182-LIVE-DISK-UNWATCHED"
+}

@@ -1,0 +1,2482 @@
+{
+ "checked": [
+  "F01-JUDGE-VALIDATION-SET",
+  "F02-GATES-THAT-CANNOT-FAIL",
+  "F03-DATA-GATE-GATES-NOTHING",
+  "F04-SHAPE-MAP-COVERAGE",
+  "F05-SPAWN-ROUTE-AND-EDGE-MAP",
+  "F06-TRIAL-REGISTRY-BLANK-SLOTS",
+  "F07-HUNT-ALLOCATOR-LEARNER",
+  "F08-HUNT-BY-SHAPE",
+  "F09-LOOP-RECORD-UNTIMED",
+  "F10-LOOP-COST-INPUT",
+  "F100-VAULT-READERS-UNPINNED",
+  "F101-SIZER-OMITS-DEPLOYED-FLAT",
+  "F102-FORWARD-AVERAGED-TRADING",
+  "F103-CACHE-PAIR-JOINT-READ",
+  "F104-NO-BACKUP",
+  "F105-MONEY-PATH-ROOT-ANCHOR",
+  "F106-SEALED-SUITE",
+  "F107-CODE-IDENTITY",
+  "F108-ENVIRONMENT-PINS",
+  "F109-ADOPT-AUTHORITY",
+  "F11-REGIME-MODULES-UNREACHED",
+  "F110-LEARNED-GATE-CR007",
+  "F111-RULING-QUOTE-FALLBACK",
+  "F112-RELEASE-INTERPRETER-ISOLATION",
+  "F113-RECEIPT-CHAIN-LOCK",
+  "F114-STATED-GAPS-SHAPE",
+  "F115-BASKET-PAPER-ROUTE",
+  "F116-RECEIPT-CHAIN-WATCH",
+  "F117-STAGE-CENSUS-RECEIPTS",
+  "F118-RELEASE-GATE-CLEARING",
+  "F119-S28-RELEASE-FLOW",
+  "F12-ENSEMBLE-STATION",
+  "F120-NIGHTLY-OVER-ITS-LIMIT",
+  "F121-AGENT-LAW-HOOKS",
+  "F122-SIZE-BY-EVIDENCE-RULING",
+  "F123-SIZE-VERDICT-PREREG",
+  "F124-RSI-FORM",
+  "F125-FORWARD-AUX-REPLAY",
+  "F126-J1-ORDER-WHILE-SHUT",
+  "F127-HOLD-ROUTE-IN-PASS-READERS",
+  "F128-UNPRICED-T2-REGISTRATIONS",
+  "F129-TELEGRAM-ACTIVITY-FEED",
+  "F13-BREADTH-AND-THEME",
+  "F130-F59-GATE-REGISTRATION",
+  "F131-INTRADAY-HORIZON",
+  "F132-LOOP-SCHEDULER",
+  "F133-CATALOGUE-ADMITS-NON-SECURITIES",
+  "F134-QUEUED-CARRY-UNGRADED",
+  "F135-T2-UNKNOWN-ORDER",
+  "F137-RELEASE-TEMP-ESTATES",
+  "F138-ORDER-TAG-GRAMMAR",
+  "F139-SUITE-TIME-ONE-RUNNER",
+  "F14-VENDOR-FETCH-AND-TIME",
+  "F140-CLOSE-COST",
+  "F141-LIBRARY-RETIRED",
+  "F142-RULE-BREADTH",
+  "F144-BUILDER-OF-CARRY",
+  "F145-ALERT-TESTS-LIVE-PLANTS",
+  "F146-CITATION-JUNCTION-RESOLVE",
+  "F147-NR7-SINGLE-VARIANT",
+  "F148-CONTINUITY-SPINE",
+  "F149-AGENT-ROLE-REGISTRY",
+  "F15-PREMIUM-AND-BUCKET-ROUTE",
+  "F150-SHARED-FILE-INTEGRITY",
+  "F151-HOOK-UPKEEP",
+  "F152-METHOD-SKILL",
+  "F153-BROKER-BAR-CUTOVER",
+  "F154-SESSION-ROUTING-LINES",
+  "F155-CLOSE-SERIAL-LANE",
+  "F156-DISCOVERED-BASIS-MISATTRIBUTED",
+  "F156-SERIAL-TEST-UNGATED",
+  "F157-SERIAL-TEST-UNGATED",
+  "F158-S28F-OBSERVED-REFUSALS",
+  "F158-VRP-PATH-CACHE-KEY",
+  "F159-S28F-OBSERVED-REFUSALS",
+  "F16-PAPER-AND-FORWARD-EVIDENCE",
+  "F160-LIVE-DISPATCHER",
+  "F161-TEMP-SCRATCH-LITTER",
+  "F162-REENTRANT-TIME-LIMIT",
+  "F164-CLAUDE-MD-RESTRUCTURE",
+  "F165-M11-HARNESS-PAPER-TEST-LOG",
+  "F165-RESEARCH-CARRY",
+  "F166-LOOP-STAGES-LIVE-ROOT",
+  "F167-RESEARCH-CARRY",
+  "F168-TRADING-FIRST",
+  "F169-VINTAGE-LEDGER-RESIDUE",
+  "F17-CREATION-FEEDBACK-CIRCUIT",
+  "F170-SHADOW-PROMOTION-NOT-APPLIED",
+  "F171-SESSION-ROUTING-REMAINDER",
+  "F172-CLEAR-PER-CLUSTER",
+  "F173-CUTOVER-MEASUREMENT",
+  "F174-SWING-OVERLAY-SIZING",
+  "F175-REVERSION-EXITS",
+  "F176-MULTI-INSTRUMENT-LANE",
+  "F177-PAPER-TEST-LOG-RESIDUE",
+  "F178-G62-REPEATED-LOOK",
+  "F179-FUNNEL-TAIL-WINDOW",
+  "F180-G3-WRITER-OUTSIDE-SHAPE",
+  "F181-G62-GATES-NOTHING",
+  "F182-LIVE-DISK-UNWATCHED",
+  "F183-SHADOW-COMPARATOR-DEPLETION",
+  "F184-FORWARD-EXPECTATION-BASIS",
+  "F19-LOOP-MAIN-REFACTOR",
+  "F190-ASK-BUDGET-NOT-A-CEILING",
+  "F191-ONE-HAND-PER-SESSION",
+  "F192-LEDGER-NUL-BYTE",
+  "F193-GATE-MEASUREMENT-UNCALLED",
+  "F194-SCREEN-KNOWN-CASES",
+  "F195-SILENT-BOOK-DAY",
+  "F196-SIGNAL-DELAY-UNMEASURED",
+  "F197-ASK-FOUR-STEP-UNCHECKED",
+  "F198-PILOT-TRADE-UNIT-WIRING",
+  "F199-PIT-REPLAY-PROOFS",
+  "F20-HEALTH-ESTATE",
+  "F200-MULTI-WRITER-APPEND-CENSUS",
+  "F201-FREEZE-BOARD-UNREAD",
+  "F202-NON-CL-OPEN-ROWS",
+  "F203-ARCH-RATIFICATIONS-UNRULED",
+  "F204-KILL-SCOPE-UNCONSULTED",
+  "F205-VENUE-IDENTITY",
+  "F206-MAKER-LIVE-PROBE",
+  "F207-TRADED-UNIVERSE-ONE-SOURCE",
+  "F21-GOVERNANCE-TOOLING",
+  "F211-REGIME-STALL-UNGRADED",
+  "F214-CYCLE-STATION-STUBS",
+  "F215-RELEASE-INTERIM",
+  "F216-RULE-PROGRAMME",
+  "F219-OUTSIDE-REPAIR-PREDICTION",
+  "F22-HARNESS-HYGIENE",
+  "F23-TESTING-ENGINE-LOG",
+  "F230-REJECTED-CELL-OUTCOMES",
+  "F231-BREAKTEST-LENS-UNWRITTEN",
+  "F232-COMMIT-STARVATION",
+  "F233-CLOSE-LOCALISATION-COST",
+  "F234-LIVE-LANE-UNCHECKED",
+  "F235-EXECUTION-DELAY-REFRESH",
+  "F236-R24-SIM-LEG-FROM-WORDS",
+  "F237-CLOSE-PHASE-SPLIT",
+  "F238-WC-HEAD-DISAGREE",
+  "F239-LOOP-NOOP-GATE-LEAK",
+  "F24-EVIDENCE-NOT-IN-THE-TREE",
+  "F240-PILOT-UNIT-OTHER-CALLERS",
+  "F241-CLOSE-READS-ITS-ENVIRONMENT",
+  "F242-REGISTER-ORDER-STARTABLE-BLOCKER",
+  "F243-SECTION18-REGISTRATION-UNENFORCED",
+  "F244-PYTEST-SHARED-BASETEMP",
+  "F246-RULED-BEHAVIOUR-UNPLANTED",
+  "F247-CLAIM-RULING-CHECK-NEW-CLUSTER",
+  "F248-EVT013-PERSISTENCE-LOSES-CHANGE",
+  "F249-ASK-READINESS-UNREADABLE-NO-CURE",
+  "F25-GOV-CITED-RULINGS",
+  "F250-IDLE-SESSION-WAKE",
+  "F251-COPY-ARTIFACTS-UNCOPIED",
+  "F252-HANDSOFF-LAUNCHER",
+  "F253-MOVED-REFUSAL-OUTSIDE-TURN",
+  "F253-RUNTIME-ATTRIBUTION-DEAD-IMPORT",
+  "F254-DATA-GATE-TURNOVER-PRIOR",
+  "F255-RUNTIME-ATTRIBUTION-DEAD-IMPORT",
+  "F256-RULED-BEHAVIOUR-RESIDUE",
+  "F257-CLOSE-QUEUE-BACKLOG",
+  "F258-DATA-GATE-CAN-TEST-CONSTANT",
+  "F259-PREREG-CRITERION-INFEASIBLE",
+  "F26-ORDER-RACE-CLASSIFIER",
+  "F260-TURNOVER-TABLE-STALE",
+  "F27-FAULT-INTAKE",
+  "F28-LIVE-PATH-RESIDUE",
+  "F29-RESTATED-CACHES",
+  "F32-REGIME-LOOPS-NOT-RUNNING",
+  "F34-LIVENESS-SCOPE",
+  "F35-SITTING-RULING-ROUTE",
+  "F38-REJUDGE-DIAL-RACE",
+  "F43-TRUSTED-PREFIX-UNENFORCED",
+  "F44-LEDGER-CORRECTION-MERGED",
+  "F45-CITATION-ARTIFACTS-PATH",
+  "F46-REGISTER-SHAPE-UNWATCHED",
+  "F47-HELD-BOOK-SERIES-KEY",
+  "F48-CITED-EVIDENCE-UNSTAGED",
+  "F49-SAME-DAY-RHO-PROXY",
+  "F50-PASS-CANNOT-BE-REVOKED",
+  "F53-MILESTONE-UNSCORED",
+  "F57-ISUS-RESEARCH-PROXY",
+  "F58-TRACKED-LIVE-STORES",
+  "F62-BOUNDARY-OWNER-CALLERS",
+  "F65-OCCASION-SIZE-LONG-MEMORY",
+  "F66-ARTIFACT-RECORDS-UNGUARDED",
+  "F67-LIBRARY-RULE-FIDELITY",
+  "F70-DATA-GAP-OPEN-ITEMS",
+  "F71-PERMISSION-OWNERS-DISAGREE",
+  "F72-FILL-CAPTURE-UNSCHEDULED",
+  "F74-STANDING-REDS-UNOWNED",
+  "F75-WEEKLY-JOB-RERUNS-ON-RESTART",
+  "F76-BREADTH-RULING-WORDS",
+  "F79-VENUE-FILL-FIELDS",
+  "F80-CAPTURE-HOLE-BACKFILL",
+  "F82-NON-US-EQUITY-COST",
+  "F83-FEE-LADDER-TEST-DATE",
+  "F84-QUOTE-SAMPLER-SESSION",
+  "F85-US-REALTIME-ENTITLEMENT",
+  "F86-WORK-ORDER-RETIREMENT",
+  "F87-OCCASION-STALE-EVIDENCE",
+  "F88-CREATION-E-FORM",
+  "F89-SEASONALITY-WINDOW",
+  "F90-METAL-CLASS-BY-SUFFIX",
+  "F91-SESSION-ACCOUNTABILITY",
+  "F92-CANDIDATE-BASIS-UNSTATED",
+  "F93-FX-CONVERSION-UNCHARGED",
+  "F94-ROLL-READS-PRINT-BOUNCE",
+  "F95-PAPER-FX-NOTIONAL-FREE",
+  "F96-SUITE-WRITES-REPO-CACHE",
+  "F97-SCORECARD-TRUNCATED",
+  "F98-IN-PLACE-STORE-WRITES",
+  "F99-VAULT-READERS-UNPINNED"
+ ],
+ "findings": [
+  {
+   "cluster": "F01-JUDGE-VALIDATION-SET",
+   "detail": "CL-774 was moved out of F01-JUDGE-VALIDATION-SET to F217-TIMING-LEAK-AND-ROLLING-HOLDOUT on 2026-11-18 (by A2), and F217-TIMING-LEAK-AND-ROLLING-HOLDOUT has no assignment: hand it (tools/assignments.py hand F217-TIMING-LEAK-AND-ROLLING-HOLDOUT)",
+   "kind": "MOVED_UNHELD",
+   "session": "A2"
+  },
+  {
+   "cluster": "F01-JUDGE-VALIDATION-SET",
+   "detail": "F01-JUDGE-VALIDATION-SET OPEN to A2 since 2026-11-13: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A2"
+  },
+  {
+   "cluster": "F01-JUDGE-VALIDATION-SET",
+   "detail": "A2 released its claim on F01-JUDGE-VALIDATION-SET on 2026-11-18 with row(s) ['CL-977'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A2"
+  },
+  {
+   "cluster": "F02-GATES-THAT-CANNOT-FAIL",
+   "detail": "F02-GATES-THAT-CANNOT-FAIL OPEN to A8 since 2026-11-18: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A8"
+  },
+  {
+   "cluster": "F03-DATA-GATE-GATES-NOTHING",
+   "detail": "F03-DATA-GATE-GATES-NOTHING OPEN to A2 since 2026-11-18: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A2"
+  },
+  {
+   "cluster": "F03-DATA-GATE-GATES-NOTHING",
+   "detail": "A2 released its claim on F03-DATA-GATE-GATES-NOTHING on 2026-11-20 with row(s) ['CL-962'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A2"
+  },
+  {
+   "cluster": "F05-SPAWN-ROUTE-AND-EDGE-MAP",
+   "detail": "F05-SPAWN-ROUTE-AND-EDGE-MAP OPEN to adaptive-apex-oneclick-prod-2f since 2026-10-17: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "adaptive-apex-oneclick-prod-2f"
+  },
+  {
+   "cluster": "F05-SPAWN-ROUTE-AND-EDGE-MAP",
+   "detail": "adaptive-apex-oneclick-prod-2f released its claim on F05-SPAWN-ROUTE-AND-EDGE-MAP on 2026-10-17 with row(s) ['CL-80'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "adaptive-apex-oneclick-prod-2f"
+  },
+  {
+   "cluster": "F06-TRIAL-REGISTRY-BLANK-SLOTS",
+   "detail": "F06-TRIAL-REGISTRY-BLANK-SLOTS OPEN to A13 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A13"
+  },
+  {
+   "cluster": "F08-HUNT-BY-SHAPE",
+   "detail": "F08-HUNT-BY-SHAPE OPEN to A12 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A12"
+  },
+  {
+   "cluster": "F09-LOOP-RECORD-UNTIMED",
+   "detail": "F09-LOOP-RECORD-UNTIMED OPEN to A10 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F10-LOOP-COST-INPUT",
+   "detail": "F10-LOOP-COST-INPUT OPEN to A8 since 2026-11-17: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A8"
+  },
+  {
+   "cluster": "F10-LOOP-COST-INPUT",
+   "detail": "A8 released its claim on F10-LOOP-COST-INPUT on 2026-11-20 with row(s) ['CL-913'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A8"
+  },
+  {
+   "cluster": "F100-VAULT-READERS-UNPINNED",
+   "detail": "F100-VAULT-READERS-UNPINNED OPEN to A5 since 2026-11-11: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F104-NO-BACKUP",
+   "detail": "F104-NO-BACKUP OPEN to A4 since 2026-11-16: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F104-NO-BACKUP",
+   "detail": "A4 released its claim on F104-NO-BACKUP on 2026-11-17 with row(s) ['CL-974'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A4"
+  },
+  {
+   "cluster": "F11-REGIME-MODULES-UNREACHED",
+   "detail": "F11-REGIME-MODULES-UNREACHED OPEN to A5 since 2026-11-16: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F11-REGIME-MODULES-UNREACHED",
+   "detail": "A5 released its claim on F11-REGIME-MODULES-UNREACHED on 2026-11-17 with row(s) ['CL-04', 'CL-52', 'CL-782'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A5"
+  },
+  {
+   "cluster": "F110-LEARNED-GATE-CR007",
+   "detail": "F110-LEARNED-GATE-CR007 OPEN to A4 since 2026-11-12: no progress for 12 day(s) (last 2026-11-17; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F114-STATED-GAPS-SHAPE",
+   "detail": "F114-STATED-GAPS-SHAPE OPEN to A9 since 2026-11-12: no progress for 16 day(s) (last 2026-11-13; N = 3), but 2 commit(s) name it in passing - look at: Adaptive_Apex_OneClick_Prod:4016f166, AMOS-vault:2a16847",
+   "kind": "SECOND_LOOK",
+   "session": "A9"
+  },
+  {
+   "cluster": "F115-BASKET-PAPER-ROUTE",
+   "detail": "F115-BASKET-PAPER-ROUTE was released by A10 on 2026-11-17 and now holds open row(s) ['CL-401'] with no owner",
+   "kind": "ORPHAN",
+   "session": "A10"
+  },
+  {
+   "cluster": "F117-STAGE-CENSUS-RECEIPTS",
+   "detail": "F117-STAGE-CENSUS-RECEIPTS OPEN to A2 since 2026-11-12: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A2"
+  },
+  {
+   "cluster": "F118-RELEASE-GATE-CLEARING",
+   "detail": "F118-RELEASE-GATE-CLEARING OPEN to A7 since 2026-11-16: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A7"
+  },
+  {
+   "cluster": "F118-RELEASE-GATE-CLEARING",
+   "detail": "A7 released its claim on F118-RELEASE-GATE-CLEARING on 2026-11-20 with row(s) ['CL-932', 'CL-956'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A7"
+  },
+  {
+   "cluster": "F119-S28-RELEASE-FLOW",
+   "detail": "F119-S28-RELEASE-FLOW OPEN to A10 since 2026-11-17: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F119-S28-RELEASE-FLOW",
+   "detail": "A10 released its claim on F119-S28-RELEASE-FLOW on 2026-11-20 with row(s) ['CL-953', 'CL-960'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A10"
+  },
+  {
+   "cluster": "F12-ENSEMBLE-STATION",
+   "detail": "F12-ENSEMBLE-STATION OPEN to A8 since 2026-11-17: no progress for 12 day(s) (last 2026-11-17; N = 3)",
+   "kind": "STALL",
+   "session": "A8"
+  },
+  {
+   "cluster": "F120-NIGHTLY-OVER-ITS-LIMIT",
+   "detail": "F120-NIGHTLY-OVER-ITS-LIMIT OPEN to A6 since 2026-11-16: no progress for 13 day(s) (last 2026-11-16; N = 3)",
+   "kind": "STALL",
+   "session": "A6"
+  },
+  {
+   "cluster": "F121-AGENT-LAW-HOOKS",
+   "detail": "F121-AGENT-LAW-HOOKS OPEN to A5 since 2026-11-18: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F122-SIZE-BY-EVIDENCE-RULING",
+   "detail": "F122-SIZE-BY-EVIDENCE-RULING OPEN to A8 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A8"
+  },
+  {
+   "cluster": "F123-SIZE-VERDICT-PREREG",
+   "detail": "F123-SIZE-VERDICT-PREREG OPEN to A4 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F125-FORWARD-AUX-REPLAY",
+   "detail": "F125-FORWARD-AUX-REPLAY OPEN to A3 since 2026-11-11: no progress for 17 day(s) (last 2026-11-12; N = 3)",
+   "kind": "STALL",
+   "session": "A3"
+  },
+  {
+   "cluster": "F127-HOLD-ROUTE-IN-PASS-READERS",
+   "detail": "F127-HOLD-ROUTE-IN-PASS-READERS OPEN to A4 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F128-UNPRICED-T2-REGISTRATIONS",
+   "detail": "CL-778 was moved out of F128-UNPRICED-T2-REGISTRATIONS to F212-KRAKEN-TIER-ROUTE on 2026-11-17 (by A4), and F212-KRAKEN-TIER-ROUTE has no assignment: hand it (tools/assignments.py hand F212-KRAKEN-TIER-ROUTE)",
+   "kind": "MOVED_UNHELD",
+   "session": "A4"
+  },
+  {
+   "cluster": "F128-UNPRICED-T2-REGISTRATIONS",
+   "detail": "CL-779 was moved out of F128-UNPRICED-T2-REGISTRATIONS to F213-PRICEABLE-SPAN on 2026-11-17 (by A4), and F213-PRICEABLE-SPAN has no assignment: hand it (tools/assignments.py hand F213-PRICEABLE-SPAN)",
+   "kind": "MOVED_UNHELD",
+   "session": "A4"
+  },
+  {
+   "cluster": "F128-UNPRICED-T2-REGISTRATIONS",
+   "detail": "F128-UNPRICED-T2-REGISTRATIONS OPEN to A4 since 2026-11-16: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F13-BREADTH-AND-THEME",
+   "detail": "F13-BREADTH-AND-THEME OPEN to A10 since 2026-11-18: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F130-F59-GATE-REGISTRATION",
+   "detail": "F130-F59-GATE-REGISTRATION was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-516'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F131-INTRADAY-HORIZON",
+   "detail": "F131-INTRADAY-HORIZON OPEN to A4 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F132-LOOP-SCHEDULER",
+   "detail": "F132-LOOP-SCHEDULER OPEN to A2 since 2026-11-11: no progress for 12 day(s) (last 2026-11-17; N = 3)",
+   "kind": "STALL",
+   "session": "A2"
+  },
+  {
+   "cluster": "F139-SUITE-TIME-ONE-RUNNER",
+   "detail": "F139-SUITE-TIME-ONE-RUNNER OPEN to adaptive-apex-oneclick-prod-0d since 2026-11-10: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "adaptive-apex-oneclick-prod-0d"
+  },
+  {
+   "cluster": "F14-VENDOR-FETCH-AND-TIME",
+   "detail": "F14-VENDOR-FETCH-AND-TIME OPEN to A11 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A11"
+  },
+  {
+   "cluster": "F140-CLOSE-COST",
+   "detail": "F140-CLOSE-COST OPEN to A9 since 2026-11-13: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A9"
+  },
+  {
+   "cluster": "F140-CLOSE-COST",
+   "detail": "A9 released its claim on F140-CLOSE-COST on 2026-11-20 with row(s) ['CL-676', 'CL-689', 'CL-706', 'CL-720', 'CL-731', 'CL-857', 'CL-861', 'CL-862'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A9"
+  },
+  {
+   "cluster": "F141-LIBRARY-RETIRED",
+   "detail": "F141-LIBRARY-RETIRED OPEN to A6 since 2026-11-12: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A6"
+  },
+  {
+   "cluster": "F142-RULE-BREADTH",
+   "detail": "F142-RULE-BREADTH OPEN to A3 since 2026-11-11: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "A3"
+  },
+  {
+   "cluster": "F147-NR7-SINGLE-VARIANT",
+   "detail": "F147-NR7-SINGLE-VARIANT OPEN to adaptive-apex-oneclick-prod-3c since 2026-11-10: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "adaptive-apex-oneclick-prod-3c"
+  },
+  {
+   "cluster": "F148-CONTINUITY-SPINE",
+   "detail": "F148-CONTINUITY-SPINE OPEN to adaptive-apex-oneclick-prod-6c since 2026-11-10: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "adaptive-apex-oneclick-prod-6c"
+  },
+  {
+   "cluster": "F149-AGENT-ROLE-REGISTRY",
+   "detail": "F149-AGENT-ROLE-REGISTRY OPEN to A10 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F15-PREMIUM-AND-BUCKET-ROUTE",
+   "detail": "F15-PREMIUM-AND-BUCKET-ROUTE OPEN to A10 since 2026-11-16: no progress for 13 day(s) (last 2026-11-16; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F150-SHARED-FILE-INTEGRITY",
+   "detail": "F150-SHARED-FILE-INTEGRITY OPEN to A2 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A2"
+  },
+  {
+   "cluster": "F156-DISCOVERED-BASIS-MISATTRIBUTED",
+   "detail": "F156-DISCOVERED-BASIS-MISATTRIBUTED OPEN to A6 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A6"
+  },
+  {
+   "cluster": "F158-VRP-PATH-CACHE-KEY",
+   "detail": "F158-VRP-PATH-CACHE-KEY OPEN to A10 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F16-PAPER-AND-FORWARD-EVIDENCE",
+   "detail": "F16-PAPER-AND-FORWARD-EVIDENCE OPEN to A2 since 2026-11-18: no progress for 11 day(s) (last 2026-11-18; N = 3), but 1 commit(s) name it in passing - look at: AMOS-vault:99a4e93",
+   "kind": "SECOND_LOOK",
+   "session": "A2"
+  },
+  {
+   "cluster": "F160-LIVE-DISPATCHER",
+   "detail": "F160-LIVE-DISPATCHER OPEN to A5 since 2026-11-18: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F161-TEMP-SCRATCH-LITTER",
+   "detail": "F161-TEMP-SCRATCH-LITTER OPEN to A4 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F162-REENTRANT-TIME-LIMIT",
+   "detail": "F162-REENTRANT-TIME-LIMIT OPEN to A3 since 2026-11-13: no progress for 13 day(s) (last 2026-11-16; N = 3)",
+   "kind": "STALL",
+   "session": "A3"
+  },
+  {
+   "cluster": "F164-CLAUDE-MD-RESTRUCTURE",
+   "detail": "F164-CLAUDE-MD-RESTRUCTURE OPEN to A7 since 2026-11-12: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "A7"
+  },
+  {
+   "cluster": "F166-LOOP-STAGES-LIVE-ROOT",
+   "detail": "F166-LOOP-STAGES-LIVE-ROOT OPEN to A7 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A7"
+  },
+  {
+   "cluster": "F168-TRADING-FIRST",
+   "detail": "F168-TRADING-FIRST OPEN to A12 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A12"
+  },
+  {
+   "cluster": "F169-VINTAGE-LEDGER-RESIDUE",
+   "detail": "F169-VINTAGE-LEDGER-RESIDUE OPEN to A2 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A2"
+  },
+  {
+   "cluster": "F17-CREATION-FEEDBACK-CIRCUIT",
+   "detail": "F17-CREATION-FEEDBACK-CIRCUIT OPEN to A6 since 2026-11-12: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A6"
+  },
+  {
+   "cluster": "F170-SHADOW-PROMOTION-NOT-APPLIED",
+   "detail": "F170-SHADOW-PROMOTION-NOT-APPLIED OPEN to A8 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A8"
+  },
+  {
+   "cluster": "F171-SESSION-ROUTING-REMAINDER",
+   "detail": "F171-SESSION-ROUTING-REMAINDER was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-691'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F173-CUTOVER-MEASUREMENT",
+   "detail": "F173-CUTOVER-MEASUREMENT OPEN to A14 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A14"
+  },
+  {
+   "cluster": "F174-SWING-OVERLAY-SIZING",
+   "detail": "F174-SWING-OVERLAY-SIZING was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-695'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F175-REVERSION-EXITS",
+   "detail": "F175-REVERSION-EXITS OPEN to A4 since 2026-11-13: no progress for 13 day(s) (last 2026-11-16; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F176-MULTI-INSTRUMENT-LANE",
+   "detail": "F176-MULTI-INSTRUMENT-LANE OPEN to A3 since 2026-11-16: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A3"
+  },
+  {
+   "cluster": "F177-PAPER-TEST-LOG-RESIDUE",
+   "detail": "F177-PAPER-TEST-LOG-RESIDUE was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-702'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F179-FUNNEL-TAIL-WINDOW",
+   "detail": "F179-FUNNEL-TAIL-WINDOW OPEN to A4 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F180-G3-WRITER-OUTSIDE-SHAPE",
+   "detail": "F180-G3-WRITER-OUTSIDE-SHAPE OPEN to A4 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F181-G62-GATES-NOTHING",
+   "detail": "F181-G62-GATES-NOTHING OPEN to A3 since 2026-11-13: no progress for 13 day(s) (last 2026-11-16; N = 3)",
+   "kind": "STALL",
+   "session": "A3"
+  },
+  {
+   "cluster": "F182-LIVE-DISK-UNWATCHED",
+   "detail": "F182-LIVE-DISK-UNWATCHED OPEN to A5 since 2026-11-13: no progress for 12 day(s) (last 2026-11-17; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F183-SHADOW-COMPARATOR-DEPLETION",
+   "detail": "CL-729 was moved out of F183-SHADOW-COMPARATOR-DEPLETION to F208-ATTENTION-INDEX-SURROGATE on 2026-11-17 (by amos-assistant), and F208-ATTENTION-INDEX-SURROGATE has no assignment: hand it (tools/assignments.py hand F208-ATTENTION-INDEX-SURROGATE)",
+   "kind": "MOVED_UNHELD",
+   "session": "A2"
+  },
+  {
+   "cluster": "F183-SHADOW-COMPARATOR-DEPLETION",
+   "detail": "F183-SHADOW-COMPARATOR-DEPLETION OPEN to A2 since 2026-11-16: no progress for 12 day(s) (last 2026-11-17; N = 3)",
+   "kind": "STALL",
+   "session": "A2"
+  },
+  {
+   "cluster": "F19-LOOP-MAIN-REFACTOR",
+   "detail": "F19-LOOP-MAIN-REFACTOR was released by A6 on 2026-11-20 and now holds open row(s) ['CL-19'] with no owner",
+   "kind": "ORPHAN",
+   "session": "A6"
+  },
+  {
+   "cluster": "F190-ASK-BUDGET-NOT-A-CEILING",
+   "detail": "F190-ASK-BUDGET-NOT-A-CEILING OPEN to A10 since 2026-11-16: no progress for 13 day(s) (last 2026-11-16; N = 3), but 2 commit(s) name it in passing - look at: Adaptive_Apex_OneClick_Prod:576e31f1, Adaptive_Apex_OneClick_Prod:0730ad8c",
+   "kind": "SECOND_LOOK",
+   "session": "A10"
+  },
+  {
+   "cluster": "F192-LEDGER-NUL-BYTE",
+   "detail": "F192-LEDGER-NUL-BYTE OPEN to A15 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A15"
+  },
+  {
+   "cluster": "F193-GATE-MEASUREMENT-UNCALLED",
+   "detail": "F193-GATE-MEASUREMENT-UNCALLED OPEN to A11 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A11"
+  },
+  {
+   "cluster": "F194-SCREEN-KNOWN-CASES",
+   "detail": "CL-875 was moved out of F194-SCREEN-KNOWN-CASES to F218-GICS-MAP-VINTAGE on 2026-11-19 (by amos-assistant), and F218-GICS-MAP-VINTAGE has no assignment: hand it (tools/assignments.py hand F218-GICS-MAP-VINTAGE)",
+   "kind": "MOVED_UNHELD",
+   "session": "A10"
+  },
+  {
+   "cluster": "F194-SCREEN-KNOWN-CASES",
+   "detail": "F194-SCREEN-KNOWN-CASES OPEN to A10 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F195-SILENT-BOOK-DAY",
+   "detail": "F195-SILENT-BOOK-DAY OPEN to A5 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F196-SIGNAL-DELAY-UNMEASURED",
+   "detail": "F196-SIGNAL-DELAY-UNMEASURED OPEN to A5 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F197-ASK-FOUR-STEP-UNCHECKED",
+   "detail": "F197-ASK-FOUR-STEP-UNCHECKED OPEN to A6 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A6"
+  },
+  {
+   "cluster": "F198-PILOT-TRADE-UNIT-WIRING",
+   "detail": "F198-PILOT-TRADE-UNIT-WIRING OPEN to A1 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A1"
+  },
+  {
+   "cluster": "F199-PIT-REPLAY-PROOFS",
+   "detail": "F199-PIT-REPLAY-PROOFS OPEN to A1 since 2026-11-17: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A1"
+  },
+  {
+   "cluster": "F199-PIT-REPLAY-PROOFS",
+   "detail": "A1 released its claim on F199-PIT-REPLAY-PROOFS on 2026-11-20 with row(s) ['CL-969', 'CL-972'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A1"
+  },
+  {
+   "cluster": "F20-HEALTH-ESTATE",
+   "detail": "CL-914 was moved out of F20-HEALTH-ESTATE to F245-AUTHORITY-LADDER-NEVER-STEPS on 2026-11-20 (by A14), and F245-AUTHORITY-LADDER-NEVER-STEPS has no assignment: hand it (tools/assignments.py hand F245-AUTHORITY-LADDER-NEVER-STEPS)",
+   "kind": "MOVED_UNHELD",
+   "session": "A8"
+  },
+  {
+   "cluster": "F20-HEALTH-ESTATE",
+   "detail": "F20-HEALTH-ESTATE OPEN to A8 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A8"
+  },
+  {
+   "cluster": "F200-MULTI-WRITER-APPEND-CENSUS",
+   "detail": "F200-MULTI-WRITER-APPEND-CENSUS OPEN to A15 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A15"
+  },
+  {
+   "cluster": "F201-FREEZE-BOARD-UNREAD",
+   "detail": "F201-FREEZE-BOARD-UNREAD OPEN to A14 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A14"
+  },
+  {
+   "cluster": "F202-NON-CL-OPEN-ROWS",
+   "detail": "F202-NON-CL-OPEN-ROWS OPEN to A1 since 2026-11-17: no progress for 12 day(s) (last 2026-11-17; N = 3)",
+   "kind": "STALL",
+   "session": "A1"
+  },
+  {
+   "cluster": "F203-ARCH-RATIFICATIONS-UNRULED",
+   "detail": "F203-ARCH-RATIFICATIONS-UNRULED was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-790', 'CL-791', 'CL-792', 'CL-793', 'CL-794', 'CL-795'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F204-KILL-SCOPE-UNCONSULTED",
+   "detail": "F204-KILL-SCOPE-UNCONSULTED OPEN to A9 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A9"
+  },
+  {
+   "cluster": "F204-KILL-SCOPE-UNCONSULTED",
+   "detail": "A9 released its claim on F204-KILL-SCOPE-UNCONSULTED on 2026-11-19 with row(s) ['CL-796', 'CL-885', 'CL-886', 'CL-887', 'CL-889'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A9"
+  },
+  {
+   "cluster": "F205-VENUE-IDENTITY",
+   "detail": "F205-VENUE-IDENTITY OPEN to A4 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F206-MAKER-LIVE-PROBE",
+   "detail": "F206-MAKER-LIVE-PROBE OPEN to A7 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A7"
+  },
+  {
+   "cluster": "F207-TRADED-UNIVERSE-ONE-SOURCE",
+   "detail": "F207-TRADED-UNIVERSE-ONE-SOURCE OPEN to A12 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A12"
+  },
+  {
+   "cluster": "F21-GOVERNANCE-TOOLING",
+   "detail": "F21-GOVERNANCE-TOOLING OPEN to A5 since 2026-11-12: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F21-GOVERNANCE-TOOLING",
+   "detail": "A5 released its claim on F21-GOVERNANCE-TOOLING on 2026-11-20 with row(s) ['CL-981'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A5"
+  },
+  {
+   "cluster": "F214-CYCLE-STATION-STUBS",
+   "detail": "F214-CYCLE-STATION-STUBS OPEN to A5 since 2026-11-18: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F215-RELEASE-INTERIM",
+   "detail": "F215-RELEASE-INTERIM OPEN to A4 since 2026-11-18: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F216-RULE-PROGRAMME",
+   "detail": "F216-RULE-PROGRAMME OPEN to A3 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A3"
+  },
+  {
+   "cluster": "F219-OUTSIDE-REPAIR-PREDICTION",
+   "detail": "F219-OUTSIDE-REPAIR-PREDICTION OPEN to A14 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A14"
+  },
+  {
+   "cluster": "F22-HARNESS-HYGIENE",
+   "detail": "F22-HARNESS-HYGIENE OPEN to A5 since 2026-11-13: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F23-TESTING-ENGINE-LOG",
+   "detail": "F23-TESTING-ENGINE-LOG was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-785', 'CL-809'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F230-REJECTED-CELL-OUTCOMES",
+   "detail": "F230-REJECTED-CELL-OUTCOMES OPEN to A9 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A9"
+  },
+  {
+   "cluster": "F230-REJECTED-CELL-OUTCOMES",
+   "detail": "A9 released its claim on F230-REJECTED-CELL-OUTCOMES on 2026-11-20 with row(s) ['CL-880'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A9"
+  },
+  {
+   "cluster": "F231-BREAKTEST-LENS-UNWRITTEN",
+   "detail": "F231-BREAKTEST-LENS-UNWRITTEN was released by amos-assistant on 2026-11-19 and now holds open row(s) ['CL-881'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F232-COMMIT-STARVATION",
+   "detail": "F232-COMMIT-STARVATION OPEN to A12 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A12"
+  },
+  {
+   "cluster": "F233-CLOSE-LOCALISATION-COST",
+   "detail": "A13 released its claim on F233-CLOSE-LOCALISATION-COST on 2026-11-19 with row(s) ['CL-878', 'CL-987'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A13"
+  },
+  {
+   "cluster": "F234-LIVE-LANE-UNCHECKED",
+   "detail": "F234-LIVE-LANE-UNCHECKED OPEN to A12 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A12"
+  },
+  {
+   "cluster": "F234-LIVE-LANE-UNCHECKED",
+   "detail": "A12 released its claim on F234-LIVE-LANE-UNCHECKED on 2026-11-20 with row(s) ['CL-837'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A12"
+  },
+  {
+   "cluster": "F235-EXECUTION-DELAY-REFRESH",
+   "detail": "F235-EXECUTION-DELAY-REFRESH OPEN to A12 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A12"
+  },
+  {
+   "cluster": "F235-EXECUTION-DELAY-REFRESH",
+   "detail": "A12 released its claim on F235-EXECUTION-DELAY-REFRESH on 2026-11-20 with row(s) ['CL-869'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A12"
+  },
+  {
+   "cluster": "F236-R24-SIM-LEG-FROM-WORDS",
+   "detail": "F236-R24-SIM-LEG-FROM-WORDS OPEN to A6 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A6"
+  },
+  {
+   "cluster": "F237-CLOSE-PHASE-SPLIT",
+   "detail": "F237-CLOSE-PHASE-SPLIT OPEN to A10 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F238-WC-HEAD-DISAGREE",
+   "detail": "F238-WC-HEAD-DISAGREE OPEN to A15 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A15"
+  },
+  {
+   "cluster": "F238-WC-HEAD-DISAGREE",
+   "detail": "A15 released its claim on F238-WC-HEAD-DISAGREE on 2026-11-20 with row(s) ['CL-890'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A15"
+  },
+  {
+   "cluster": "F239-LOOP-NOOP-GATE-LEAK",
+   "detail": "F239-LOOP-NOOP-GATE-LEAK OPEN to A3 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A3"
+  },
+  {
+   "cluster": "F24-EVIDENCE-NOT-IN-THE-TREE",
+   "detail": "F24-EVIDENCE-NOT-IN-THE-TREE OPEN to A5 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F240-PILOT-UNIT-OTHER-CALLERS",
+   "detail": "F240-PILOT-UNIT-OTHER-CALLERS OPEN to A4 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F241-CLOSE-READS-ITS-ENVIRONMENT",
+   "detail": "F241-CLOSE-READS-ITS-ENVIRONMENT OPEN to A13 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A13"
+  },
+  {
+   "cluster": "F241-CLOSE-READS-ITS-ENVIRONMENT",
+   "detail": "A13 released its claim on F241-CLOSE-READS-ITS-ENVIRONMENT on 2026-11-20 with row(s) ['CL-899', 'CL-900'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A13"
+  },
+  {
+   "cluster": "F242-REGISTER-ORDER-STARTABLE-BLOCKER",
+   "detail": "F242-REGISTER-ORDER-STARTABLE-BLOCKER OPEN to A1 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A1"
+  },
+  {
+   "cluster": "F243-SECTION18-REGISTRATION-UNENFORCED",
+   "detail": "F243-SECTION18-REGISTRATION-UNENFORCED OPEN to A7 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A7"
+  },
+  {
+   "cluster": "F244-PYTEST-SHARED-BASETEMP",
+   "detail": "F244-PYTEST-SHARED-BASETEMP OPEN to A15 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A15"
+  },
+  {
+   "cluster": "F246-RULED-BEHAVIOUR-UNPLANTED",
+   "detail": "F246-RULED-BEHAVIOUR-UNPLANTED OPEN to A13 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A13"
+  },
+  {
+   "cluster": "F246-RULED-BEHAVIOUR-UNPLANTED",
+   "detail": "A13 released its claim on F246-RULED-BEHAVIOUR-UNPLANTED on 2026-11-20 with row(s) ['CL-920', 'CL-925', 'CL-934'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A13"
+  },
+  {
+   "cluster": "F247-CLAIM-RULING-CHECK-NEW-CLUSTER",
+   "detail": "F247-CLAIM-RULING-CHECK-NEW-CLUSTER OPEN to A4 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F248-EVT013-PERSISTENCE-LOSES-CHANGE",
+   "detail": "F248-EVT013-PERSISTENCE-LOSES-CHANGE OPEN to A1 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A1"
+  },
+  {
+   "cluster": "F249-ASK-READINESS-UNREADABLE-NO-CURE",
+   "detail": "F249-ASK-READINESS-UNREADABLE-NO-CURE OPEN to A6 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A6"
+  },
+  {
+   "cluster": "F25-GOV-CITED-RULINGS",
+   "detail": "F25-GOV-CITED-RULINGS was released by A10 on 2026-11-20 and now holds open row(s) ['CL-106', 'CL-918'] with no owner",
+   "kind": "ORPHAN",
+   "session": "A10"
+  },
+  {
+   "cluster": "F250-IDLE-SESSION-WAKE",
+   "detail": "F250-IDLE-SESSION-WAKE OPEN to A15 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A15"
+  },
+  {
+   "cluster": "F250-IDLE-SESSION-WAKE",
+   "detail": "A15 released its claim on F250-IDLE-SESSION-WAKE on 2026-11-20 with row(s) ['CL-926', 'CL-940'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A15"
+  },
+  {
+   "cluster": "F251-COPY-ARTIFACTS-UNCOPIED",
+   "detail": "F251-COPY-ARTIFACTS-UNCOPIED OPEN to A12 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A12"
+  },
+  {
+   "cluster": "F251-COPY-ARTIFACTS-UNCOPIED",
+   "detail": "A12 released its claim on F251-COPY-ARTIFACTS-UNCOPIED on 2026-11-20 with row(s) ['CL-931', 'CL-950'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A12"
+  },
+  {
+   "cluster": "F253-MOVED-REFUSAL-OUTSIDE-TURN",
+   "detail": "F253-MOVED-REFUSAL-OUTSIDE-TURN was released by amos-assistant on 2026-11-20 and now holds open row(s) ['CL-872'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F254-DATA-GATE-TURNOVER-PRIOR",
+   "detail": "F254-DATA-GATE-TURNOVER-PRIOR OPEN to A14 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A14"
+  },
+  {
+   "cluster": "F255-RUNTIME-ATTRIBUTION-DEAD-IMPORT",
+   "detail": "F255-RUNTIME-ATTRIBUTION-DEAD-IMPORT OPEN to A8 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A8"
+  },
+  {
+   "cluster": "F256-RULED-BEHAVIOUR-RESIDUE",
+   "detail": "F256-RULED-BEHAVIOUR-RESIDUE OPEN to A1 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A1"
+  },
+  {
+   "cluster": "F257-CLOSE-QUEUE-BACKLOG",
+   "detail": "F257-CLOSE-QUEUE-BACKLOG OPEN to A13 since 2026-11-20: no progress for 5 day(s) (last 2026-11-24; N = 3)",
+   "kind": "STALL",
+   "session": "A13"
+  },
+  {
+   "cluster": "F257-CLOSE-QUEUE-BACKLOG",
+   "detail": "A13 released its claim on F257-CLOSE-QUEUE-BACKLOG on 2026-11-20 with row(s) ['CL-946'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A13"
+  },
+  {
+   "cluster": "F259-PREREG-CRITERION-INFEASIBLE",
+   "detail": "F259-PREREG-CRITERION-INFEASIBLE was released by amos-assistant on 2026-11-20 and now holds open row(s) ['CL-951'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F26-ORDER-RACE-CLASSIFIER",
+   "detail": "F26-ORDER-RACE-CLASSIFIER was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-810'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F260-TURNOVER-TABLE-STALE",
+   "detail": "F260-TURNOVER-TABLE-STALE OPEN to A5 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F260-TURNOVER-TABLE-STALE",
+   "detail": "A5 released its claim on F260-TURNOVER-TABLE-STALE on 2026-11-20 with row(s) ['CL-955', 'CL-965'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A5"
+  },
+  {
+   "cluster": "F27-FAULT-INTAKE",
+   "detail": "F27-FAULT-INTAKE OPEN to A9 since 2026-11-13: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A9"
+  },
+  {
+   "cluster": "F27-FAULT-INTAKE",
+   "detail": "A9 released its claim on F27-FAULT-INTAKE on 2026-11-20 with row(s) ['CL-834', 'CL-939', 'CL-942', 'CL-986'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A9"
+  },
+  {
+   "cluster": "F28-LIVE-PATH-RESIDUE",
+   "detail": "F28-LIVE-PATH-RESIDUE OPEN to adaptive-apex-oneclick-prod-7a since 2026-11-02: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "adaptive-apex-oneclick-prod-7a"
+  },
+  {
+   "cluster": "F29-RESTATED-CACHES",
+   "detail": "F29-RESTATED-CACHES OPEN to A3 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A3"
+  },
+  {
+   "cluster": "F32-REGIME-LOOPS-NOT-RUNNING",
+   "detail": "F32-REGIME-LOOPS-NOT-RUNNING OPEN to A4 since 2026-11-16: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F32-REGIME-LOOPS-NOT-RUNNING",
+   "detail": "A4 released its claim on F32-REGIME-LOOPS-NOT-RUNNING on 2026-11-17 with row(s) ['CL-973'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A4"
+  },
+  {
+   "cluster": "F35-SITTING-RULING-ROUTE",
+   "detail": "F35-SITTING-RULING-ROUTE OPEN to A9 since 2026-11-13: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A9"
+  },
+  {
+   "cluster": "F35-SITTING-RULING-ROUTE",
+   "detail": "A9 released its claim on F35-SITTING-RULING-ROUTE on 2026-11-18 with row(s) ['CL-876', 'CL-945', 'CL-968', 'CL-971'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A9"
+  },
+  {
+   "cluster": "F43-TRUSTED-PREFIX-UNENFORCED",
+   "detail": "F43-TRUSTED-PREFIX-UNENFORCED OPEN to A1 since 2026-11-18: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A1"
+  },
+  {
+   "cluster": "F43-TRUSTED-PREFIX-UNENFORCED",
+   "detail": "A1 released its claim on F43-TRUSTED-PREFIX-UNENFORCED on 2026-11-19 with row(s) ['CL-957'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A1"
+  },
+  {
+   "cluster": "F45-CITATION-ARTIFACTS-PATH",
+   "detail": "F45-CITATION-ARTIFACTS-PATH OPEN to A10 since 2026-11-16: no progress for 13 day(s) (last 2026-11-16; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F46-REGISTER-SHAPE-UNWATCHED",
+   "detail": "F46-REGISTER-SHAPE-UNWATCHED OPEN to A4 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F46-REGISTER-SHAPE-UNWATCHED",
+   "detail": "A4 released its claim on F46-REGISTER-SHAPE-UNWATCHED on 2026-11-20 with row(s) ['CL-788'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A4"
+  },
+  {
+   "cluster": "F48-CITED-EVIDENCE-UNSTAGED",
+   "detail": "F48-CITED-EVIDENCE-UNSTAGED OPEN to A8 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A8"
+  },
+  {
+   "cluster": "F53-MILESTONE-UNSCORED",
+   "detail": "F53-MILESTONE-UNSCORED OPEN to A10 since 2026-11-16: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "A10"
+  },
+  {
+   "cluster": "F53-MILESTONE-UNSCORED",
+   "detail": "A10 released its claim on F53-MILESTONE-UNSCORED on 2026-11-17 with row(s) ['CL-825', 'CL-828'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A10"
+  },
+  {
+   "cluster": "F58-TRACKED-LIVE-STORES",
+   "detail": "F58-TRACKED-LIVE-STORES OPEN to A4 since 2026-11-12: no progress for 17 day(s) (last 2026-11-12; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F62-BOUNDARY-OWNER-CALLERS",
+   "detail": "F62-BOUNDARY-OWNER-CALLERS OPEN to A7 since 2026-11-19: no progress for 10 day(s) (last 2026-11-19; N = 3)",
+   "kind": "STALL",
+   "session": "A7"
+  },
+  {
+   "cluster": "F70-DATA-GAP-OPEN-ITEMS",
+   "detail": "F70-DATA-GAP-OPEN-ITEMS was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-784', 'CL-816'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F71-PERMISSION-OWNERS-DISAGREE",
+   "detail": "F71-PERMISSION-OWNERS-DISAGREE was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-221', 'CL-789'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F72-FILL-CAPTURE-UNSCHEDULED",
+   "detail": "F72-FILL-CAPTURE-UNSCHEDULED OPEN to A12 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A12"
+  },
+  {
+   "cluster": "F74-STANDING-REDS-UNOWNED",
+   "detail": "F74-STANDING-REDS-UNOWNED OPEN to A6 since 2026-11-16: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A6"
+  },
+  {
+   "cluster": "F74-STANDING-REDS-UNOWNED",
+   "detail": "A6 released its claim on F74-STANDING-REDS-UNOWNED on 2026-11-20 with row(s) ['CL-958', 'CL-961'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A6"
+  },
+  {
+   "cluster": "F76-BREADTH-RULING-WORDS",
+   "detail": "F76-BREADTH-RULING-WORDS OPEN to A4 since 2026-11-16: no progress for 13 day(s) (last 2026-11-16; N = 3)",
+   "kind": "STALL",
+   "session": "A4"
+  },
+  {
+   "cluster": "F79-VENUE-FILL-FIELDS",
+   "detail": "F79-VENUE-FILL-FIELDS OPEN to A5 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A5"
+  },
+  {
+   "cluster": "F80-CAPTURE-HOLE-BACKFILL",
+   "detail": "F80-CAPTURE-HOLE-BACKFILL OPEN to A9 since 2026-11-13: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A9"
+  },
+  {
+   "cluster": "F82-NON-US-EQUITY-COST",
+   "detail": "F82-NON-US-EQUITY-COST OPEN to A14 since 2026-11-19: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A14"
+  },
+  {
+   "cluster": "F84-QUOTE-SAMPLER-SESSION",
+   "detail": "F84-QUOTE-SAMPLER-SESSION OPEN to A7 since 2026-11-12: no progress for 16 day(s) (last 2026-11-13; N = 3)",
+   "kind": "STALL",
+   "session": "A7"
+  },
+  {
+   "cluster": "F85-US-REALTIME-ENTITLEMENT",
+   "detail": "F85-US-REALTIME-ENTITLEMENT OPEN to A9 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A9"
+  },
+  {
+   "cluster": "F85-US-REALTIME-ENTITLEMENT",
+   "detail": "A9 released its claim on F85-US-REALTIME-ENTITLEMENT on 2026-11-20 with row(s) ['CL-286', 'CL-741', 'CL-797'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A9"
+  },
+  {
+   "cluster": "F87-OCCASION-STALE-EVIDENCE",
+   "detail": "F87-OCCASION-STALE-EVIDENCE OPEN to A8 since 2026-11-13: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "A8"
+  },
+  {
+   "cluster": "F89-SEASONALITY-WINDOW",
+   "detail": "F89-SEASONALITY-WINDOW OPEN to adaptive-apex-oneclick-prod-55 since 2026-11-06: no progress for 11 day(s) (last 2026-11-18; N = 3)",
+   "kind": "STALL",
+   "session": "adaptive-apex-oneclick-prod-55"
+  },
+  {
+   "cluster": "F91-SESSION-ACCOUNTABILITY",
+   "detail": "F91-SESSION-ACCOUNTABILITY OPEN to A2 since 2026-11-13: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A2"
+  },
+  {
+   "cluster": "F91-SESSION-ACCOUNTABILITY",
+   "detail": "A2 released its claim on F91-SESSION-ACCOUNTABILITY on 2026-11-20 with row(s) ['CL-908', 'CL-982', 'CL-983', 'CL-985'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A2"
+  },
+  {
+   "cluster": "F94-ROLL-READS-PRINT-BOUNCE",
+   "detail": "F94-ROLL-READS-PRINT-BOUNCE OPEN to A12 since 2026-11-20: no progress for 9 day(s) (last 2026-11-20; N = 3)",
+   "kind": "STALL",
+   "session": "A12"
+  },
+  {
+   "cluster": "F94-ROLL-READS-PRINT-BOUNCE",
+   "detail": "A12 released its claim on F94-ROLL-READS-PRINT-BOUNCE on 2026-11-20 with row(s) ['CL-331'] still open",
+   "kind": "RELEASED_OPEN",
+   "session": "A12"
+  },
+  {
+   "cluster": "F95-PAPER-FX-NOTIONAL-FREE",
+   "detail": "F95-PAPER-FX-NOTIONAL-FREE was released by amos-assistant on 2026-11-17 and now holds open row(s) ['CL-801'] with no owner",
+   "kind": "ORPHAN",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "F96-SUITE-WRITES-REPO-CACHE",
+   "detail": "F96-SUITE-WRITES-REPO-CACHE OPEN to A3 since 2026-11-12: no progress for 12 day(s) (last 2026-11-17; N = 3), but 1 commit(s) name it in passing - look at: AMOS-vault:0adad7e",
+   "kind": "SECOND_LOOK",
+   "session": "A3"
+  },
+  {
+   "cluster": "F98-IN-PLACE-STORE-WRITES",
+   "detail": "F98-IN-PLACE-STORE-WRITES OPEN to A2 since 2026-11-12: no progress for 13 day(s) (last 2026-11-16; N = 3)",
+   "kind": "STALL",
+   "session": "A2"
+  },
+  {
+   "cluster": "F100-VAULT-READERS-UNPINNED",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F100-VAULT-READERS-UNPINNED OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F11-REGIME-MODULES-UNREACHED",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F11-REGIME-MODULES-UNREACHED OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F121-AGENT-LAW-HOOKS",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F121-AGENT-LAW-HOOKS OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F160-LIVE-DISPATCHER",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F160-LIVE-DISPATCHER OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F182-LIVE-DISK-UNWATCHED",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F182-LIVE-DISK-UNWATCHED OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F195-SILENT-BOOK-DAY",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F195-SILENT-BOOK-DAY OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F196-SIGNAL-DELAY-UNMEASURED",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F196-SIGNAL-DELAY-UNMEASURED OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F21-GOVERNANCE-TOOLING",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F21-GOVERNANCE-TOOLING OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F214-CYCLE-STATION-STUBS",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F214-CYCLE-STATION-STUBS OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F22-HARNESS-HYGIENE",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F22-HARNESS-HYGIENE OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F24-EVIDENCE-NOT-IN-THE-TREE",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F24-EVIDENCE-NOT-IN-THE-TREE OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F260-TURNOVER-TABLE-STALE",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F260-TURNOVER-TABLE-STALE OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "F79-VENUE-FILL-FIELDS",
+   "detail": "on rung 2 of the sanction ladder (3 refused act(s) in 14 days: 6d1cc3aa7c9c-0, 84de2fa4e72e-0, 681d2b256942-0) and holding F79-VENUE-FILL-FIELDS OPEN; the record goes to Hussain (addendum 943)",
+   "kind": "RUNG_TWO_HOLDING",
+   "session": "A5"
+  },
+  {
+   "cluster": "A10",
+   "detail": "A10 holds 3 OPEN hands with no close submitted (F149-AGENT-ROLE-REGISTRY#9, F15-PREMIUM-AND-BUCKET-ROUTE#4, F53-MILESTONE-UNSCORED#3); one cluster per context (CL-692 / R-CL667-1): release all but one",
+   "kind": "EXTRA_HANDS",
+   "session": "A10"
+  },
+  {
+   "cluster": "A2",
+   "detail": "A2 holds 3 OPEN hands with no close submitted (F03-DATA-GATE-GATES-NOTHING#6, F132-LOOP-SCHEDULER#4, F98-IN-PLACE-STORE-WRITES#7); one cluster per context (CL-692 / R-CL667-1): release all but one",
+   "kind": "EXTRA_HANDS",
+   "session": "A2"
+  },
+  {
+   "cluster": "A3",
+   "detail": "A3 holds 2 OPEN hands with no close submitted (F181-G62-GATES-NOTHING#1, F252-HANDSOFF-LAUNCHER#1); one cluster per context (CL-692 / R-CL667-1): release all but one",
+   "kind": "EXTRA_HANDS",
+   "session": "A3"
+  },
+  {
+   "cluster": "A4",
+   "detail": "A4 holds 5 OPEN hands with no close submitted (F104-NO-BACKUP#4, F123-SIZE-VERDICT-PREREG#3, F179-FUNNEL-TAIL-WINDOW#1, F180-G3-WRITER-OUTSIDE-SHAPE#1, F76-BREADTH-RULING-WORDS#2); one cluster per context (CL-692 / R-CL667-1): release all but one",
+   "kind": "EXTRA_HANDS",
+   "session": "A4"
+  },
+  {
+   "cluster": "A5",
+   "detail": "A5 holds 3 OPEN hands with no close submitted (F11-REGIME-MODULES-UNREACHED#1, F182-LIVE-DISK-UNWATCHED#2, F260-TURNOVER-TABLE-STALE#1); one cluster per context (CL-692 / R-CL667-1): release all but one",
+   "kind": "EXTRA_HANDS",
+   "session": "A5"
+  },
+  {
+   "cluster": "A6",
+   "detail": "A6 holds 2 OPEN hands with no close submitted (F184-FORWARD-EXPECTATION-BASIS#2, F57-ISUS-RESEARCH-PROXY#2); one cluster per context (CL-692 / R-CL667-1): release all but one",
+   "kind": "EXTRA_HANDS",
+   "session": "A6"
+  },
+  {
+   "cluster": "F05-SPAWN-ROUTE-AND-EDGE-MAP",
+   "detail": "F05-SPAWN-ROUTE-AND-EDGE-MAP OPEN to adaptive-apex-oneclick-prod-2f since 2026-10-17, a session the registry does not read as running: held by nobody at work",
+   "kind": "STOPPED_HOLDER",
+   "session": "adaptive-apex-oneclick-prod-2f"
+  },
+  {
+   "cluster": "F139-SUITE-TIME-ONE-RUNNER",
+   "detail": "F139-SUITE-TIME-ONE-RUNNER OPEN to adaptive-apex-oneclick-prod-0d since 2026-11-10, a session the registry does not read as running: held by nobody at work",
+   "kind": "STOPPED_HOLDER",
+   "session": "adaptive-apex-oneclick-prod-0d"
+  },
+  {
+   "cluster": "F147-NR7-SINGLE-VARIANT",
+   "detail": "F147-NR7-SINGLE-VARIANT OPEN to adaptive-apex-oneclick-prod-3c since 2026-11-10, a session the registry does not read as running: held by nobody at work",
+   "kind": "STOPPED_HOLDER",
+   "session": "adaptive-apex-oneclick-prod-3c"
+  },
+  {
+   "cluster": "F148-CONTINUITY-SPINE",
+   "detail": "F148-CONTINUITY-SPINE OPEN to adaptive-apex-oneclick-prod-6c since 2026-11-10, a session the registry does not read as running: held by nobody at work",
+   "kind": "STOPPED_HOLDER",
+   "session": "adaptive-apex-oneclick-prod-6c"
+  },
+  {
+   "cluster": "F28-LIVE-PATH-RESIDUE",
+   "detail": "F28-LIVE-PATH-RESIDUE OPEN to adaptive-apex-oneclick-prod-7a since 2026-11-02, a session the registry does not read as running: held by nobody at work",
+   "kind": "STOPPED_HOLDER",
+   "session": "adaptive-apex-oneclick-prod-7a"
+  },
+  {
+   "cluster": "F89-SEASONALITY-WINDOW",
+   "detail": "F89-SEASONALITY-WINDOW OPEN to adaptive-apex-oneclick-prod-55 since 2026-11-06, a session the registry does not read as running: held by nobody at work",
+   "kind": "STOPPED_HOLDER",
+   "session": "adaptive-apex-oneclick-prod-55"
+  },
+  {
+   "cluster": "CP-GATE-NORMALISE",
+   "detail": "CP-GATE-NORMALISE (open-items.md:261) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-804'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "CP-POSTONLY",
+   "detail": "CP-POSTONLY (open-items.md:187) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-803'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "CR-BARCLOSE-OWNER",
+   "detail": "CR-BARCLOSE-OWNER (open-items.md:270) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-62', 'CL-83', 'CL-182'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "CR-BOUNDARY-OWNER",
+   "detail": "CR-BOUNDARY-OWNER (open-items.md:269) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-95', 'CL-96', 'CL-184', 'CL-185'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "CR-CHECK-CAN-ANSWER",
+   "detail": "CR-CHECK-CAN-ANSWER (open-items.md:282) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-20', 'CL-88', 'CL-118', 'CL-119', 'CL-134', 'CL-136', 'CL-163', 'CL-349', 'CL-812'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "CR-CROSS-ASSET-PANEL",
+   "detail": "CR-CROSS-ASSET-PANEL (open-items.md:290) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-130', 'CL-811'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "CR-DATA-GATE",
+   "detail": "CR-DATA-GATE (open-items.md:316) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-39', 'CL-40', 'CL-41', 'CL-54', 'CL-308', 'CL-415', 'CL-814', 'CL-815'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "CR-PILOT-TRADE-UNIT",
+   "detail": "CR-PILOT-TRADE-UNIT (open-items.md:267) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-37', 'CL-38'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "CR-TRUSTED-PREFIX",
+   "detail": "CR-TRUSTED-PREFIX (open-items.md:294) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-142', 'CL-183', 'CL-482', 'CL-864', 'CL-873'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "HC-GOV-INTERVAL",
+   "detail": "HC-GOV-INTERVAL (open-items.md:245) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-93', 'CL-824'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "HC-PERSIST-ASK",
+   "detail": "HC-PERSIST-ASK (open-items.md:218) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-783', 'CL-786'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "HC-ZERO-TOLERANCE-RAISE",
+   "detail": "HC-ZERO-TOLERANCE-RAISE (open-items.md:252) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-114'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "M14-E24",
+   "detail": "M14-E24 (open-items.md:150) reads OPEN and no OPEN CL row in a cluster carries it (its CL members ['CL-798'] are all closed): close it with evidence, or give it a CL row through the door",
+   "kind": "UNOWNED_ITEM",
+   "session": "nobody"
+  },
+  {
+   "cluster": "addendum-705",
+   "detail": "addendum 705's LEFTOVERS block: 2 untagged LEFTOVERS line(s): F4-1/F4-2's switch leg cannot fail on the switch (`LIVE_DISA | a non-object body raised; a non-boolean `enabled` was coerce: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-706",
+   "detail": "addendum 706's LEFTOVERS block: 3 untagged LEFTOVERS line(s): a daemon writes a dated write-once universe snapshot every n | `ask_plants.jsonl` is E, not the census's W \u2014 `FIXED R-CL237 | the four stores born after the census are classed K, S, M, a: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-710",
+   "detail": "addendum 710's LEFTOVERS block: 1 untagged LEFTOVERS line(s): R-CL230-2, R-CL230-3 and R-CL251-1 wait on Hussain's confirm: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-e0"
+  },
+  {
+   "cluster": "addendum-711",
+   "detail": "addendum 711's LEFTOVERS block: 1 untagged LEFTOVERS line(s): R-CL243-1 and R-CL243-2 wait on Hussain's confirm \u2014 `RULING : tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-712",
+   "detail": "addendum 712's LEFTOVERS block: 1 untagged LEFTOVERS line(s): .: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-713",
+   "detail": "addendum 713's LEFTOVERS block: 1 untagged LEFTOVERS line(s): L26 (a), the haircut's unapplied consequent \u2014 `RULING ADD-67: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-719",
+   "detail": "addendum 719's LEFTOVERS block: 1 untagged LEFTOVERS line(s): `FOLDED_CL_IDS` was four short of the folded set at HEAD, tw: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-726",
+   "detail": "addendum 726's LEFTOVERS block: 1 untagged LEFTOVERS line(s): .: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-730",
+   "detail": "addendum 730's LEFTOVERS block: 1 untagged LEFTOVERS line(s): .: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-732",
+   "detail": "addendum 732's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the witness not yet rescaled - `FIXED CL-261` (BUILT; folded: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-18"
+  },
+  {
+   "cluster": "addendum-739",
+   "detail": "addendum 739's LEFTOVERS block: 2 untagged LEFTOVERS line(s): the two travelled files \u2014 `LIMIT \u2014 recorded here | their owner verified the lines and lands the rest of CL-258`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-8a"
+  },
+  {
+   "cluster": "addendum-748",
+   "detail": "addendum 748's LEFTOVERS block: 1 untagged LEFTOVERS line(s): .: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-766",
+   "detail": "addendum 766's LEFTOVERS block: 2 untagged LEFTOVERS line(s): The wrong 2026-10-03 supersede: an instance of CL-294, named | The unfolded-CL ratchet: prod-2f's 69de33b measured its lite: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-771",
+   "detail": "addendum 771's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the scorecard writer's SPEC SILENT bar fed `False` by `scrip: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-7a"
+  },
+  {
+   "cluster": "addendum-772",
+   "detail": "addendum 772's LEFTOVERS block: 3 untagged LEFTOVERS line(s): `cell_cost.derive_us_equity` still falls to FLOOR_OR_CONSTAN | F10's open row owns it (addendum 765's build)` | option (iv), registering SPY and EURUSD only and leaving gol: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-c5"
+  },
+  {
+   "cluster": "addendum-774",
+   "detail": "addendum 774's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the sampler's own `counted` statistic keys on grade, not ses: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-07"
+  },
+  {
+   "cluster": "addendum-782",
+   "detail": "addendum 782's LEFTOVERS block: 4 untagged LEFTOVERS line(s): OPEN, prod-18 / Hussain: the F91 ledger has no `ruled` event | OPEN, Hussain: the first live run of the writer (five cells: | OPEN, this cluster: CL-307 stays OPEN until the live run and: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-789",
+   "detail": "addendum 789's LEFTOVERS block: 2 untagged LEFTOVERS line(s): the cutover (adopt + the scheduled task onto `releases\\curre | arming the weekly probe's live send \u2014 `RULING CL-244 \u2014 R-CL2: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-c5"
+  },
+  {
+   "cluster": "addendum-814",
+   "detail": "addendum 814's LEFTOVERS block: 2 untagged LEFTOVERS line(s): F12-ENSEMBLE-STATION build \u2014 RULING CL-326, startable now on | the neighbours of the 24 bps line are untested by any real c: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-816",
+   "detail": "addendum 816's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the estate-wide census of in-place store writes under the st: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-818",
+   "detail": "addendum 818's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the series choice for loops, gates and the cross-asset panel: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "stays"
+  },
+  {
+   "cluster": "addendum-819",
+   "detail": "addendum 819's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the 23 test files that read the live vault the same way \u2014 FA: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-822",
+   "detail": "addendum 822's LEFTOVERS block: 1 untagged LEFTOVERS line(s): a chain of withdrawals is not followed \u2014 LIMIT.: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-823",
+   "detail": "addendum 823's LEFTOVERS block: 1 untagged LEFTOVERS line(s): rows written since the newest evidence snapshot are detected: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-850",
+   "detail": "addendum 850's LEFTOVERS block: 1 untagged LEFTOVERS line(s): everything depends on step 4, the regression-only gate, whic: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-859",
+   "detail": "addendum 859's LEFTOVERS block: 1 untagged LEFTOVERS line(s): step 4 needs R-CL244-12 break-tested and ruled \u2014 `RULING R-C: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-872",
+   "detail": "addendum 872's LEFTOVERS block: 2 untagged LEFTOVERS line(s): the backup's scope does not include the live-root registry f | adding it is a change to a ruled build`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-882",
+   "detail": "addendum 882's LEFTOVERS block: 1 untagged LEFTOVERS line(s): T2 and about 20 other registry readers do not read the void : tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-891",
+   "detail": "addendum 891's LEFTOVERS block: 2 untagged LEFTOVERS line(s): the install is checked by no watcher \u2014 `LIMIT \u2014 by design of | his registration is the act`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-903",
+   "detail": "addendum 903's LEFTOVERS block: 2 untagged LEFTOVERS line(s): a rollback by a writer who controls the records is detected, | Crosby and Wallach's condition`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-906",
+   "detail": "addendum 906's LEFTOVERS block: 2 untagged LEFTOVERS line(s): a full forgery made before the first anchoring night passes  | detected the next night, not prevented`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-907",
+   "detail": "addendum 907's LEFTOVERS block: 2 untagged LEFTOVERS line(s): the current release cannot be re-adopted until rebuilt \u2014 `LI | the cutover is Hussain's`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-908",
+   "detail": "addendum 908's LEFTOVERS block: 2 untagged LEFTOVERS line(s): the account's autoFx field reads false against his statement | the first fill settles it`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-912",
+   "detail": "addendum 912's LEFTOVERS block: 2 untagged LEFTOVERS line(s): spot gold is refused by symbol filing and not by a ruling on | a gold ruling is his if wanted`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-920",
+   "detail": "addendum 920's LEFTOVERS block: 2 untagged LEFTOVERS line(s): the GBP/USD spread is unpublished so the 20 bps is a floor \u2014 | the daily venue-fee loop reads the account's real tier`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "amos-assistant"
+  },
+  {
+   "cluster": "addendum-945",
+   "detail": "addendum 945's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the gate is RED on I4b: up to about 19 dates per break quart: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-8a"
+  },
+  {
+   "cluster": "addendum-993",
+   "detail": "addendum 993's LEFTOVERS block: 2 untagged LEFTOVERS line(s): the drift watch is logged, not built \u2014 `OPEN \u2014 CL-456 in F10 | the rule's P2 for BTC stays presented, not applied \u2014 `RULING: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-e0"
+  },
+  {
+   "cluster": "addendum-1069",
+   "detail": "addendum 1069's LEFTOVERS block: 5 untagged LEFTOVERS line(s): `CL-544` the missing NUL-tail guard in the readers, logged i | `CL-545` the exposure reader's last-row reduction, logged in | `CL-546` the run room's admitted 0 when the registry is abse: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-18"
+  },
+  {
+   "cluster": "addendum-1076",
+   "detail": "addendum 1076's LEFTOVERS block: 1 untagged LEFTOVERS line(s): `CL-530` the IBKR logout still pages nothing. This build giv: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-18"
+  },
+  {
+   "cluster": "addendum-1080",
+   "detail": "addendum 1080's LEFTOVERS block: 2 untagged LEFTOVERS line(s): R-CL470-2, the shadow gate carries the pin's series as a lit | the shipped markov_7 is beaten by marginal_56 on the uncappe: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-f7"
+  },
+  {
+   "cluster": "addendum-1082",
+   "detail": "addendum 1082's LEFTOVERS block: 1 untagged LEFTOVERS line(s): a SPY 1h file carries one after-hours bar a day, on which a : tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-2f"
+  },
+  {
+   "cluster": "addendum-1107",
+   "detail": "addendum 1107's LEFTOVERS block: 4 untagged LEFTOVERS line(s): mc_cl554_suite_time RED on the widened selection, cause not  | handed to amos-assistant with the record's tail, to be logge | mc_f06_trial_slots RED on the widened selection, cause not l: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-21"
+  },
+  {
+   "cluster": "addendum-1122",
+   "detail": "addendum 1122's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the close route starts no blind read: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-3d"
+  },
+  {
+   "cluster": "addendum-1125",
+   "detail": "addendum 1125's LEFTOVERS block: 3 untagged LEFTOVERS line(s): the reviewer's regression set: the history records only 7 fa | test_health_order_freshness reads red under a parallel run w | offered to amos-assistant to log`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "prod-3d"
+  },
+  {
+   "cluster": "addendum-1159",
+   "detail": "addendum 1159's LEFTOVERS block: 4 untagged LEFTOVERS line(s): `scripts/t2_live_run.py`'s three store reads (`_jsonl_rows`, | a torn non-NUL fragment glued by a later append is one UNPAR | the residue stays in the store and `row_integrity` names it : tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A7"
+  },
+  {
+   "cluster": "addendum-1175",
+   "detail": "addendum 1175's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the census is red on the working line now from A1's scripts/: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A10"
+  },
+  {
+   "cluster": "addendum-1189",
+   "detail": "addendum 1189's LEFTOVERS block: 5 untagged LEFTOVERS line(s): `tools/fold_clusters.py` `--waves` and `--status` still prin | the file was claimed whole by A3 during this build, and the  | no reader of an occasion's arrival: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A9"
+  },
+  {
+   "cluster": "addendum-1222",
+   "detail": "addendum 1222's LEFTOVERS block: 3 untagged LEFTOVERS line(s): G still writes its blocking gates last | the record keeps them now \u2014 `CL-689 \u2014 the reorder in handoff | test_volume_spike_exposure is red at HEAD on A4's scripts/me: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A9"
+  },
+  {
+   "cluster": "addendum-1227",
+   "detail": "addendum 1227's LEFTOVERS block: 2 untagged LEFTOVERS line(s): G still writes its blocking gates last | the record keeps them now \u2014 `CL-689 \u2014 DONE in addendum 1227`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A9"
+  },
+  {
+   "cluster": "addendum-1229",
+   "detail": "addendum 1229's LEFTOVERS block: 1 untagged LEFTOVERS line(s): test_f98_store_writes census red at HEAD, loops reaching han: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "now"
+  },
+  {
+   "cluster": "addendum-1233",
+   "detail": "addendum 1233's LEFTOVERS block: 1 untagged LEFTOVERS line(s): scratch.make_root reaches the alerts and executor loops thro: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A9"
+  },
+  {
+   "cluster": "addendum-1236",
+   "detail": "addendum 1236's LEFTOVERS block: 1 untagged LEFTOVERS line(s): scratch.make_root reaches the alerts and executor loops thro: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A9"
+  },
+  {
+   "cluster": "addendum-1249",
+   "detail": "addendum 1249's LEFTOVERS block: 4 untagged LEFTOVERS line(s): BHY at q 0.05 over each weekly judged batch (ruled, not yet  | needs a provisional pass until the week's batch closes) \u2014 `C | the basket lane at 4, after condition (b)'s net Sharpe on th: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A3"
+  },
+  {
+   "cluster": "addendum-1251",
+   "detail": "addendum 1251's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the basket lane at 4, after condition (b)'s net Sharpe on th: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A3"
+  },
+  {
+   "cluster": "addendum-1262",
+   "detail": "addendum 1262's LEFTOVERS block: 2 untagged LEFTOVERS line(s): provisional (b), a late row joins the next week's family, SE | the basket lane at 4, conditions (a) and (b) of f5c169cc \u2014 `: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A3"
+  },
+  {
+   "cluster": "addendum-1271",
+   "detail": "addendum 1271's LEFTOVERS block: 2 untagged LEFTOVERS line(s): tonight's reopened releases are released again through the t | the adopted nightly still runs pre-CL-756 code until a relea: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A9"
+  },
+  {
+   "cluster": "addendum-1275",
+   "detail": "addendum 1275's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the cause of the holds is not located: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A7"
+  },
+  {
+   "cluster": "addendum-1285",
+   "detail": "addendum 1285's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the D1 reader's test runs above nominal: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A8"
+  },
+  {
+   "cluster": "addendum-1293",
+   "detail": "addendum 1293's LEFTOVERS block: 1 untagged LEFTOVERS line(s): test_a's carry is CL-587's: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A7"
+  },
+  {
+   "cluster": "addendum-1334",
+   "detail": "addendum 1334's LEFTOVERS block: 1 untagged LEFTOVERS line(s): `.KO`, `.SW`, `.AS`, `.PA`, `.CO` and `.XETRA` read UNDETERM: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A1"
+  },
+  {
+   "cluster": "addendum-1338",
+   "detail": "addendum 1338's LEFTOVERS block: 1 untagged LEFTOVERS line(s): KRX's CSAT-day one-hour session shift is announced year by y: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A1"
+  },
+  {
+   "cluster": "addendum-1339",
+   "detail": "addendum 1339's LEFTOVERS block: 1 untagged LEFTOVERS line(s): MSCI against AAOIFI on the ratio denominators is DR02's ques: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A2"
+  },
+  {
+   "cluster": "addendum-1348",
+   "detail": "addendum 1348's LEFTOVERS block: RULING CL-676 names an OPEN row whose Needs a ruling cell asks for none, so the sitting cannot see the ask (FIX_DRILL 2026-10-13 rule 2): tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A9"
+  },
+  {
+   "cluster": "addendum-1353",
+   "detail": "addendum 1353's LEFTOVERS block: 2 untagged LEFTOVERS line(s): checks T and G remain most of a long close's hours, and this | splitting T from G time is logged as its own row`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-1366",
+   "detail": "addendum 1366's LEFTOVERS block: RULING CL-796 names an OPEN row whose Needs a ruling cell asks for none, so the sitting cannot see the ask (FIX_DRILL 2026-10-13 rule 2): tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A9"
+  },
+  {
+   "cluster": "addendum-1368",
+   "detail": "addendum 1368's LEFTOVERS block: 1 untagged LEFTOVERS line(s): record_ruling refuses CL-814 because addendum 1348 carries n: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A2"
+  },
+  {
+   "cluster": "addendum-1376",
+   "detail": "addendum 1376's LEFTOVERS block: 1 untagged LEFTOVERS line(s): ten other release gates at about twice their earlier time ar: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A1"
+  },
+  {
+   "cluster": "addendum-1377",
+   "detail": "addendum 1377's LEFTOVERS block: RULING CL-741 names an OPEN row whose Needs a ruling cell asks for none, so the sitting cannot see the ask (FIX_DRILL 2026-10-13 rule 2); RULING CL-797 names an OPEN row whose Needs a ruling cell asks for none, so the sitting cannot see the ask (FIX_DRILL 2026-10-13 rule 2): tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A9"
+  },
+  {
+   "cluster": "addendum-1381",
+   "detail": "addendum 1381's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the lines land when he has typed it`: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "UNASSIGNED"
+  },
+  {
+   "cluster": "addendum-1396",
+   "detail": "addendum 1396's LEFTOVERS block: 1 untagged LEFTOVERS line(s): R-CL858-1, the weekly roster read at the sweep start, was se: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A11"
+  },
+  {
+   "cluster": "addendum-1418",
+   "detail": "addendum 1418's LEFTOVERS block: 2 untagged LEFTOVERS line(s): R-F14L-4 waits for Hussain as a live-order-path change `RULI | The contact sent with the roster fetch waits for Hussain `RU: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A11"
+  },
+  {
+   "cluster": "addendum-1419",
+   "detail": "addendum 1419's LEFTOVERS block: 1 untagged LEFTOVERS line(s): R-CL814-2 is with Hussain `RULING CL-814` FILES. `adaptive_a: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A2"
+  },
+  {
+   "cluster": "addendum-1431",
+   "detail": "addendum 1431's LEFTOVERS block: 1 untagged LEFTOVERS line(s): the judge-of-its-date route, the only exact one in the simul: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A2"
+  },
+  {
+   "cluster": "addendum-1432",
+   "detail": "addendum 1432's LEFTOVERS block: 1 untagged LEFTOVERS line(s): whether a not-ready cell should be refused at all is F03's f: tag each line (FIX_DRILL.md, 2026-10-13) in a dated note under it",
+   "kind": "LEFTOVER_LOST",
+   "session": "A2"
+  }
+ ],
+ "half_finished": [
+  "F01-JUDGE-VALIDATION-SET",
+  "F02-GATES-THAT-CANNOT-FAIL",
+  "F03-DATA-GATE-GATES-NOTHING",
+  "F05-SPAWN-ROUTE-AND-EDGE-MAP",
+  "F06-TRIAL-REGISTRY-BLANK-SLOTS",
+  "F08-HUNT-BY-SHAPE",
+  "F09-LOOP-RECORD-UNTIMED",
+  "F10-LOOP-COST-INPUT",
+  "F100-VAULT-READERS-UNPINNED",
+  "F104-NO-BACKUP",
+  "F11-REGIME-MODULES-UNREACHED",
+  "F110-LEARNED-GATE-CR007",
+  "F117-STAGE-CENSUS-RECEIPTS",
+  "F118-RELEASE-GATE-CLEARING",
+  "F119-S28-RELEASE-FLOW",
+  "F12-ENSEMBLE-STATION",
+  "F120-NIGHTLY-OVER-ITS-LIMIT",
+  "F121-AGENT-LAW-HOOKS",
+  "F122-SIZE-BY-EVIDENCE-RULING",
+  "F123-SIZE-VERDICT-PREREG",
+  "F125-FORWARD-AUX-REPLAY",
+  "F127-HOLD-ROUTE-IN-PASS-READERS",
+  "F128-UNPRICED-T2-REGISTRATIONS",
+  "F13-BREADTH-AND-THEME",
+  "F131-INTRADAY-HORIZON",
+  "F132-LOOP-SCHEDULER",
+  "F139-SUITE-TIME-ONE-RUNNER",
+  "F14-VENDOR-FETCH-AND-TIME",
+  "F140-CLOSE-COST",
+  "F141-LIBRARY-RETIRED",
+  "F142-RULE-BREADTH",
+  "F147-NR7-SINGLE-VARIANT",
+  "F148-CONTINUITY-SPINE",
+  "F149-AGENT-ROLE-REGISTRY",
+  "F15-PREMIUM-AND-BUCKET-ROUTE",
+  "F150-SHARED-FILE-INTEGRITY",
+  "F156-DISCOVERED-BASIS-MISATTRIBUTED",
+  "F158-VRP-PATH-CACHE-KEY",
+  "F160-LIVE-DISPATCHER",
+  "F161-TEMP-SCRATCH-LITTER",
+  "F162-REENTRANT-TIME-LIMIT",
+  "F164-CLAUDE-MD-RESTRUCTURE",
+  "F166-LOOP-STAGES-LIVE-ROOT",
+  "F168-TRADING-FIRST",
+  "F169-VINTAGE-LEDGER-RESIDUE",
+  "F17-CREATION-FEEDBACK-CIRCUIT",
+  "F170-SHADOW-PROMOTION-NOT-APPLIED",
+  "F173-CUTOVER-MEASUREMENT",
+  "F175-REVERSION-EXITS",
+  "F176-MULTI-INSTRUMENT-LANE",
+  "F179-FUNNEL-TAIL-WINDOW",
+  "F180-G3-WRITER-OUTSIDE-SHAPE",
+  "F181-G62-GATES-NOTHING",
+  "F182-LIVE-DISK-UNWATCHED",
+  "F183-SHADOW-COMPARATOR-DEPLETION",
+  "F192-LEDGER-NUL-BYTE",
+  "F193-GATE-MEASUREMENT-UNCALLED",
+  "F194-SCREEN-KNOWN-CASES",
+  "F195-SILENT-BOOK-DAY",
+  "F196-SIGNAL-DELAY-UNMEASURED",
+  "F197-ASK-FOUR-STEP-UNCHECKED",
+  "F198-PILOT-TRADE-UNIT-WIRING",
+  "F199-PIT-REPLAY-PROOFS",
+  "F20-HEALTH-ESTATE",
+  "F200-MULTI-WRITER-APPEND-CENSUS",
+  "F201-FREEZE-BOARD-UNREAD",
+  "F202-NON-CL-OPEN-ROWS",
+  "F204-KILL-SCOPE-UNCONSULTED",
+  "F205-VENUE-IDENTITY",
+  "F206-MAKER-LIVE-PROBE",
+  "F207-TRADED-UNIVERSE-ONE-SOURCE",
+  "F21-GOVERNANCE-TOOLING",
+  "F214-CYCLE-STATION-STUBS",
+  "F215-RELEASE-INTERIM",
+  "F216-RULE-PROGRAMME",
+  "F219-OUTSIDE-REPAIR-PREDICTION",
+  "F22-HARNESS-HYGIENE",
+  "F230-REJECTED-CELL-OUTCOMES",
+  "F232-COMMIT-STARVATION",
+  "F233-CLOSE-LOCALISATION-COST",
+  "F234-LIVE-LANE-UNCHECKED",
+  "F235-EXECUTION-DELAY-REFRESH",
+  "F236-R24-SIM-LEG-FROM-WORDS",
+  "F237-CLOSE-PHASE-SPLIT",
+  "F238-WC-HEAD-DISAGREE",
+  "F239-LOOP-NOOP-GATE-LEAK",
+  "F24-EVIDENCE-NOT-IN-THE-TREE",
+  "F240-PILOT-UNIT-OTHER-CALLERS",
+  "F241-CLOSE-READS-ITS-ENVIRONMENT",
+  "F242-REGISTER-ORDER-STARTABLE-BLOCKER",
+  "F243-SECTION18-REGISTRATION-UNENFORCED",
+  "F244-PYTEST-SHARED-BASETEMP",
+  "F246-RULED-BEHAVIOUR-UNPLANTED",
+  "F247-CLAIM-RULING-CHECK-NEW-CLUSTER",
+  "F248-EVT013-PERSISTENCE-LOSES-CHANGE",
+  "F249-ASK-READINESS-UNREADABLE-NO-CURE",
+  "F250-IDLE-SESSION-WAKE",
+  "F251-COPY-ARTIFACTS-UNCOPIED",
+  "F254-DATA-GATE-TURNOVER-PRIOR",
+  "F255-RUNTIME-ATTRIBUTION-DEAD-IMPORT",
+  "F256-RULED-BEHAVIOUR-RESIDUE",
+  "F257-CLOSE-QUEUE-BACKLOG",
+  "F260-TURNOVER-TABLE-STALE",
+  "F27-FAULT-INTAKE",
+  "F28-LIVE-PATH-RESIDUE",
+  "F29-RESTATED-CACHES",
+  "F32-REGIME-LOOPS-NOT-RUNNING",
+  "F35-SITTING-RULING-ROUTE",
+  "F43-TRUSTED-PREFIX-UNENFORCED",
+  "F45-CITATION-ARTIFACTS-PATH",
+  "F46-REGISTER-SHAPE-UNWATCHED",
+  "F48-CITED-EVIDENCE-UNSTAGED",
+  "F53-MILESTONE-UNSCORED",
+  "F58-TRACKED-LIVE-STORES",
+  "F62-BOUNDARY-OWNER-CALLERS",
+  "F72-FILL-CAPTURE-UNSCHEDULED",
+  "F74-STANDING-REDS-UNOWNED",
+  "F76-BREADTH-RULING-WORDS",
+  "F79-VENUE-FILL-FIELDS",
+  "F80-CAPTURE-HOLE-BACKFILL",
+  "F82-NON-US-EQUITY-COST",
+  "F84-QUOTE-SAMPLER-SESSION",
+  "F85-US-REALTIME-ENTITLEMENT",
+  "F87-OCCASION-STALE-EVIDENCE",
+  "F89-SEASONALITY-WINDOW",
+  "F91-SESSION-ACCOUNTABILITY",
+  "F94-ROLL-READS-PRINT-BOUNCE",
+  "F98-IN-PLACE-STORE-WRITES"
+ ],
+ "run_on": "2026-11-29",
+ "scoreboard": {
+  "A1": {
+   "finished": 2,
+   "half_finished": 7,
+   "handed": 14,
+   "in_progress": 1,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "A10": {
+   "finished": 2,
+   "half_finished": 10,
+   "handed": 25,
+   "in_progress": 4,
+   "refusals": 1,
+   "reopened": 1,
+   "rung": 0
+  },
+  "A11": {
+   "finished": 0,
+   "half_finished": 2,
+   "handed": 3,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "A12": {
+   "finished": 0,
+   "half_finished": 9,
+   "handed": 11,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "A13": {
+   "finished": 0,
+   "half_finished": 5,
+   "handed": 8,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "A14": {
+   "finished": 0,
+   "half_finished": 5,
+   "handed": 10,
+   "in_progress": 1,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "A15": {
+   "finished": 0,
+   "half_finished": 5,
+   "handed": 7,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "A2": {
+   "finished": 4,
+   "half_finished": 9,
+   "handed": 18,
+   "in_progress": 1,
+   "refusals": 0,
+   "reopened": 1,
+   "rung": -1
+  },
+  "A3": {
+   "finished": 3,
+   "half_finished": 8,
+   "handed": 15,
+   "in_progress": 2,
+   "refusals": 1,
+   "reopened": 0,
+   "rung": 0
+  },
+  "A4": {
+   "finished": 3,
+   "half_finished": 18,
+   "handed": 22,
+   "in_progress": 0,
+   "refusals": 2,
+   "reopened": 1,
+   "rung": 1
+  },
+  "A5": {
+   "finished": 4,
+   "half_finished": 13,
+   "handed": 21,
+   "in_progress": 0,
+   "refusals": 3,
+   "reopened": 1,
+   "rung": 2
+  },
+  "A6": {
+   "finished": 1,
+   "half_finished": 8,
+   "handed": 19,
+   "in_progress": 5,
+   "refusals": 2,
+   "reopened": 5,
+   "rung": 1
+  },
+  "A7": {
+   "finished": 3,
+   "half_finished": 7,
+   "handed": 14,
+   "in_progress": 0,
+   "refusals": 1,
+   "reopened": 1,
+   "rung": 0
+  },
+  "A8": {
+   "finished": 3,
+   "half_finished": 9,
+   "handed": 17,
+   "in_progress": 2,
+   "refusals": 0,
+   "reopened": 1,
+   "rung": -1
+  },
+  "A9": {
+   "finished": 3,
+   "half_finished": 7,
+   "handed": 15,
+   "in_progress": 1,
+   "refusals": 1,
+   "reopened": 3,
+   "rung": 0
+  },
+  "adaptive-apex-oneclick-prod-07": {
+   "finished": 4,
+   "half_finished": 0,
+   "handed": 18,
+   "in_progress": 3,
+   "refusals": 0,
+   "reopened": 5,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-0d": {
+   "finished": 0,
+   "half_finished": 1,
+   "handed": 1,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 1,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-18": {
+   "finished": 5,
+   "half_finished": 0,
+   "handed": 17,
+   "in_progress": 2,
+   "refusals": 0,
+   "reopened": 2,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-21": {
+   "finished": 0,
+   "half_finished": 0,
+   "handed": 1,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-2f": {
+   "finished": 10,
+   "half_finished": 1,
+   "handed": 26,
+   "in_progress": 1,
+   "refusals": 0,
+   "reopened": 3,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-3c": {
+   "finished": 0,
+   "half_finished": 1,
+   "handed": 1,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 1,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-3d": {
+   "finished": 0,
+   "half_finished": 0,
+   "handed": 1,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-49": {
+   "finished": 7,
+   "half_finished": 0,
+   "handed": 18,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 1,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-53": {
+   "finished": 0,
+   "half_finished": 0,
+   "handed": 1,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-55": {
+   "finished": 0,
+   "half_finished": 1,
+   "handed": 2,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 1,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-6c": {
+   "finished": 2,
+   "half_finished": 1,
+   "handed": 3,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 1,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-7a": {
+   "finished": 0,
+   "half_finished": 1,
+   "handed": 11,
+   "in_progress": 6,
+   "refusals": 0,
+   "reopened": 7,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-8a": {
+   "finished": 6,
+   "half_finished": 0,
+   "handed": 23,
+   "in_progress": 3,
+   "refusals": 0,
+   "reopened": 4,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-92": {
+   "finished": 0,
+   "half_finished": 0,
+   "handed": 1,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-a1": {
+   "finished": 0,
+   "half_finished": 0,
+   "handed": 3,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-c5": {
+   "finished": 4,
+   "half_finished": 0,
+   "handed": 16,
+   "in_progress": 3,
+   "refusals": 0,
+   "reopened": 3,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-db": {
+   "finished": 1,
+   "half_finished": 0,
+   "handed": 1,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-e0": {
+   "finished": 2,
+   "half_finished": 0,
+   "handed": 24,
+   "in_progress": 1,
+   "refusals": 0,
+   "reopened": 5,
+   "rung": -1
+  },
+  "adaptive-apex-oneclick-prod-f7": {
+   "finished": 1,
+   "half_finished": 0,
+   "handed": 11,
+   "in_progress": 2,
+   "refusals": 0,
+   "reopened": 5,
+   "rung": -1
+  },
+  "amos-assistant": {
+   "finished": 0,
+   "half_finished": 0,
+   "handed": 130,
+   "in_progress": 15,
+   "refusals": 0,
+   "reopened": 11,
+   "rung": -1
+  },
+  "codex-f10-20261106": {
+   "finished": 0,
+   "half_finished": 0,
+   "handed": 1,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  },
+  "prod-f7": {
+   "finished": 0,
+   "half_finished": 0,
+   "handed": 1,
+   "in_progress": 0,
+   "refusals": 0,
+   "reopened": 0,
+   "rung": -1
+  }
+ },
+ "shadow": true,
+ "waiting_on_ruling": [
+  "F103-CACHE-PAIR-JOINT-READ",
+  "F153-BROKER-BAR-CUTOVER",
+  "F184-FORWARD-EXPECTATION-BASIS",
+  "F211-REGIME-STALL-UNGRADED",
+  "F252-HANDSOFF-LAUNCHER",
+  "F258-DATA-GATE-CAN-TEST-CONSTANT",
+  "F57-ISUS-RESEARCH-PROXY"
+ ]
+}

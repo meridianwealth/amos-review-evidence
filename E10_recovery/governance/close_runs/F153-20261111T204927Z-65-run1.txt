@@ -1,0 +1,11 @@
+HANDOFF CHECK F153-BROKER-BAR-CUTOVER (session A6, HEAD 9c243970): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_cl395_void_reach.py::test_the_census_finds_no_reader_that_bypasses_the_void_list [red at HEAD and in the live tree] - AssertionError: ['adaptive_apex/governance/gate_report.py']
+  ok  A  addendum 1164, 2 cited commit(s) at HEAD
+  ok  L  4 line(s), each tagged
+  ok  H  report received 2026-11-11
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_cl395_void_reach.py::test_the_census_finds_no_reader_that_bypasses_the_void_list over 87 commit(s) (22 code, 65 vault)
+RED CAUSE {"candidates": [], "cluster": "F154-SESSION-ROUTING-LINES", "commit": "3ca38e5e91d72072598366f5c33443e455ff1899", "evidence": "turned red by this session's own code commit 3ca38e5e91", "kind": "test", "label": "OWN", "probes": ["87:red", "87:unlinked red", "0:green", "43:green", "65:red", "54:green", "59:green", "62:red", "60:green", "61:green", "61:green", "62:red"], "red": "tests/test_cl395_void_reach.py::test_the_census_finds_no_reader_that_bypasses_the_void_list", "repo": "code", "session": "A6"}
+NOT CLOSED: F153-BROKER-BAR-CUTOVER stays OPEN to A6 — finish what is listed above

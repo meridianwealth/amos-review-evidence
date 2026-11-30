@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_register_schema_conformance.py::test_the_status_column_is_a_claim_from_a_declared_vocabulary` reads red since vault commit d7976af536 by A1 (F202-NON-CL-OPEN-ROWS)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F58-TRACKED-LIVE-STORES close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by vault commit d7976af536 of A1 (F202-NON-CL-OPEN-ROWS); probes 346:red, 346:unlinked red, 0:green, 173:green, 259:green, 302:green, 324:red, 313:green, 318:red, 315:green, 316:green, 317:red, 316:green, 317:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F202-NON-CL-OPEN-ROWS"
+}

@@ -1,0 +1,110 @@
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-wsbcto3c\estate_copy ... 19 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export d9080152d6bf -> <HOME>\AppData\Local\Temp\amos-release-inventory-wsbcto3c\releases\r20261110-d908015 ... 14 s, 2908 files, the folder is the commit
+  gate scripts/mc_alerts.py: GREEN rc 0 in 10.1 s
+  gate scripts/mc_ask_plants.py: GREEN rc 0 in 1.0 s
+  gate scripts/mc_cl123_regime_loops.py: GREEN rc 0 in 0.5 s
+  gate scripts/mc_cl132_sitting_route.py: GREEN rc 0 in 4.9 s
+  gate scripts/mc_cl196_ledger_raises.py: GREEN rc 0 in 11.0 s
+  gate scripts/mc_cl231_series_scope.py: GREEN rc 0 in 4.0 s
+  gate scripts/mc_append_only_monitor.py: GREEN rc 0 in 36.8 s
+  gate scripts/mc_cl237_ignore_designs.py: GREEN rc 0 in 3.7 s
+  gate scripts/mc_cl251_switch_observers.py: GREEN rc 0 in 4.0 s
+  gate scripts/mc_cl258_fidelity_readers.py: GREEN rc 0 in 5.7 s
+  gate scripts/mc_cl244_release_model.py: GREEN rc 0 in 43.5 s
+  gate scripts/mc_cl276_venue_fill_cost.py: GREEN rc 0 in 0.6 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 132.9 s
+  gate scripts/mc_cl265_cl270_rung.py: GREEN rc 0 in 324.6 s
+  gate scripts/mc_cl312_citation_site.py: GREEN rc 0 in 189.9 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 71.4 s
+  gate scripts/mc_cl378_sealed_suite.py: GREEN rc 0 in 26.0 s
+  gate scripts/mc_cl358_git_isolation.py: GREEN rc 0 in 83.0 s
+  gate scripts/mc_cl388_row_move.py: GREEN rc 0 in 43.8 s
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 4.1 s
+  gate scripts/mc_cl382_ruling_quote.py: GREEN rc 0 in 68.6 s
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 23.3 s
+  gate scripts/mc_cl406_adopt_negation.py: GREEN rc 0 in 6.7 s
+  gate scripts/mc_cl413_partial_scope.py: GREEN rc 0 in 34.2 s
+  gate scripts/mc_cl452_handoff_key.py: GREEN rc 0 in 3.6 s
+  gate scripts/mc_cl404_receipt_chain_anchor.py: RED rc 1 in 929.7 s
+  gate scripts/mc_cl405_receipt_chain_watch.py: GREEN rc 0 in 414.6 s
+  gate scripts/mc_cl242_sitting_reach.py: GREEN rc 0 in 1350.0 s
+  gate scripts/mc_cl464_fence_roots.py: GREEN rc 0 in 487.2 s
+  gate scripts/mc_cl491_baseline_reach.py: GREEN rc 0 in 48.1 s
+  gate scripts/mc_cl460_label_drift.py: TIMEOUT rc None in 900.9 s
+  gate scripts/mc_cl498_500_record_gaps.py: GREEN rc 0 in 11.3 s
+  gate scripts/mc_cl50_convention_circuit.py: GREEN rc 0 in 0.6 s
+  gate scripts/mc_cl540_daemon_pages.py: GREEN rc 0 in 2.6 s
+  gate scripts/mc_cl554_suite_time.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_cl572_close_queue.py: GREEN rc 0 in 4.3 s
+  gate scripts/mc_cl591_cl592_close_cost.py: GREEN rc 0 in 59.4 s
+  gate scripts/mc_closure_chain.py: GREEN rc 0 in 1.7 s
+  gate scripts/mc_cluster_status.py: GREEN rc 0 in 2.1 s
+  gate scripts/mc_cl505_mechanism_reading.py: GREEN rc 0 in 80.3 s
+  gate scripts/mc_f109_adopt_authority.py: GREEN rc 0 in 1129.6 s
+  gate scripts/mc_commit_route.py: GREEN rc 0 in 546.2 s
+  gate scripts/mc_f105_money_path_root.py: GREEN rc 0 in 173.3 s
+  gate scripts/mc_f108_environment_pins.py: GREEN rc 0 in 2.3 s
+  gate scripts/mc_f10_late_inputs.py: GREEN rc 0 in 0.4 s
+  gate scripts/mc_f121_agent_law.py: GREEN rc 0 in 125.8 s
+  gate scripts/mc_f129_activity_feed.py: GREEN rc 0 in 21.2 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.8 s
+  gate scripts/mc_f21_governance_tooling.py: GREEN rc 0 in 141.3 s
+  gate scripts/mc_f25_cited_rulings.py: GREEN rc 0 in 4.1 s
+  gate scripts/mc_f30_lens_reach.py: GREEN rc 0 in 58.1 s
+  gate scripts/mc_f22_harness_hygiene.py: GREEN rc 0 in 207.4 s
+  gate scripts/mc_f21_commit_route.py: GREEN rc 0 in 1559.3 s
+  gate scripts/mc_f41_struck_heading_parse.py: GREEN rc 0 in 269.3 s
+  gate scripts/mc_f44_merged_correction.py: GREEN rc 0 in 266.5 s
+  gate-slot WAIT scripts/mc_f46_register_shape.py: 60 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 4260 scripts/mc_cl242_sitting_reach.py since 2026-11-10T12:09:00Z; slot-1 pid 4260 scripts/mc_cl172_retire_option.py since 2026-11-10T11:05:32Z; slot-2 pid 8908 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-10T12:10:47Z; slot-3 pid 40472 scripts/mc_f36_stage_report_notes.py since 2026-11-10T11:56:37Z
+  gate scripts/mc_f45_citation_paths.py: GREEN rc 0 in 187.4 s
+  gate scripts/mc_f51_register_order_eol.py: GREEN rc 0 in 4.3 s
+  gate scripts/mc_f52_executor_writes.py: GREEN rc 0 in 63.7 s
+  gate scripts/mc_f54_opportunity_stage.py: GREEN rc 0 in 18.5 s
+  gate scripts/mc_f55_order_admission.py: GREEN rc 0 in 41.4 s
+  gate scripts/mc_f48_cited_evidence.py: GREEN rc 0 in 299.0 s
+  gate scripts/mc_f58_live_stores.py: GREEN rc 0 in 159.6 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 11.1 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.9 s
+  gate scripts/mc_f36_stage_report_notes.py: GREEN rc 0 in 1390.2 s
+  gate-slot WAIT scripts/mc_f46_register_shape.py: 600 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 4260 scripts/mc_cl242_sitting_reach.py since 2026-11-10T12:09:00Z; slot-1 pid 4260 scripts/mc_cl172_retire_option.py since 2026-11-10T11:05:32Z; slot-2 pid 8908 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-10T12:10:47Z; slot-3 pid 40472 scripts/mc_f56_done_credit.py since 2026-11-10T12:19:48Z
+  gate-slot WAIT scripts/mc_f46_register_shape.py: 660 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 4260 scripts/mc_cl242_sitting_reach.py since 2026-11-10T12:09:00Z; slot-1 pid 4260 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-10T12:21:42Z; slot-2 pid 8908 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-10T12:10:47Z; slot-3 pid 40472 scripts/mc_f56_done_credit.py since 2026-11-10T12:19:48Z
+  gate scripts/mc_f91_session_accountability.py: GREEN rc 0 in 279.3 s
+  gate scripts/mc_fault_intake.py: GREEN rc 0 in 48.1 s
+  gate scripts/mc_fix_loop_detector.py: GREEN rc 0 in 1.1 s
+  gate scripts/mc_f66_artifact_records.py: GREEN rc 0 in 643.3 s
+  gate scripts/mc_governance_interval.py: GREEN rc 0 in 2.8 s
+  gate scripts/mc_health_visibility.py: GREEN rc 0 in 1.5 s
+  gate scripts/mc_orchestration.py: GREEN rc 0 in 110.4 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.5 s
+  gate scripts/mc_rulings_queue.py: GREEN rc 0 in 2.6 s
+  gate scripts/mc_git_promotion.py: GREEN rc 0 in 386.8 s
+  gate scripts/mc_s28f_tree_binding.py: GREEN rc 0 in 372.3 s
+  gate scripts/mc_f46_register_shape.py: GREEN rc 0 in 828.0 s
+  gate scripts/mc_f56_done_credit.py: GREEN rc 0 in 1481.9 s
+  gate scripts/mc_s28f_worktree_tool.py: TIMEOUT rc None in 902.9 s
+  gate scripts/mc_f66b_scratch_and_sites.py: GREEN rc 0 in 1040.3 s
+  base: 9 of 84 gate(s), those failing at the head
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-i551xwym\estate_copy ... 18 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 48aebea5e901 -> <HOME>\AppData\Local\Temp\amos-release-inventory-i551xwym\releases\r20261110-48aebea ... 10 s, 2907 files, the folder is the commit
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 3.6 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 129.8 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 13.5 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 6.0 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.4 s
+  gate scripts/mc_cl460_label_drift.py: TIMEOUT rc None in 901.4 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 901.5 s
+  gate scripts/mc_s28f_worktree_tool.py: TIMEOUT rc None in 900.8 s
+  gate scripts/mc_cl404_receipt_chain_anchor.py: RED rc 1 in 1068.0 s
+HANDOFF CHECK F146-CITATION-JUNCTION-RESOLVE (session adaptive-apex-oneclick-prod-8a, HEAD d9080152): PASS
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  204 file(s) pass but for 1 red(s) another OPEN fault owns (R-F91-7): tests/test_r24_proposal_legs.py::test_the_nonconforming_note_count_only_falls_and_no_note_regresses [red at HEAD and in the live tree] -> CL-322 (F74-STANDING-REDS-UNOWNED, LEGACY); red only in the live tree (green at HEAD, another session's uncommitted lines): ['tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy']
+  ok  A  addendum 1111, 3 cited commit(s) at HEAD
+  ok  L  1 line(s), each tagged
+  ok  H  report received 2026-11-10
+  ok  G  75 of 84 selected gate(s) pass at the fold's head; RED before the fold, named: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 132.9 s, rc 1; base: budget 900 s, ran 129.8 s, rc 1]; scripts/mc_cl394_ruled_negation.py (RED at base and head; CL-585) [head: budget 900 s, ran 4.1 s, rc 1; base: budget 900 s, ran 3.6 s, rc 1]; scripts/mc_cl404_receipt_chain_anchor.py (RED at base and head; CL-565) [head: budget 3032 s, ran 929.7 s, rc 1; base: budget 3032 s, ran 1068.0 s, rc 1]; scripts/mc_cl460_label_drift.py (TIMEOUT at base and head; NO fault row names it) [head: budget 900 s, ran 900.9 s, rc None; base: budget 900 s, ran 901.4 s, rc None]; scripts/mc_f100_vault_readers.py (TIMEOUT at base and head; CL-462, CL-562) [head: budget 900 s, ran 900.8 s, rc None; base: budget 900 s, ran 901.5 s, rc None]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 11.1 s, rc 1; base: budget 900 s, ran 13.5 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 5.9 s, rc 1; base: budget 900 s, ran 6.0 s, rc 1]; scripts/mc_register_row_shape.py (RED at base and head; CL-509) [head: budget 900 s, ran 1.5 s, rc 1; base: budget 900 s, ran 1.4 s, rc 1]; scripts/mc_s28f_worktree_tool.py (TIMEOUT at base and head; NO fault row names it) [head: budget 900 s, ran 902.9 s, rc None; base: budget 900 s, ran 900.8 s, rc None]; 1 commit(s) set aside for their own close: F10-LOOP-COST-INPUT
+CLOSED F146-CITATION-JUNCTION-RESOLVE (adaptive-apex-oneclick-prod-8a, 2026-11-10); the nightly re-verifies it

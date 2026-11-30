@@ -1,0 +1,9 @@
+HANDOFF CHECK F80-CAPTURE-HOLE-BACKFILL (session A9, HEAD f301232f): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  3 failing test(s) of this cluster's selection: tests/test_register_order_is_derived.py::test_the_written_column_matches_what_the_register_implies [red at HEAD and in the live tree] - AssertionError: assert 1 == 0; tests/test_register_order_is_derived.py::test_done_ness_is_derived_from_status_and_cannot_disagree [red at HEAD and in the live tree] - AssertionError: G23: Status says settled=True but Order says done=False — the two have drifted apart; tests/test_register_order_is_derived.py::test_a_row_comes_AFTER_every_live_row_it_declares_as_a_blocker [red at HEAD and in the live tree] - AssertionError: L28 is ordered before its live blocker L32; red only in the live tree (green at HEAD, another session's uncommitted lines): ['tests/test_register_order_is_derived.py::test_every_live_row_carries_a_DISTINCT_positive_integer']
+  ok  A  addendum 1201, 5 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-13
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_register_order_is_derived.py::test_every_live_row_carries_a_DISTINCT_positive_integer over 622 commit(s) (354 code, 268 vault)

@@ -1,0 +1,34 @@
+  seeded BTC-USD  5884 bars, last 2026-08-21
+  seeded BTC-USD/USD-DEFLATED5884 bars, last 2026-08-21
+  seeded ETH-USD  4037 bars, last 2026-08-25
+  seeded ETH-USD/USD-DEFLATED4037 bars, last 2026-08-25
+  seeded ADA-USD  3250 bars, last 2026-08-25
+  seeded ADA-USD/USD-DEFLATED3250 bars, last 2026-08-25
+  seeded ATOM-USD 2721 bars, last 2026-08-25
+  seeded ATOM-USD/USD-DEFLATED2721 bars, last 2026-08-25
+  seeded AVAX-USD 2210 bars, last 2026-08-25
+  seeded AVAX-USD/USD-DEFLATED2210 bars, last 2026-08-25
+  seeded DOT-USD  2196 bars, last 2026-08-25
+  seeded DOT-USD/USD-DEFLATED2196 bars, last 2026-08-25
+  seeded LINK-USD 3262 bars, last 2026-08-25
+  seeded LINK-USD/USD-DEFLATED3262 bars, last 2026-08-25
+  seeded SOL-USD  2327 bars, last 2026-08-24
+  seeded SOL-USD/USD-DEFLATED2327 bars, last 2026-08-24
+  seeded XLM-USD  4403 bars, last 2026-08-25
+  seeded XLM-USD/USD-DEFLATED4403 bars, last 2026-08-25
+  seeded XRP-USD  4769 bars, last 2026-08-25
+  seeded XRP-USD/USD-DEFLATED4769 bars, last 2026-08-25
+  seed stitch: widest gap 82 day(s) between the EOD cache and today, recorded per row as seed_gap_days
+  polling every 60s -> regime_loop_calls.jsonl
+
+  USD-deflated twins refused: UUP last bar 2026-08-21, 82d old
+  12:22:00  ADA-USD  LOW_VOLATILITY_RANGE  px=0.18         as_of=2026-08-25
+  12:22:00  ATOM-USD LOW_VOLATILITY_RANGE  px=1.43         as_of=2026-08-25
+  12:22:00  AVAX-USD LOW_VOLATILITY_RANGE  px=8.57         as_of=2026-08-25
+  12:22:00  DOT-USD  LOW_VOLATILITY_RANGE  px=0.85         as_of=2026-08-25
+  12:22:00  ETH-USD  VOLATILE_ADVANCE      px=2054.96      as_of=2026-08-25
+  12:22:00  LINK-USD LOW_VOLATILITY_RANGE  px=10.38        as_of=2026-08-25
+  12:22:00  SOL-USD  LOW_VOLATILITY_RANGE  px=83.76        as_of=2026-08-24
+  12:22:00  BTC-USD  LOW_VOLATILITY_RANGE  px=73944.80     as_of=2026-08-21
+  12:22:00  XLM-USD  LOW_VOLATILITY_RANGE  px=0.15         as_of=2026-08-25
+  12:22:00  XRP-USD  VOLATILE_ADVANCE      px=1.06         as_of=2026-08-25

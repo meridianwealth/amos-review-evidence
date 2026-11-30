@@ -1,0 +1,123 @@
+  gate record: 12 of 84 head gate(s) read from the record for d9080152 (12 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-o6428h8k\estate_copy ... 33 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export d9080152d6bf -> <HOME>\AppData\Local\Temp\amos-release-inventory-o6428h8k\releases\r20261110-d908015 ... 24 s, 2908 files, the folder is the commit
+  gate scripts/mc_cl265_cl270_rung.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl312_citation_site.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl358_git_isolation.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl378_sealed_suite.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_cl242_sitting_reach.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_cl242_sitting_reach\3edbe466e544d4c2; slot-0 pid 40472 scripts/mc_cl242_sitting_reach.py (same bytes in flight) since 2026-11-10T11:22:16Z  gate-slot WAIT scripts/mc_cl404_receipt_chain_anchor.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_cl404_receipt_chain_anchor\d6d85787f4195625; slot-0 pid 40472 scripts/mc_cl404_receipt_chain_anchor.py (same bytes in flight) since 2026-11-10T11:22:16Z
+
+  gate scripts/mc_cl382_ruling_quote.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl388_row_move.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 4.5 s
+  gate scripts/mc_cl400_live_store_head.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 137.8 s
+  gate scripts/mc_cl406_adopt_negation.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl413_partial_scope.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl452_handoff_key.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_cl405_receipt_chain_watch.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_cl405_receipt_chain_watch\cf9564e50fefcdf0; slot-0 pid 40472 scripts/mc_cl405_receipt_chain_watch.py (same bytes in flight) since 2026-11-10T11:31:17Z
+  gate-slot WAIT scripts/mc_cl460_label_drift.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_cl460_label_drift\5ff50253fc1a5630; slot-0 pid 40472 scripts/mc_cl460_label_drift.py (same bytes in flight) since 2026-11-10T11:32:21Z
+  gate scripts/mc_cl405_receipt_chain_watch.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_cl404_receipt_chain_anchor.py: 60 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 4260 scripts/mc_adopt_under_cooldown.py since 2026-11-10T11:05:32Z; slot-1 pid 4260 scripts/mc_cl172_retire_option.py since 2026-11-10T11:05:32Z; slot-2 pid 40472 scripts/mc_cl242_sitting_reach.py since 2026-11-10T11:22:17Z; slot-3 pid 40472 scripts/mc_f109_adopt_authority.py since 2026-11-10T11:37:46Z
+  gate-slot WAIT scripts/mc_cl464_fence_roots.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_cl464_fence_roots\48ed82673c2d2c9d; slot-0 pid 40472 scripts/mc_cl464_fence_roots.py (same bytes in flight) since 2026-11-10T11:38:12Z
+  gate scripts/mc_cl242_sitting_reach.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_cl404_receipt_chain_anchor.py: 420 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 4260 scripts/mc_adopt_under_cooldown.py since 2026-11-10T11:05:32Z; slot-1 pid 4260 scripts/mc_cl172_retire_option.py since 2026-11-10T11:05:32Z; slot-2 pid 40472 scripts/mc_f21_commit_route.py since 2026-11-10T11:44:47Z; slot-3 pid 40472 scripts/mc_f109_adopt_authority.py since 2026-11-10T11:37:46Z
+  gate-slot WAIT scripts/mc_f109_adopt_authority.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f109_adopt_authority\fc7181f9481c490f; slot-0 pid 40472 scripts/mc_f109_adopt_authority.py (same bytes in flight) since 2026-11-10T11:37:46Z
+  gate scripts/mc_cl464_fence_roots.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl491_baseline_reach.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl498_500_record_gaps.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_cl505_mechanism_reading.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_cl505_mechanism_reading\3179600b847d30a9; slot-0 pid 40472 scripts/mc_cl505_mechanism_reading.py (same bytes in flight) since 2026-11-10T11:47:23Z
+  gate scripts/mc_cl505_mechanism_reading.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl50_convention_circuit.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl540_daemon_pages.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl554_suite_time.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl572_close_queue.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl591_cl592_close_cost.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_closure_chain.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cluster_status.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_commit_route.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_commit_route\add8cd7258faa7b5; slot-0 pid 40472 scripts/mc_commit_route.py (same bytes in flight) since 2026-11-10T11:48:43Z
+  gate scripts/mc_f109_adopt_authority.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_cl404_receipt_chain_anchor.py: 1141 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 4260 scripts/mc_adopt_under_cooldown.py since 2026-11-10T11:05:32Z; slot-1 pid 4260 scripts/mc_cl172_retire_option.py since 2026-11-10T11:05:32Z; slot-2 pid 40472 scripts/mc_f21_commit_route.py since 2026-11-10T11:44:47Z; slot-3 pid 40472 scripts/mc_f36_stage_report_notes.py since 2026-11-10T11:56:37Z
+  gate-slot WAIT scripts/mc_f21_commit_route.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f21_commit_route\308a89155ff2dc52; slot-0 pid 40472 scripts/mc_f21_commit_route.py (same bytes in flight) since 2026-11-10T11:44:47Z
+  gate scripts/mc_commit_route.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f100_vault_readers.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f100_vault_readers\695de20a345e9168; slot-0 pid 40472 scripts/mc_f100_vault_readers.py (same bytes in flight) since 2026-11-10T11:48:44Z
+  gate scripts/mc_cl460_label_drift.py: GREEN rc 0 in 889.4 s
+  gate scripts/mc_f105_money_path_root.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f108_environment_pins.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f10_late_inputs.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f121_agent_law.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f129_activity_feed.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f21_governance_tooling.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f21_governance_tooling\4e627dac3009cc20; slot-0 pid 40472 scripts/mc_f21_governance_tooling.py (same bytes in flight) since 2026-11-10T12:03:15Z
+  gate scripts/mc_f21_governance_tooling.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f22_harness_hygiene.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f22_harness_hygiene\4268af7d2d25fd51; slot-0 pid 40472 scripts/mc_f22_harness_hygiene.py (same bytes in flight) since 2026-11-10T12:03:45Z
+  gate scripts/mc_f22_harness_hygiene.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f25_cited_rulings.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f30_lens_reach.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f41_struck_heading_parse.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f41_struck_heading_parse\56e9fc8dc402767f; slot-0 pid 40472 scripts/mc_f41_struck_heading_parse.py (same bytes in flight) since 2026-11-10T12:06:40Z
+  gate-slot WAIT scripts/mc_cl404_receipt_chain_anchor.py: 1922 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 4260 scripts/mc_cl242_sitting_reach.py since 2026-11-10T12:09:00Z; slot-1 pid 4260 scripts/mc_cl172_retire_option.py since 2026-11-10T11:05:32Z; slot-2 pid 40472 scripts/mc_f21_commit_route.py since 2026-11-10T11:44:47Z; slot-3 pid 40472 scripts/mc_f36_stage_report_notes.py since 2026-11-10T11:56:37Z
+  gate scripts/mc_f21_commit_route.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f41_struck_heading_parse.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f44_merged_correction.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f36_stage_report_notes.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f36_stage_report_notes\08a3ec0b691e44ad; slot-0 pid 40472 scripts/mc_f36_stage_report_notes.py (same bytes in flight) since 2026-11-10T11:56:36Z
+  gate-slot WAIT scripts/mc_f45_citation_paths.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f45_citation_paths\9baf6bd76ceb50d8; slot-0 pid 40472 scripts/mc_f45_citation_paths.py (same bytes in flight) since 2026-11-10T12:11:09Z
+  gate scripts/mc_f45_citation_paths.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f48_cited_evidence.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f48_cited_evidence\1a59cd9de2957284; slot-0 pid 40472 scripts/mc_f48_cited_evidence.py (same bytes in flight) since 2026-11-10T12:11:39Z
+  gate scripts/mc_f48_cited_evidence.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f51_register_order_eol.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f52_executor_writes.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f54_opportunity_stage.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f55_order_admission.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f58_live_stores.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f58_live_stores\80ab10ddc9eb0d99; slot-0 pid 40472 scripts/mc_f58_live_stores.py (same bytes in flight) since 2026-11-10T12:16:26Z
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.9 s
+  gate scripts/mc_f58_live_stores.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 10.5 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.7 s
+  gate-slot WAIT scripts/mc_f66_artifact_records.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f66_artifact_records\58b1836040e1b0e3; slot-0 pid 40472 scripts/mc_f66_artifact_records.py (same bytes in flight) since 2026-11-10T12:16:39Z
+  gate scripts/mc_f36_stage_report_notes.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f91_session_accountability.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f91_session_accountability\511f799186e52b2b; slot-0 pid 40472 scripts/mc_f91_session_accountability.py (same bytes in flight) since 2026-11-10T12:19:23Z
+  gate-slot WAIT scripts/mc_f46_register_shape.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f46_register_shape\e798b75b548326de; slot-0 pid 40472 scripts/mc_f46_register_shape.py (same bytes in flight) since 2026-11-10T12:10:47Z
+  gate scripts/mc_f91_session_accountability.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_cl404_receipt_chain_anchor.py: RED rc 1 in 834.3 s
+  gate scripts/mc_fault_intake.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_fix_loop_detector.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f56_done_credit.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f56_done_credit\671de15e9a32c114; slot-0 pid 40472 scripts/mc_f56_done_credit.py (same bytes in flight) since 2026-11-10T12:19:48Z
+  gate-slot WAIT scripts/mc_git_promotion.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_git_promotion\a0164850d943f17f; slot-0 pid 40472 scripts/mc_git_promotion.py (same bytes in flight) since 2026-11-10T12:24:53Z
+  gate scripts/mc_f66_artifact_records.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_governance_interval.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_health_visibility.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_orchestration.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_orchestration\425221f30c44006e; slot-0 pid 40472 scripts/mc_orchestration.py (same bytes in flight) since 2026-11-10T12:27:27Z
+  gate scripts/mc_orchestration.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.5 s
+  gate scripts/mc_rulings_queue.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_s28f_tree_binding.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_s28f_tree_binding\05d166e801982468; slot-0 pid 40472 scripts/mc_s28f_tree_binding.py (same bytes in flight) since 2026-11-10T12:29:22Z
+  gate scripts/mc_git_promotion.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_s28f_worktree_tool.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_s28f_worktree_tool\8148db628208a6d5; slot-0 pid 40472 scripts/mc_s28f_worktree_tool.py (same bytes in flight) since 2026-11-10T12:31:20Z
+  gate scripts/mc_s28f_tree_binding.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f46_register_shape.py (same bytes in flight): 960 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f46_register_shape\e798b75b548326de; slot-0 pid 40472 scripts/mc_f46_register_shape.py (same bytes in flight) since 2026-11-10T12:10:47Z
+  gate scripts/mc_f46_register_shape.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f66b_scratch_and_sites.py (same bytes in flight): 60 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f66b_scratch_and_sites\c57c85bdb812d18d; slot-0 pid 40472 scripts/mc_f66b_scratch_and_sites.py (same bytes in flight) since 2026-11-10T12:38:30Z
+  gate-slot WAIT scripts/mc_f56_done_credit.py (same bytes in flight): 960 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f56_done_credit\671de15e9a32c114; slot-0 pid 40472 scripts/mc_f56_done_credit.py (same bytes in flight) since 2026-11-10T12:19:48Z
+  gate scripts/mc_f56_done_credit.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_s28f_worktree_tool.py: GREEN rc 0 in 458.8 s
+  gate-slot WAIT scripts/mc_f66b_scratch_and_sites.py (same bytes in flight): 960 s waited for one of 1 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod\inflight\mc_f66b_scratch_and_sites\c57c85bdb812d18d; slot-0 pid 40472 scripts/mc_f66b_scratch_and_sites.py (same bytes in flight) since 2026-11-10T12:38:30Z
+  gate scripts/mc_f66b_scratch_and_sites.py: GREEN read from the record (same bytes ran meanwhile)
+  base: 7 of 84 gate(s), those failing at the head
+  gate record: 5 of 7 base gate(s) read from the record for d8eea248cd (5 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-djygwgiu\estate_copy ... 18 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export d8eea248cd48 -> <HOME>\AppData\Local\Temp\amos-release-inventory-djygwgiu\releases\r20261110-d8eea24 ... 10 s, 2893 files, the folder is the commit
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.6 s
+  gate scripts/mc_cl404_receipt_chain_anchor.py: RED rc 1 in 1067.7 s
+HANDOFF CHECK F10-LOOP-COST-INPUT (session adaptive-apex-oneclick-prod-8a, HEAD d9080152): PASS
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  777 file(s) pass but for 1 red(s) another OPEN fault owns (R-F91-7): tests/test_r24_proposal_legs.py::test_the_nonconforming_note_count_only_falls_and_no_note_regresses [red at HEAD and in the live tree] -> CL-322 (F74-STANDING-REDS-UNOWNED, LEGACY); red only in the live tree (green at HEAD, another session's uncommitted lines): ['tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy']
+  ok  A  addendum 1094, 6 cited commit(s) at HEAD
+  ok  L  1 line(s), each tagged
+  ok  H  close-only hand, the builder's report received 2026-11-09
+  ok  G  77 of 84 selected gate(s) pass at the fold's head; RED before the fold, named: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 137.8 s, rc 1]; scripts/mc_cl394_ruled_negation.py (RED at base and head; CL-585) [head: budget 900 s, ran 4.5 s, rc 1]; scripts/mc_cl404_receipt_chain_anchor.py (RED at base and head; CL-565) [head: budget 3032 s, ran 834.3 s, rc 1; base: budget 3032 s, ran 1067.7 s, rc 1]; scripts/mc_f100_vault_readers.py (TIMEOUT at base and head; CL-462, CL-562) [head: budget 900 s, ran 900.9 s, rc None; base: budget 900 s, ran 900.6 s, rc None]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 10.5 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 5.7 s, rc 1]; scripts/mc_register_row_shape.py (RED at base and head; CL-509) [head: budget 900 s, ran 1.5 s, rc 1]
+CLOSED F10-LOOP-COST-INPUT (adaptive-apex-oneclick-prod-8a, 2026-11-10); the nightly re-verifies it

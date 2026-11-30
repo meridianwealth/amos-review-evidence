@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_cl134_salted_hash_seeds.py::test_the_real_tree_has_no_unexplained_hash_call_and_no_stale_allowance` reads red since code commit e17dee4337 by A7 (F184-FORWARD-EXPECTATION-BASIS)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F104-NO-BACKUP close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit e17dee4337 of A7 (F184-FORWARD-EXPECTATION-BASIS); refined from the selected commit 9e5049c7d0 over 20 unselected commits; probes 70:red, 70:unlinked red, 0:green, 35:red, 17:red, 8:red, 4:green, 6:green, 7:green, 7:green, 8:red, refine 10:green, refine 15:red, refine 12:green, refine 13:red, refine 12:green, refine 13:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F184-FORWARD-EXPECTATION-BASIS"
+}

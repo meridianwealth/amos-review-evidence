@@ -1,0 +1,1 @@
+{"pid": 27868, "script": "scripts/loop_tester.py", "log": "data/tester/loop_run.log", "started_at": 1795148260, "create_time": 1795148260.312065, "git_commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc", "source_fp": "4de1c0b961a72726", "release": "r20261118-9af1181", "root": "C:\\dev\\AdaptiveApex\\releases\\r20261118-9af1181"}

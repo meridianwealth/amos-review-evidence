@@ -1,0 +1,1 @@
+{"pid": 6380, "script": "scripts/cross_asset_loop.py", "log": "data/loop_state/cross_asset_run.log", "started_at": 1795148315, "create_time": 1795148315.67124, "git_commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc", "source_fp": "cb24d12ad63ea854", "release": "r20261118-9af1181", "root": "C:\\dev\\AdaptiveApex\\releases\\r20261118-9af1181"}

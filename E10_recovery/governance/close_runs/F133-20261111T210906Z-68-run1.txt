@@ -1,0 +1,83 @@
+  gate record: 162 of 220 head gate(s) read from the record for c1991be5ba (162 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-of6gnavm\estate_copy ... 19 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export c1991be5ba5c -> <HOME>\AppData\Local\Temp\amos-release-inventory-of6gnavm\releases\r20261112-c1991be ... 13 s, 3076 files, the folder is the commit
+  gate scripts/mc_cl172_frozen_stop.py: NEEDS_ARGS rc 2 in 0.3 s
+  gate scripts/mc_cl199_forward_stopout.py: NEEDS_ARGS rc 2 in 0.2 s
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 3.0 s
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 60 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f102_averaged_trading.py since 2026-11-12T07:52:08Z (PID gone); slot-1 pid 68988 scripts/mc_f13_breadth.py since 2026-11-12T09:43:34Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f13_breadth.py since 2026-11-12T09:49:38Z
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 104.8 s
+  gate scripts/mc_cl396_g4_accounting.py: GREEN rc 0 in 325.6 s
+  gate scripts/mc_cl460_label_drift.py: GREEN rc 0 in 681.8 s
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 960 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f102_averaged_trading.py since 2026-11-12T07:52:08Z (PID gone); slot-1 pid 68988 scripts/mc_f13_breadth.py since 2026-11-12T09:43:34Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f13_breadth.py since 2026-11-12T09:49:38Z
+  gate scripts/mc_cl486_forward_aux_replay.py: GREEN rc 0 in 749.8 s
+  gate scripts/mc_cl517_intraday_family.py: GREEN rc 0 in 33.5 s
+  gate scripts/mc_f13_breadth.py: GREEN rc 0 in 1136.1 s
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 1140 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f21_commit_route.py since 2026-11-12T10:07:51Z (PID gone); slot-1 pid 68988 scripts/mc_f13_breadth.py since 2026-11-12T09:43:34Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f21_commit_route.py since 2026-11-12T10:08:34Z
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 1260 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f21_commit_route.py since 2026-11-12T10:07:51Z (PID gone); slot-1 pid 68988 scripts/mc_f29_restated_caches.py since 2026-11-12T10:10:30Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f21_commit_route.py since 2026-11-12T10:08:34Z
+  gate scripts/mc_cl490_whole_window.py: RED rc 1 in 514.7 s
+  gate scripts/mc_cost_corrections.py: GREEN rc 0 in 17.8 s
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 1320 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f21_commit_route.py since 2026-11-12T10:07:51Z (PID gone); slot-1 pid 68988 scripts/mc_f36_stage_report_notes.py since 2026-11-12T10:11:36Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f21_commit_route.py since 2026-11-12T10:08:34Z
+  gate scripts/mc_cl584_one_point_station.py: RED rc 1 in 625.5 s
+  gate scripts/mc_f10_cost_knowledge_and_bounds.py: GREEN rc 0 in 20.5 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 9.6 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 4.6 s
+  gate scripts/mc_f93_fx_conversion.py: RED rc 1 in 14.6 s
+  gate scripts/mc_f21_commit_route.py: GREEN rc 0 in 818.8 s
+  gate scripts/mc_f29_restated_caches.py: GREEN read from the record (same bytes ran meanwhile)
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 1981 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f21_commit_route.py since 2026-11-12T10:07:51Z (PID gone); slot-1 pid 68988 scripts/mc_f36_stage_report_notes.py since 2026-11-12T10:11:36Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f46_register_shape.py since 2026-11-12T10:22:13Z
+  gate scripts/mc_joint_signal_replay.py: GREEN rc 0 in 214.1 s
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 2101 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f46_register_shape.py since 2026-11-12T10:24:36Z (PID gone); slot-1 pid 68988 scripts/mc_f36_stage_report_notes.py since 2026-11-12T10:11:36Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f46_register_shape.py since 2026-11-12T10:22:13Z
+  gate scripts/mc_joint_signal_replay_v2.py: GREEN rc 0 in 213.9 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.1 s
+  gate scripts/mc_spawn_provenance.py: RED rc 1 in 0.2 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.6 s
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 2521 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f46_register_shape.py since 2026-11-12T10:24:36Z (PID gone); slot-1 pid 68988 scripts/mc_f56_done_credit.py since 2026-11-12T10:31:25Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f46_register_shape.py since 2026-11-12T10:22:13Z
+  gate scripts/mc_f46_register_shape.py: GREEN rc 0 in 619.1 s
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 2581 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f46_register_shape.py since 2026-11-12T10:24:36Z (PID gone); slot-1 pid 68988 scripts/mc_f56_done_credit.py since 2026-11-12T10:31:25Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f56_done_credit.py since 2026-11-12T10:32:32Z
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 2881 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f66b_scratch_and_sites.py since 2026-11-12T10:36:58Z (PID gone); slot-1 pid 68988 scripts/mc_f56_done_credit.py since 2026-11-12T10:31:25Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_f56_done_credit.py since 2026-11-12T10:32:32Z
+  gate scripts/mc_f56_done_credit.py: GREEN rc 0 in 822.4 s
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 3422 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_f66b_scratch_and_sites.py since 2026-11-12T10:36:58Z (PID gone); slot-1 pid 68988 scripts/mc_f56_done_credit.py since 2026-11-12T10:31:25Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_hunt_by_shape.py since 2026-11-12T10:46:15Z
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 3482 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_uu_finder.py since 2026-11-12T10:47:35Z (PID gone); slot-1 pid 68988 scripts/mc_hunt_by_shape.py since 2026-11-12T10:47:17Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_hunt_by_shape.py since 2026-11-12T10:46:15Z
+  gate-slot WAIT scripts/mc_f102_averaged_trading.py: 4382 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 68988 scripts/mc_uu_finder.py since 2026-11-12T10:47:35Z (PID gone); slot-1 pid 68988 scripts/mc_hunt_by_shape.py since 2026-11-12T10:47:17Z (PID gone); slot-2 pid 51636 scripts/mc_f102_averaged_trading.py since 2026-11-12T09:47:05Z; slot-3 pid 65096 scripts/mc_hunt_by_shape.py since 2026-11-12T10:46:15Z
+  gate scripts/mc_hunt_by_shape.py: GREEN rc 0 in 2271.7 s
+  gate scripts/mc_uu_finder.py: GREEN read from the record (same bytes ran meanwhile)
+  gate scripts/mc_f102_averaged_trading.py: RED rc 1 in 5239.0 s
+  base: 11 of 220 gate(s), those failing at the head
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-ej26dx8x\estate_copy ... 16 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 14d23e60d054 -> <HOME>\AppData\Local\Temp\amos-release-inventory-ej26dx8x\releases\r20261112-14d23e6 ... 12 s, 2977 files, the folder is the commit
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 3.0 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 90.6 s
+  gate scripts/mc_cl490_whole_window.py: RED rc 1 in 511.3 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 8.8 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 4.6 s
+  gate scripts/mc_f93_fx_conversion.py: RED rc 1 in 14.6 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.2 s
+  gate scripts/mc_spawn_provenance.py: RED rc 1 in 0.2 s
+  gate scripts/mc_cl584_one_point_station.py: GREEN rc 0 in 608.8 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.5 s
+  gate scripts/mc_f102_averaged_trading.py: GREEN rc 0 in 5957.8 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-p4arzyw3\estate_copy ... 16 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 14d23e60d054 -> <HOME>\AppData\Local\Temp\amos-release-inventory-p4arzyw3\releases\r20261112-14d23e6 ... 14 s, 2977 files, the folder is the commit
+  gate scripts/mc_cl584_one_point_station.py: GREEN rc 0 in 588.7 s
+  gate scripts/mc_f102_averaged_trading.py: GREEN rc 0 in 5507.0 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-65qdxgtx\estate_copy ... 16 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 2d6c033cebb9 -> <HOME>\AppData\Local\Temp\amos-release-inventory-65qdxgtx\releases\r20261112-2d6c033 ... 11 s, 2979 files, the folder is the commit
+  gate scripts/mc_cl584_one_point_station.py: GREEN rc 0 in 747.0 s
+  gate scripts/mc_f102_averaged_trading.py: GREEN rc 0 in 6519.0 s
+HANDOFF CHECK F133-CATALOGUE-ADMITS-NON-SECURITIES (session A5, HEAD c1991be5): PASS
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  425 file(s): 6839 passed, 2 skipped in 1760.53s (0:29:20); then serially: 1 deselected in 0.37s (none ran here: lane hermetic deselected all 1 collected test(s) by name (tests/live_state_tests.json); they run in the other lane)
+  ok  A  addendum 1138, 2 cited commit(s) at HEAD
+  ok  L  5 line(s), each tagged
+  ok  H  report received 2026-11-11
+  ok  G  209 of 220 selected gate(s) pass at the fold's head; RED before the fold, named: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 104.8 s, rc 1; base: budget 900 s, ran 90.6 s, rc 1]; scripts/mc_cl394_ruled_negation.py (RED at base and head; CL-585) [head: budget 900 s, ran 3.0 s, rc 1; base: budget 900 s, ran 3.0 s, rc 1]; scripts/mc_cl490_whole_window.py (RED at base and head; CL-588) [head: budget 900 s, ran 514.7 s, rc 1; base: budget 900 s, ran 511.3 s, rc 1]; scripts/mc_f100_vault_readers.py (TIMEOUT at base and head; CL-562) [head: budget 900 s, ran 900.6 s, rc None; base: budget 900 s, ran 900.5 s, rc None]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 9.6 s, rc 1; base: budget 900 s, ran 8.8 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 4.6 s, rc 1; base: budget 900 s, ran 4.6 s, rc 1]; scripts/mc_f93_fx_conversion.py (RED at base and head; CL-586) [head: budget 900 s, ran 14.6 s, rc 1; base: budget 900 s, ran 14.6 s, rc 1]; scripts/mc_register_row_shape.py (RED at base and head; CL-509) [head: budget 900 s, ran 1.1 s, rc 1; base: budget 900 s, ran 1.2 s, rc 1]; scripts/mc_spawn_provenance.py (RED at base and head; CL-512) [head: budget 900 s, ran 0.2 s, rc 1; base: budget 900 s, ran 0.2 s, rc 1]; NOT the fold's (CL-441), named: scripts/mc_cl584_one_point_station.py (RED at the fold's head, GREEN at its base; no fold commit turns it failing against its own parent: 2d6c033c GREEN->GREEN; NO fault row names it) [head: budget 900 s, ran 625.5 s, rc 1; base: budget 900 s, ran 608.8 s, rc 0]; scripts/mc_f102_averaged_trading.py (RED at the fold's head, GREEN at its base; no fold commit turns it failing against its own parent: 2d6c033c GREEN->GREEN; CL-361, CL-362) [head: budget 13005 s, ran 5239.0 s, rc 1; base: budget 13005 s, ran 5957.8 s, rc 0]; 7 commit(s) set aside for their own close: F100-VAULT-READERS-UNPINNED, F157-SERIAL-TEST-UNGATED
+CLOSED F133-CATALOGUE-ADMITS-NON-SECURITIES (A5, 2026-11-12); the nightly re-verifies it

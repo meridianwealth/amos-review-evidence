@@ -1,0 +1,32 @@
+{
+ "board": "FTSE Shariah (Yasaar) via Wahed HLAL",
+ "source": "HLAL holdings (stockanalysis.com listing of fund-published data), live-verified 2026-09-09; top-25 by weight",
+ "verified_on": "2026-09-09",
+ "tickers": [
+  "NVDA",
+  "AAPL",
+  "MSFT",
+  "GOOGL",
+  "AVGO",
+  "GOOG",
+  "META",
+  "TSLA",
+  "MU",
+  "LLY",
+  "AMD",
+  "XOM",
+  "JNJ",
+  "CSCO",
+  "INTC",
+  "CVX",
+  "MRK",
+  "LRCX",
+  "AMAT",
+  "KO",
+  "PG",
+  "PANW",
+  "GEV",
+  "TXN",
+  "SNDK"
+ ]
+}

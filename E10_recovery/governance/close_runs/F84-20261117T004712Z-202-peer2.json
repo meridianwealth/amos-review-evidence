@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_register_order_is_derived.py::test_the_written_column_matches_what_the_register_implies` reads red since vault commit a2502085be by A2 (F16-PAPER-AND-FORWARD-EVIDENCE)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F84-QUOTE-SAMPLER-SESSION close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by vault commit a2502085be of A2 (F16-PAPER-AND-FORWARD-EVIDENCE); probes 752:red, 752:unlinked red, 0:green, 376:green, 564:green, 658:green, 705:green, 728:red, 716:green, 722:green, 725:red, 723:green, 724:red, 723:green, 724:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F16-PAPER-AND-FORWARD-EVIDENCE"
+}

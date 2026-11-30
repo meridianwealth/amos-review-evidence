@@ -1,0 +1,15 @@
+  phase: verify started 2026-11-26T02:02:30Z
+  phase: T started 2026-11-26T02:02:44Z
+  phase: T finished 2026-11-26T02:45:45Z
+  phase: verify finished 2026-11-26T02:45:45Z
+HANDOFF CHECK F53-MILESTONE-UNSCORED (session A10, HEAD f1519d91): FAIL
+  BAD R  open row(s) ['CL-825', 'CL-828']
+  BAD B  the board does not read the cluster DONE
+  ok  T  431 file(s): 6689 passed, 2 skipped, 1 warning in 2556.62s (0:42:36); then serially: 1 deselected in 0.87s (none ran here: lane hermetic deselected all 1 collected test(s) by name (tests/live_state_tests.json); they run in the other lane)
+  ok  A  addendum 1276, 8 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-17
+  BAD G  NOT RUN: R, B already failed, so the close cannot pass; G runs when every other check passes
+  phase: red cause started 2026-11-26T02:45:45Z
+  phase: red cause finished 2026-11-26T02:45:45Z
+NOT CLOSED: F53-MILESTONE-UNSCORED stays OPEN to A10 — finish what is listed above

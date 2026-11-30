@@ -1,0 +1,4 @@
+VERIFIED r20261118-9af1181
+  release environment _env/d444991f2ac3817a: OK — 6343 hashed files as built
+
+[exit 0]

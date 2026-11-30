@@ -1,0 +1,517 @@
+{
+ "data/alerts/ask_plants.jsonl": {
+  "established_on": "2026-10-12",
+  "repeat_free": true,
+  "rows": 40,
+  "unique_ids": []
+ },
+ "data/alerts/asks.jsonl": {
+  "established_on": "2026-10-05",
+  "repeat_free": true,
+  "rows": 33,
+  "unique_ids": []
+ },
+ "data/alerts/outbox.jsonl": {
+  "established_on": "2026-10-04",
+  "repeat_free": false,
+  "rows": 38,
+  "unique_ids": []
+ },
+ "data/aux/attempts.jsonl": {
+  "established_on": "2026-11-06",
+  "repeat_free": true,
+  "rows": 32,
+  "unique_ids": []
+ },
+ "data/aux/vintages.jsonl": {
+  "established_on": "2026-11-13",
+  "repeat_free": true,
+  "rows": 31,
+  "unique_ids": []
+ },
+ "data/compliance/kraken_listing_queue.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 597,
+  "unique_ids": []
+ },
+ "data/compliance/review_queue.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 1556,
+  "unique_ids": []
+ },
+ "data/compliance/screening_register.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 187,
+  "unique_ids": []
+ },
+ "data/forward/fill_capture_runs.jsonl": {
+  "established_on": "2026-10-17",
+  "repeat_free": true,
+  "rows": 72,
+  "unique_ids": []
+ },
+ "data/forward/fill_capture_voids.jsonl": {
+  "established_on": "2026-11-12",
+  "repeat_free": true,
+  "rows": 478,
+  "unique_ids": []
+ },
+ "data/forward/ibkr_session.jsonl": {
+  "established_on": "2026-11-21",
+  "repeat_free": true,
+  "rows": 41,
+  "unique_ids": []
+ },
+ "data/forward/lesson_resolutions.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 633,
+  "unique_ids": []
+ },
+ "data/forward/lessons.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 1177,
+  "unique_ids": []
+ },
+ "data/forward/processed.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 103,
+  "unique_ids": [
+   "telemetry_id"
+  ]
+ },
+ "data/forward/telemetry.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 103,
+  "unique_ids": [
+   "telemetry_id"
+  ]
+ },
+ "data/governance/blind_reads.jsonl": {
+  "established_on": "2026-11-12",
+  "repeat_free": true,
+  "rows": 81,
+  "unique_ids": []
+ },
+ "data/governance/close_queue.jsonl": {
+  "established_on": "2026-11-10",
+  "repeat_free": true,
+  "rows": 52,
+  "unique_ids": []
+ },
+ "data/governance/coordinator_checks.jsonl": {
+  "established_on": "2026-11-18",
+  "repeat_free": true,
+  "rows": 68,
+  "unique_ids": []
+ },
+ "data/governance/figure_checks.jsonl": {
+  "established_on": "2026-11-17",
+  "repeat_free": true,
+  "rows": 69,
+  "unique_ids": []
+ },
+ "data/governance/gate_verdicts.jsonl": {
+  "established_on": "2026-11-07",
+  "repeat_free": false,
+  "rows": 890,
+  "unique_ids": []
+ },
+ "data/governance/hook_heartbeat.jsonl": {
+  "established_on": "2026-11-12",
+  "repeat_free": true,
+  "rows": 192,
+  "unique_ids": []
+ },
+ "data/governance/repo_watch.jsonl": {
+  "established_on": "2026-10-24",
+  "repeat_free": true,
+  "rows": 229,
+  "unique_ids": []
+ },
+ "data/governance/session_notices.jsonl": {
+  "established_on": "2026-11-21",
+  "repeat_free": true,
+  "rows": 66,
+  "unique_ids": []
+ },
+ "data/governance/session_states.jsonl": {
+  "established_on": "2026-11-21",
+  "repeat_free": true,
+  "rows": 407,
+  "unique_ids": []
+ },
+ "data/governance/test_durations.jsonl": {
+  "established_on": "2026-11-05",
+  "repeat_free": true,
+  "rows": 248,
+  "unique_ids": []
+ },
+ "data/health/activity_stamps.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 1555,
+  "unique_ids": []
+ },
+ "data/health/closure_chain.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 657,
+  "unique_ids": []
+ },
+ "data/health/disk_free.jsonl": {
+  "established_on": "2026-11-20",
+  "repeat_free": true,
+  "rows": 63,
+  "unique_ids": []
+ },
+ "data/health/external_discoveries.jsonl": {
+  "established_on": "2026-10-04",
+  "repeat_free": true,
+  "rows": 88,
+  "unique_ids": []
+ },
+ "data/health/false_alarms.jsonl": {
+  "established_on": "2026-10-23",
+  "repeat_free": true,
+  "rows": 32,
+  "unique_ids": [
+   "order_id"
+  ]
+ },
+ "data/health/findings.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 791,
+  "unique_ids": [
+   "finding_id"
+  ]
+ },
+ "data/health/freeze_board_history.jsonl": {
+  "established_on": "2026-11-03",
+  "repeat_free": true,
+  "rows": 30,
+  "unique_ids": []
+ },
+ "data/health/funnel_history.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 31,
+  "unique_ids": []
+ },
+ "data/health/harness_ledger.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 18643,
+  "unique_ids": []
+ },
+ "data/health/harness_runs.jsonl": {
+  "established_on": "2026-10-25",
+  "repeat_free": true,
+  "rows": 653,
+  "unique_ids": []
+ },
+ "data/health/impact_measurements.jsonl": {
+  "established_on": "2026-10-04",
+  "repeat_free": false,
+  "rows": 34,
+  "unique_ids": []
+ },
+ "data/health/kraken_kappa_samples.jsonl": {
+  "established_on": "2026-10-16",
+  "repeat_free": true,
+  "rows": 5458,
+  "unique_ids": [
+   "first_trade_id"
+  ]
+ },
+ "data/health/kraken_kappa_summaries.jsonl": {
+  "established_on": "2026-11-08",
+  "repeat_free": true,
+  "rows": 30,
+  "unique_ids": []
+ },
+ "data/health/lineage.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 7061,
+  "unique_ids": []
+ },
+ "data/health/loop_stage_snapshots.jsonl": {
+  "established_on": "2026-10-19",
+  "repeat_free": true,
+  "rows": 30,
+  "unique_ids": []
+ },
+ "data/health/milestone_scores.jsonl": {
+  "established_on": "2026-11-08",
+  "repeat_free": true,
+  "rows": 30,
+  "unique_ids": []
+ },
+ "data/health/opportunity_traces.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 943,
+  "unique_ids": []
+ },
+ "data/health/per_instrument_cost.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 208,
+  "unique_ids": []
+ },
+ "data/health/runtime_reach.jsonl": {
+  "established_on": "2026-10-08",
+  "repeat_free": true,
+  "rows": 82,
+  "unique_ids": []
+ },
+ "data/health/venue_fee_measurements.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 69,
+  "unique_ids": []
+ },
+ "data/health/watcher_cadence.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 3805,
+  "unique_ids": []
+ },
+ "data/health/work_orders.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 795,
+  "unique_ids": []
+ },
+ "data/loop_state/bar_ticks.jsonl": {
+  "established_on": "2026-11-21",
+  "repeat_free": true,
+  "rows": 42,
+  "unique_ids": []
+ },
+ "data/loop_state/bg_bucket_verdicts.jsonl": {
+  "established_on": "2026-11-23",
+  "repeat_free": false,
+  "rows": 30,
+  "unique_ids": []
+ },
+ "data/loop_state/bg_events.jsonl": {
+  "established_on": "2026-10-13",
+  "repeat_free": true,
+  "rows": 42,
+  "unique_ids": []
+ },
+ "data/loop_state/bg_failures.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 5171,
+  "unique_ids": [
+   "batch_id",
+   "strategy_id"
+  ]
+ },
+ "data/loop_state/bg_hunt_allocation.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 103,
+  "unique_ids": []
+ },
+ "data/loop_state/bg_parked.jsonl": {
+  "established_on": "2026-10-13",
+  "repeat_free": true,
+  "rows": 5379,
+  "unique_ids": []
+ },
+ "data/loop_state/bg_passes.jsonl": {
+  "established_on": "2026-10-30",
+  "repeat_free": true,
+  "rows": 57,
+  "unique_ids": [
+   "strategy_id"
+  ]
+ },
+ "data/loop_state/bg_predictions.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 33593,
+  "unique_ids": []
+ },
+ "data/loop_state/bg_progress.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 172222,
+  "unique_ids": []
+ },
+ "data/loop_state/bg_proposals.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 30,
+  "unique_ids": []
+ },
+ "data/loop_state/cross_asset_regime_calls.jsonl": {
+  "established_on": "2026-10-08",
+  "repeat_free": true,
+  "rows": 4022,
+  "unique_ids": []
+ },
+ "data/loop_state/fetch_memory.jsonl": {
+  "established_on": "2026-10-29",
+  "repeat_free": true,
+  "rows": 65,
+  "unique_ids": []
+ },
+ "data/loop_state/regime_loop_calls.jsonl": {
+  "established_on": "2026-10-08",
+  "repeat_free": true,
+  "rows": 171702,
+  "unique_ids": []
+ },
+ "data/plants/bucket_verdicts_20261001_A.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 96,
+  "unique_ids": []
+ },
+ "data/plants/bucket_verdicts_20261001_B.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 108,
+  "unique_ids": []
+ },
+ "data/plants/uu_finder_20261002.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 320,
+  "unique_ids": []
+ },
+ "data/plants/uu_finder_20261002_shuffle.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 96,
+  "unique_ids": []
+ },
+ "data/plants/verdicts_20260930.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 144,
+  "unique_ids": []
+ },
+ "data/prospecting/fabric_ledger.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 51107,
+  "unique_ids": [
+   "entry_id"
+  ]
+ },
+ "data/prospecting/loop_progress.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 738,
+  "unique_ids": []
+ },
+ "data/receipts/chain.jsonl": {
+  "established_on": "2026-11-17",
+  "repeat_free": true,
+  "rows": 60,
+  "unique_ids": []
+ },
+ "data/tester/bar_refresh.jsonl": {
+  "established_on": "2026-11-20",
+  "repeat_free": true,
+  "rows": 85,
+  "unique_ids": []
+ },
+ "data/tester/consumed_bars.jsonl": {
+  "established_on": "2026-11-12",
+  "repeat_free": true,
+  "rows": 804,
+  "unique_ids": []
+ },
+ "data/tester/holder_restatements.jsonl": {
+  "established_on": "2026-11-12",
+  "repeat_free": true,
+  "rows": 96,
+  "unique_ids": []
+ },
+ "data/tester/loop_progress.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 777,
+  "unique_ids": []
+ },
+ "data/tester/proxy_fidelity.jsonl": {
+  "established_on": "2026-10-29",
+  "repeat_free": true,
+  "rows": 30,
+  "unique_ids": []
+ },
+ "data/tester/regime_sizing_shadow.jsonl": {
+  "established_on": "2026-11-19",
+  "repeat_free": true,
+  "rows": 803,
+  "unique_ids": []
+ },
+ "data/tester/registry.jsonl": {
+  "established_on": "2026-10-30",
+  "repeat_free": true,
+  "rows": 49,
+  "unique_ids": [
+   "strategy_id"
+  ]
+ },
+ "data/tester/t0_frozen.jsonl": {
+  "established_on": "2026-10-30",
+  "repeat_free": true,
+  "rows": 49,
+  "unique_ids": [
+   "strategy_id"
+  ]
+ },
+ "data/tester/t0_parity.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 208,
+  "unique_ids": []
+ },
+ "data/tester/t1_state.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 7418,
+  "unique_ids": []
+ },
+ "data/tester/telemetry.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": false,
+  "rows": 14766,
+  "unique_ids": []
+ },
+ "data/trials/holdout_reservations.jsonl": {
+  "established_on": "2026-11-20",
+  "repeat_free": true,
+  "rows": 226,
+  "unique_ids": []
+ },
+ "data/trials/kc4_pool.jsonl": {
+  "established_on": "2026-10-02",
+  "repeat_free": true,
+  "rows": 159929,
+  "unique_ids": []
+ },
+ "data/trials/pit_replays.jsonl": {
+  "established_on": "2026-11-20",
+  "repeat_free": true,
+  "rows": 33,
+  "unique_ids": [
+   "strategy_id"
+  ]
+ }
+}

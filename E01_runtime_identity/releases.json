@@ -1,0 +1,125 @@
+{
+ "current": "r20261118-9af1181",
+ "history": [
+  {
+   "act": "adopt",
+   "by": "Hussain",
+   "commit": "556c49d72b5084446814bcba7b092ae9798f8400",
+   "on": "2026-10-19",
+   "previous": null,
+   "release_id": "r20261017-556c49d",
+   "why": "R-CL244-10 go now, 2026-10-18"
+  },
+  {
+   "act": "adopt",
+   "act_receipt": "2696ac969316f942b93746ea26a58d95fa1ea8fdd0464d67ba81768edd0d1d82",
+   "authority": {
+    "addendum": 975,
+    "bound_by": "release id r20261028-c10a975",
+    "kind": "ADDENDUM",
+    "quote": "adopt now and then from then on it can get promoted automatically",
+    "reason": "",
+    "segment": "RELEASE ADOPTION RULED by Hussain, *\"adopt now and then from then on it can get promoted automatically\"* (r20261028-c10a975 adopted interim; promotion automatic by the nightly; adoption of promoted releases his)",
+    "status": "AUTHORISED",
+    "token": "ADD-975"
+   },
+   "by": "ADD-975",
+   "commit": "c10a9752c97d4fb14da7bbbbf1506f68252aa81e",
+   "on": "2026-10-29",
+   "previous": "r20261017-556c49d",
+   "release_id": "r20261028-c10a975",
+   "session": "amos-assistant",
+   "stamp_digest": "49b32d4345805cc8ad033205bfe2ff189fce4b6b0eb35428745e32964476814e",
+   "why": "Hussain at the terminal, addendum 975: adopt now; the eleven ruled retirements (F97 x8, F14 x3) and the carried MC reds named there [INTERIM: gate FAIL]"
+  },
+  {
+   "act": "adopt",
+   "act_receipt": "02b78dbb37836b3c9c8f8449e072812a1df0cd56d7ed76c8aa01deab636faea4",
+   "authority": {
+    "addendum": 1130,
+    "bound_by": "release id r20261111-b88fad4",
+    "kind": "ADDENDUM",
+    "quote": "yes",
+    "reason": "",
+    "segment": "Dated note, 2026-11-11 (session amos-assistant) \u2014 ADOPTION OF r20261111-b88fad4 RULED.",
+    "status": "AUTHORISED",
+    "token": "ADD-1130"
+   },
+   "by": "ADD-1130",
+   "commit": "b88fad4a8ba03c6b6244def0832c34553a1d2c8b",
+   "on": "2026-11-11",
+   "previous": "r20261028-c10a975",
+   "release_id": "r20261111-b88fad4",
+   "session": "amos-assistant",
+   "stamp_digest": "5e6eab32bba5db50a3a036048848a103294879b5d181eb7712f6c5fce0f2b25f",
+   "why": "interim: F142 swing rules, F150 watcher and F131 code; addendum 1130 conditions met, two named reds accepted (3770735a) [INTERIM: gate FAIL]"
+  },
+  {
+   "act": "adopt",
+   "act_receipt": "9ee9fcc6d71ba0acc5ea04f61c5b8fb43ce87b743255a77484c912c76c0501b4",
+   "authority": {
+    "addendum": 1325,
+    "bound_by": "release id r20261118-9af1181",
+    "kind": "ADDENDUM",
+    "quote": "okay lets adopt",
+    "reason": "",
+    "segment": "Dated note, 2026-11-19 (session amos-assistant) - ADOPTION OF r20261118-9af1181 RULED.",
+    "status": "AUTHORISED",
+    "token": "ADD-1325"
+   },
+   "by": "ADD-1325",
+   "commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc",
+   "on": "2026-11-19",
+   "previous": "r20261111-b88fad4",
+   "release_id": "r20261118-9af1181",
+   "session": "amos-assistant",
+   "stamp_digest": "8ee3d14f29d10d24ea79878448b412a27fa8aa9e6fb1e20e795373723c10ea80",
+   "why": "interim: Stage-1 set; named reds accepted per ledger note bdf935f8 (29 suite, 48 MC incl. cl472, f04, f28, f69) [INTERIM: gate FAIL]"
+  },
+  {
+   "act": "rollback",
+   "act_receipt": "85c4e42ec5a711b04b04ff9b312bfe40870c242545acb4c6b1867312ffa387a1",
+   "authority": {
+    "addendum": null,
+    "bound_by": "",
+    "kind": "",
+    "quote": "",
+    "reason": "not a ruling id (ADD-N, R-...-n) or a ticket id (RT-n): a name is not an authority",
+    "segment": "",
+    "status": "FREE_TEXT",
+    "token": "<reason>"
+   },
+   "by": "<reason>",
+   "from": "r20261118-9af1181",
+   "on": "2026-11-19",
+   "release_id": "r20261111-b88fad4",
+   "session": "amos-assistant",
+   "stamp_digest": "5e6eab32bba5db50a3a036048848a103294879b5d181eb7712f6c5fce0f2b25f",
+   "why": "<smoke item failed>"
+  },
+  {
+   "act": "adopt",
+   "act_receipt": "1229a138916b07e55186fcba5813a348aa88b0d61a11cdc15d7956ad1eb6d24d",
+   "authority": {
+    "addendum": 1325,
+    "bound_by": "release id r20261118-9af1181",
+    "kind": "ADDENDUM",
+    "quote": "okay lets adopt",
+    "reason": "",
+    "segment": "Dated note, 2026-11-19 (session amos-assistant) - ADOPTION OF r20261118-9af1181 RULED.",
+    "status": "AUTHORISED",
+    "token": "ADD-1325"
+   },
+   "by": "ADD-1325",
+   "commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc",
+   "on": "2026-11-19",
+   "previous": "r20261111-b88fad4",
+   "release_id": "r20261118-9af1181",
+   "session": "amos-assistant",
+   "stamp_digest": "8ee3d14f29d10d24ea79878448b412a27fa8aa9e6fb1e20e795373723c10ea80",
+   "why": "re-adopt after an accidental rollback; named reds accepted per ledger note bdf935f8 [INTERIM: gate FAIL]"
+  }
+ ],
+ "previous": "r20261111-b88fad4",
+ "releases_dir": "C:\\dev\\AdaptiveApex\\releases"
+}

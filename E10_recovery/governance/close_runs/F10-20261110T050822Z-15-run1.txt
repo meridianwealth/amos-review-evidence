@@ -1,0 +1,17 @@
+HANDOFF CHECK F10-LOOP-COST-INPUT (session adaptive-apex-oneclick-prod-8a, HEAD bee88251): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  4 failing test(s) of this cluster's selection: tests/test_cl351_cache_pair_journal.py::test_no_standing_loop_reads_the_cache_with_a_plain_open [red at HEAD and in the live tree]; tests/test_f45_citation_artifacts_path.py::test_the_instance_a_tracked_rulings_sitting_script_resolves [red at HEAD and in the live tree]; tests/test_f98_store_writes.py::test_the_census_reaches_what_the_loops_launch [red at HEAD and in the live tree]; tests/test_f98_store_writes.py::test_no_standing_loop_rewrites_a_store_in_place [red at HEAD and in the live tree]
+  ok  A  addendum 1094, 3 cited commit(s) at HEAD
+  ok  L  1 line(s), each tagged
+  ok  H  close-only hand, the builder's report received 2026-11-09
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_cl351_cache_pair_journal.py::test_no_standing_loop_reads_the_cache_with_a_plain_open over 18 commit(s) (1 code, 17 vault)
+  red cause: locating tests/test_f45_citation_artifacts_path.py::test_the_instance_a_tracked_rulings_sitting_script_resolves over 18 commit(s) (1 code, 17 vault)
+  red cause: locating tests/test_f98_store_writes.py::test_the_census_reaches_what_the_loops_launch over 35 commit(s) (18 code, 17 vault)
+  red cause: locating tests/test_f98_store_writes.py::test_no_standing_loop_rewrites_a_store_in_place over 35 commit(s) (18 code, 17 vault)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["18:green"], "red": "tests/test_cl351_cache_pair_journal.py::test_no_standing_loop_reads_the_cache_with_a_plain_open", "repo": null, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "already red at the window's start (the hand-out day): the turn is older than this close reads", "kind": "test", "label": "UNKNOWN", "probes": ["18:red", "0:red"], "red": "tests/test_f45_citation_artifacts_path.py::test_the_instance_a_tracked_rulings_sitting_script_resolves", "repo": null, "session": null}
+RED CAUSE {"candidates": [], "cluster": "F140-CLOSE-COST", "commit": "8d99d74de8291d0a54bf986bfb8be247547c125e", "evidence": "turned red by code commit 8d99d74de8 of adaptive-apex-oneclick-prod-6c (F140-CLOSE-COST)", "kind": "test", "label": "PEER", "probes": ["35:red", "0:green", "17:green", "26:green", "30:green", "32:red", "31:red", "30:green", "31:red"], "red": "tests/test_f98_store_writes.py::test_the_census_reaches_what_the_loops_launch", "repo": "code", "session": "adaptive-apex-oneclick-prod-6c"}
+RED CAUSE {"candidates": [], "cluster": "F140-CLOSE-COST", "commit": "8d99d74de8291d0a54bf986bfb8be247547c125e", "evidence": "turned red by code commit 8d99d74de8 of adaptive-apex-oneclick-prod-6c (F140-CLOSE-COST)", "kind": "test", "label": "PEER", "probes": ["35:red", "0:green", "17:green", "26:green", "30:green", "32:red", "31:red", "30:green", "31:red"], "red": "tests/test_f98_store_writes.py::test_no_standing_loop_rewrites_a_store_in_place", "repo": "code", "session": "adaptive-apex-oneclick-prod-6c"}
+NOT CLOSED: F10-LOOP-COST-INPUT stays OPEN to adaptive-apex-oneclick-prod-8a — finish what is listed above

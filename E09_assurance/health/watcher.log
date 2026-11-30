@@ -1,0 +1,144 @@
+2026-09-10: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_stall: FUNNEL STALLED: no station moved across ['2026-09-08', '2026-09-09', '2026-09-10']  registry 3, intake admitted 0 / halted 4, T1 n toward t
+2026-09-11: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_stall: FUNNEL STALLED: no station moved across ['2026-09-09', '2026-09-10', '2026-09-11']  registry 3, intake admitted 0 / halted 4, T1 n toward t
+2026-09-17: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 454 judged (last pass 2026-09-09, 8d ago); toll gate killed 77% of the last 30
+2026-09-18: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 504 judged (last pass 2026-09-09, 8d ago); toll gate killed 71% of the last 30
+2026-10-09: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 214 judged (last pass 2026-10-02, 7d ago); toll gate killed 2% of the last 300
+2026-10-10: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 215 judged (last pass 2026-10-02, 7d ago); toll gate killed 0% of the last 300
+2026-10-11: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 217 judged (last pass 2026-10-02, 7d ago); toll gate killed 0% of the last 300
+2026-10-12: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 221 judged (last pass 2026-10-02, 7d ago); toll gate killed 0% of the last 300
+2026-10-13: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 106 judged (last pass 2026-10-02, 10d ago); toll gate killed 2% of the last 30
+2026-10-14: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 50 judged (last pass 2026-10-02, 11d ago); toll gate killed 0% of the last 300
+2026-10-15: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 50 judged (last pass 2026-10-02, 11d ago); toll gate killed 1% of the last 300
+2026-10-16: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 30 judged (last pass 2026-10-02, 12d ago); toll gate killed 1% of the last 300
+2026-10-17: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 31 judged (last pass 2026-10-02, 12d ago); toll gate killed 0% of the last 300
+2026-10-18: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 20 judged (last pass 2026-10-02, 14d ago); toll gate killed 0% of the last 300
+2026-10-19: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 22 judged (last pass 2026-10-02, 14d ago); toll gate killed 0% of the last 300
+2026-10-20: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 27 judged (last pass 2026-10-02, 14d ago); toll gate killed 0% of the last 300
+2026-10-21: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 29 judged (last pass 2026-10-02, 17d ago); toll gate killed 0% of the last 300
+2026-10-22: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 27 judged (last pass 2026-10-02, 18d ago); toll gate killed 1% of the last 300
+2026-10-23: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 30 judged (last pass 2026-10-02, 20d ago); toll gate killed 0% of the last 300
+2026-10-24: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 25 judged (last pass 2026-10-02, 21d ago); toll gate killed 1% of the last 300
+2026-10-25: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 29 judged (last pass 2026-10-02, 21d ago); toll gate killed 0% of the last 300
+2026-10-26: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 40 judged (last pass 2026-10-02, 21d ago); toll gate killed 1% of the last 300
+2026-10-27: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 58 judged (last pass 2026-10-02, 23d ago); toll gate killed 2% of the last 300
+2026-10-28: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 66 judged (last pass 2026-10-02, 25d ago); toll gate killed 2% of the last 300
+2026-10-29: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 64 judged (last pass 2026-10-02, 26d ago); toll gate killed 1% of the last 300
+2026-10-29: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-10-29: a secret pattern in the outgoing range; nothing was pushed
+2026-10-30: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-10-29: a secret pattern in the outgoing range; nothing was pushed
+2026-10-31: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-10-30: a secret pattern in the outgoing range; nothing was pushed
+2026-11-01: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-10-31: a secret pattern in the outgoing range; nothing was pushed
+2026-11-02: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-01: a secret pattern in the outgoing range; nothing was pushed
+2026-11-03: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-02: a secret pattern in the outgoing range; nothing was pushed
+2026-11-04: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-03: a secret pattern in the outgoing range; nothing was pushed
+2026-11-05: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-04: a secret pattern in the outgoing range; nothing was pushed
+2026-11-05: watcher cycle  1 alarm(s)
+  RED WATCH.alerts_notifier: alerts loop heartbeat 51 min old  nothing is being sent; the manager's ensure should have restarted it
+2026-11-06: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-05: a secret pattern in the outgoing range; nothing was pushed
+2026-11-06: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 96 judged (last pass 2026-10-29, 7d ago); toll gate killed 8% of the last 3000
+2026-11-07: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-06: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 102 judged (last pass 2026-10-29, 7d ago); toll gate killed 8% of the last 300
+2026-11-08: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-07: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 75 judged (last pass 2026-10-29, 8d ago); toll gate killed 6% of the last 3000
+2026-11-09: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-08: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 84 judged (last pass 2026-10-29, 8d ago); toll gate killed 5% of the last 3000
+2026-11-10: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-09: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 87 judged (last pass 2026-10-29, 10d ago); toll gate killed 5% of the last 300
+2026-11-11: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-10: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 61 judged (last pass 2026-10-29, 12d ago); toll gate killed 5% of the last 300
+2026-11-12: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-11: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 165 judged (last pass 2026-10-29, 13d ago); toll gate killed 30% of the last 3
+2026-11-13: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-12: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 158 judged (last pass 2026-10-29, 14d ago); toll gate killed 12% of the last 3
+2026-11-14: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-13: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 412 judged (last pass 2026-10-02, 42d ago); toll gate killed 16% of the last 3
+2026-11-15: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-14: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 517 judged (last pass 2026-10-02, 42d ago); toll gate killed 24% of the last 3
+2026-11-16: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-15: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 613 judged (last pass 2026-10-02, 43d ago); toll gate killed 30% of the last 3
+2026-11-17: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-16: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 660 judged (last pass 2026-10-02, 45d ago); toll gate killed 32% of the last 3
+2026-11-18: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 567 judged (last pass 2026-10-02, 46d ago); toll gate killed 19% of the last 3
+2026-11-18: watcher cycle  1 alarm(s), funnel history seeded 78 day(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 524 judged (last pass 2026-10-02, 47d ago); toll gate killed 30% of the last 3
+2026-11-19: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 541 judged (last pass 2026-10-02, 47d ago); toll gate killed 22% of the last 3
+2026-11-20: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 529 judged (last pass 2026-10-02, 48d ago); toll gate killed 24% of the last 3
+2026-11-21: watcher cycle  1 alarm(s)
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 339 judged (last pass 2026-10-02, 49d ago); toll gate killed 31% of the last 3
+2026-11-21: watcher cycle  1 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-21: a secret pattern in the outgoing range; nothing was pushed
+2026-11-22: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-21: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 362 judged (last pass 2026-10-02, 50d ago); toll gate killed 31% of the last 3
+2026-11-23: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-22: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 376 judged (last pass 2026-10-02, 50d ago); toll gate killed 31% of the last 3
+2026-11-24: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-23: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 282 judged (last pass 2026-10-02, 52d ago); toll gate killed 35% of the last 3
+2026-11-25: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-24: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 215 judged (last pass 2026-10-02, 53d ago); toll gate killed 36% of the last 3
+2026-11-26: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-25: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 143 judged (last pass 2026-10-02, 54d ago); toll gate killed 35% of the last 3
+2026-11-27: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-26: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 112 judged (last pass 2026-10-02, 55d ago); toll gate killed 32% of the last 3
+2026-11-28: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-27: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 77 judged (last pass 2026-10-02, 56d ago); toll gate killed 34% of the last 30
+2026-11-29: watcher cycle  2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-28: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 86 judged (last pass 2026-10-02, 56d ago); toll gate killed 34% of the last 30
+2026-11-30: watcher cycle â 2 alarm(s)
+  RED WATCH.backup: backup REFUSED: 2026-11-29: a secret pattern in the outgoing range; nothing was pushed
+  AMBER WATCH.funnel_creation: CREATION STARVING: creation funnel STARVING: 0 passes in 7d / 82 judged (last pass 2026-10-02, 58d ago); toll gate killed 36% of the last 30

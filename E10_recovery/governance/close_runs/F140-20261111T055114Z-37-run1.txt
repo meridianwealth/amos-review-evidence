@@ -1,0 +1,29 @@
+  gate record: 64 of 73 head gate(s) read from the record for a81bf629 (64 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-sc5zy9sr\estate_copy ... 17 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export a81bf62944df -> <HOME>\AppData\Local\Temp\amos-release-inventory-sc5zy9sr\releases\r20261111-a81bf62 ... 12 s, 2962 files, the folder is the commit
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 3.0 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 95.6 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 9.3 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.0 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.1 s
+  gate scripts/mc_f46_register_shape.py: GREEN rc 0 in 644.4 s
+  gate scripts/mc_f56_done_credit.py: GREEN rc 0 in 733.5 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.3 s
+  base: 6 of 73 gate(s), those failing at the head
+  gate record: 5 of 6 base gate(s) read from the record for b394662717 (5 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-6suwxu51\estate_copy ... 17 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export b39466271703 -> <HOME>\AppData\Local\Temp\amos-release-inventory-6suwxu51\releases\r20261111-b394662 ... 12 s, 2902 files, the folder is the commit
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.4 s
+HANDOFF CHECK F140-CLOSE-COST (session adaptive-apex-oneclick-prod-6c, HEAD a81bf629): PASS
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  159 file(s): 2489 passed, 1 skipped in 937.59s (0:15:37)
+  ok  A  addendum 1120, 4 cited commit(s) at HEAD
+  ok  L  1 line(s), each tagged
+  ok  H  report received 2026-11-10
+  ok  G  67 of 73 selected gate(s) pass at the fold's head; RED before the fold, named: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 95.6 s, rc 1]; scripts/mc_cl394_ruled_negation.py (RED at base and head; CL-585) [head: budget 900 s, ran 3.0 s, rc 1]; scripts/mc_f100_vault_readers.py (TIMEOUT at base and head; CL-462, CL-562) [head: budget 900 s, ran 900.3 s, rc None; base: budget 900 s, ran 900.4 s, rc None]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 9.3 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 5.0 s, rc 1]; scripts/mc_register_row_shape.py (RED at base and head; CL-509) [head: budget 900 s, ran 1.1 s, rc 1]; 5 commit(s) set aside for their own close: F148-CONTINUITY-SPINE
+CLOSED F140-CLOSE-COST (adaptive-apex-oneclick-prod-6c, 2026-11-11); the nightly re-verifies it

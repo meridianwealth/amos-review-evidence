@@ -1,0 +1,9 @@
+  panel refresh: already current through 2026-11-18
+  panel 3984 rows, fitted to 2020-05-13, emitting from 2020-05-14; estimator CROSS-2
+  fragility recorder: fitted to 2023-07-28, recording from 2023-07-31
+  fragility refit (CL-725): ['RISK_ON_TREND'] fitted to 2026-11-13, effective 2026-11-16
+  restart guard: 1333 sweep bar(s) already on the log, 0 appended
+  PANEL STALLED — panel ends 2026-11-18, newest emittable call 2026-11-17, nothing new to emit; recorded as phase=panel-stalled
+  historical sweep: 1333 calls (0 newly written), last ('2026-11-17', 'RISK_OFF_TREND')
+  now polling every 900s for new panel bars
+

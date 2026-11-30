@@ -1,0 +1,33 @@
+{
+  "seed": 20261025,
+  "symbols": [
+    "PLANT-EDRD.US",
+    "PLANT-LTWB.US",
+    "PLANT-TXBY.US",
+    "PLANT-RNYG.US",
+    "PLANT-QVCG.US",
+    "PLANT-ENZL.US",
+    "PLANT-SARP.US",
+    "PLANT-MAJG.US",
+    "PLANT-TBQW.US",
+    "PLANT-TQBA.US",
+    "PLANT-VULW.US",
+    "PLANT-BYGJ.US",
+    "PLANT-BRFG.US",
+    "PLANT-CDRL.US",
+    "PLANT-VPQX.US",
+    "PLANT-ZQLD.US",
+    "PLANT-YEUQ.US",
+    "PLANT-UEET.US",
+    "PLANT-SSZQ.US",
+    "PLANT-BKFN.US",
+    "PLANT-WBMJ.US",
+    "PLANT-RCZK.US",
+    "PLANT-NXKB.US",
+    "PLANT-XTZQ.US"
+  ],
+  "n_bars": 4400,
+  "dev_n": 3300,
+  "truth_sha256": "37cb8c8b1c09dbfdd32c1089ea769ef4dcd2a106da003b6237bbf02f7d79d6c4",
+  "sealed": "the judge phase reads this manifest only; the truth is opened by `score` and its hash checked"
+}

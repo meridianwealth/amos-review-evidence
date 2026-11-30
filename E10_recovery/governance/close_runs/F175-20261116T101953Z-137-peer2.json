@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_f98_store_writes.py::test_the_census_reaches_what_the_loops_launch` reads red since code commit bd42c7ade3 by A10 (F172-CLEAR-PER-CLUSTER)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F175-REVERSION-EXITS close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit bd42c7ade3 of A10 (F172-CLEAR-PER-CLUSTER); probes 248:red, 248:unlinked red, 0:green, 124:green, 186:red, 155:green, 170:green, 178:red, 174:green, 176:red, 175:red, 174:green, 175:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F172-CLEAR-PER-CLUSTER"
+}

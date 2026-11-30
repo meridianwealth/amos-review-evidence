@@ -1,0 +1,3043 @@
+{
+ "board": "S&P Developed ex-US Shariah via SPWO",
+ "fund": "SPWO",
+ "source": "SPWO full daily holdings, fund-published CSV (https://www.sp-funds.com/wp-content/uploads/data/TidalFG_Holdings_SPWO.csv); holdings dated 2026-09-18; fetched 2026-09-18; 379 securities (grade B: issuer-published)",
+ "verified_on": "2026-09-18",
+ "fetched_on": "2026-09-18",
+ "tickers": [
+  "TSM",
+  "KRX:005930",
+  "AMS:ASML",
+  "KRX:000660",
+  "BABA",
+  "2454 TT",
+  "RHHBY",
+  "AZN",
+  "NVS",
+  "NSRGY",
+  "2308 TT",
+  "SAP",
+  "BHP",
+  "SBGSY",
+  "RCRUY",
+  "HTHIY",
+  "TELWY",
+  "SWX:ABBN",
+  "ATEYY",
+  "NVO",
+  "PDD",
+  "UL",
+  "UMC",
+  "XIACY",
+  "AIQUY",
+  "MPNGY",
+  "RJHI AB",
+  "SMERY",
+  "CFRUY",
+  "2383 TT",
+  "TSX:CNQ",
+  "RIO",
+  "TSX:AEM",
+  "GSK",
+  "TYO:6861",
+  "LRLCY",
+  "SNY",
+  "FRCOY",
+  "ARAMCO AB",
+  "3037 TT",
+  "GMEXICOB MM",
+  "MRAAY",
+  "GFI",
+  "TYO:7011",
+  "INFY",
+  "BYDDY",
+  "TSX:SU",
+  "IFNNY",
+  "JD",
+  "TSX:CP",
+  "3017 TT",
+  "DELTA TB",
+  "SHECY",
+  "MIELY",
+  "IDEXY",
+  "TSX:WPM",
+  "TSX:CNR",
+  "2345 TT",
+  "RELX",
+  "CSLLY",
+  "NOK",
+  "2360 TT",
+  "WFAFY",
+  "ONC",
+  "HKG:9961",
+  "VAL SJ",
+  "HESAY",
+  "WXXWY",
+  "6669 TT",
+  "ATLKY",
+  "TYO:5803",
+  "STC AB",
+  "KRX:009150",
+  "RACE IM",
+  "MAADEN AB",
+  "HOCPY",
+  "LZAGY",
+  "2357 TT",
+  "ESLOY",
+  "TSX:CVE",
+  "EMAAR UH",
+  "FJTSY",
+  "CSUAY",
+  "RBGLY",
+  "5274 TT",
+  "HLN",
+  "ASX:RIO",
+  "2301 TT",
+  "LGRDY",
+  "TSX:CCO",
+  "SDVKY",
+  "HKG:1801",
+  "AMS:ASM",
+  "TSX:CLS",
+  "TSX:CSU",
+  "ASX:GMG",
+  "SCCO",
+  "3443 TT",
+  "TSX:WCN",
+  "CHT",
+  "OTSKY",
+  "ARM",
+  "SXYAY",
+  "DSNKY",
+  "EXPGY",
+  "300750 C2",
+  "ASAZY",
+  "TSX:K",
+  "TYO:6762",
+  "SDZNY",
+  "FANUY",
+  "TSX:DOL",
+  "SWX:GALD",
+  "GVDNY",
+  "WEGE3 BZ",
+  "TYO:6971",
+  "SWX:ALC",
+  "3653 TT",
+  "STMMI IM",
+  "DSCSY",
+  "VWDRY",
+  "HKG:9992",
+  "ERIC",
+  "ALE PW",
+  "IMPUY",
+  "UCBJY",
+  "ATLCY",
+  "BRDCY",
+  "HKG:3750",
+  "AMADY",
+  "ALPMY",
+  "AJNMY",
+  "CHGCY",
+  "ADDYY",
+  "AMS:DSFIR",
+  "SABIC AB",
+  "2379 TT",
+  "CAJPY",
+  "SGX:YZJSGD",
+  "SZKMY",
+  "FUJIY",
+  "SMCAY",
+  "DNZOY",
+  "SGAPY",
+  "ACWA AB",
+  "2395 TT",
+  "TTNDY",
+  "2368 TT",
+  "HKG:2423",
+  "ANPDY",
+  "HKG:2359",
+  "601138 C1",
+  "3034 TT",
+  "3665 TT",
+  "ADVANC TB",
+  "NVZMY",
+  "CPH:GMAB",
+  "TRUMY",
+  "KRX:000270",
+  "2449 TT",
+  "ALINMA AB",
+  "KRX:028260",
+  "GBERY",
+  "KNYJY",
+  "AENA SM",
+  "HXGBY",
+  "SGSOY",
+  "ADIB UH",
+  "BID SJ",
+  "HKG:2057",
+  "TSX:PAAS",
+  "3661 TT",
+  "KAOOY",
+  "FSUGY",
+  "TSX:IMO",
+  "ASELS TI",
+  "HKG:1093",
+  "HKG:9633",
+  "MKKGY",
+  "KRX:068270",
+  "WTKWY",
+  "BXBLY",
+  "TUPRS TI",
+  "AOT TB",
+  "NJDCY",
+  "LSRCY",
+  "SAFCO AB",
+  "ASCCY",
+  "TSX:WSP",
+  "HKG:1308",
+  "HALMY",
+  "3044 TT",
+  "HKG:2015",
+  "TSX:TOU",
+  "DEWA UH",
+  "PMAH MK",
+  "ESSITYB SS",
+  "HTHT",
+  "LON:ANTO",
+  "SWX:LOGN",
+  "HKG:3993",
+  "BDNNY",
+  "RDY",
+  "NTOIY",
+  "NDEKY",
+  "SOUHY",
+  "HKG:1177",
+  "KRX:012330",
+  "KGSPY",
+  "BIMAS TI",
+  "688256 C1",
+  "DASTY",
+  "SGIOY",
+  "ALFVY",
+  "EPOAY",
+  "3045 TT",
+  "UPMMY",
+  "EDU",
+  "688041 C1",
+  "KRYAY",
+  "NPH SJ",
+  "DFKUY",
+  "EEC AB",
+  "KOF",
+  "ASX:ORG",
+  "ALMARAI AB",
+  "METSO FH",
+  "SONVY",
+  "TYO:7735",
+  "TYO:9107",
+  "PTTEP TB",
+  "TSX:GIB/A",
+  "NRILY",
+  "TYO:7453",
+  "HKG:9866",
+  "FPH NZ",
+  "HSHCY",
+  "000333 C2",
+  "SULAIMAN AB",
+  "TYO:7733",
+  "KHNGY",
+  "5347 TT",
+  "RYAAY",
+  "4904 TT",
+  "ADNOCGAS UH",
+  "DQJCY",
+  "IHH MK",
+  "SNN",
+  "IKTSY",
+  "KRX:207940",
+  "WIT",
+  "SAUHY",
+  "MONC IM",
+  "DIB UH",
+  "1590 TT",
+  "ICLR",
+  "SOTGY",
+  "1519 TT",
+  "LON:DPLM",
+  "002594 C2",
+  "AC* MM",
+  "SWX:SCHP",
+  "KRX:009540",
+  "SDG MK",
+  "2404 TT",
+  "HKG:300",
+  "SGPYY",
+  "NHYDY",
+  "TYO:6504",
+  "BZ",
+  "TSX:TRI",
+  "RADL3 BZ",
+  "TSX:TIH",
+  "SWX:RO",
+  "SMMNY",
+  "HKG:3606",
+  "ORNBV FH",
+  "FUJHY",
+  "ASX:BSL",
+  "PSO",
+  "8069 TT",
+  "3533 TT",
+  "MKTAY",
+  "SKAB SS",
+  "KRX:373220",
+  "ASX:SIG",
+  "TYO:4684",
+  "SWX:LISN",
+  "PTG MK",
+  "TSX:TFII",
+  "KRX:267260",
+  "HKG:6618",
+  "601088 C1",
+  "TYO:6361",
+  "ASR",
+  "SKFRY",
+  "ALBI AB",
+  "6415 TT",
+  "SMNNY",
+  "TSX:ATRL",
+  "SWX:LISP",
+  "3529 TT",
+  "T MK",
+  "UNICY",
+  "BDRFY",
+  "ADNOCDRI UH",
+  "OMAB MM",
+  "TS",
+  "ELM AB",
+  "HNNMY",
+  "CLPBY",
+  "MMYT",
+  "ADDTB SS",
+  "NCLTY",
+  "TYO:8136",
+  "SCAB SS",
+  "ORKLY",
+  "600276 C1",
+  "BELA GA",
+  "HKG:1530",
+  "TOTS3 BZ",
+  "TSX:STN",
+  "AMMN IJ",
+  "LNNGY",
+  "HENKY",
+  "ASX:XRO",
+  "HLTOY",
+  "SHZHY",
+  "2377 TT",
+  "SSDOY",
+  "DNPLY",
+  "TYO:4523",
+  "ASBFY",
+  "TSX:FSV",
+  "LIFCOB SS",
+  "NIBEB SS",
+  "MRP SJ",
+  "ASX:PME",
+  "HKG:268",
+  "BDMS TB",
+  "TYO:4204",
+  "INDT SS",
+  "DIFTY",
+  "CLCGY",
+  "ATDRY",
+  "TMICY",
+  "HKG:285",
+  "SSMXY",
+  "ASX:CAR",
+  "TYO:7701",
+  "CHEOY",
+  "TSX:DSG",
+  "AHCHY",
+  "TYO:3088",
+  "VIPS",
+  "HKG:6181",
+  "1476 TT",
+  "HKG:2367",
+  "CDB MK",
+  "HKG:9863",
+  "HKG:1357",
+  "300760 C2",
+  "HKG:241",
+  "ASX:WTC",
+  "HKG:151",
+  "TPIA IJ",
+  "SEK",
+  "TWD",
+  "EUR",
+  "BRL",
+  "AUD",
+  "CHF",
+  "CNY",
+  "THB",
+  "MYR",
+  "JPY",
+  "SAR",
+  "HKD",
+  "CAD"
+ ],
+ "holdings": [
+  {
+   "ticker": "TSM",
+   "routed": "TSM",
+   "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+   "cusip": "874039100",
+   "weight_pct": 20.81
+  },
+  {
+   "ticker": "005930 KS",
+   "routed": "KRX:005930",
+   "name": "Samsung Electronics Co Ltd",
+   "cusip": "6771720",
+   "weight_pct": 4.27
+  },
+  {
+   "ticker": "ASML NA",
+   "routed": "AMS:ASML",
+   "name": "ASML Holding NV",
+   "cusip": "B929F46",
+   "weight_pct": 3.14
+  },
+  {
+   "ticker": "000660 KS",
+   "routed": "KRX:000660",
+   "name": "SK hynix Inc",
+   "cusip": "6450267",
+   "weight_pct": 3.09
+  },
+  {
+   "ticker": "BABA",
+   "routed": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "cusip": "01609W102",
+   "weight_pct": 2.89
+  },
+  {
+   "ticker": "2454 TT",
+   "routed": "2454 TT",
+   "name": "MediaTek Inc",
+   "cusip": "6372480",
+   "weight_pct": 2.55
+  },
+  {
+   "ticker": "RHHBY",
+   "routed": "RHHBY",
+   "name": "Roche Holding AG",
+   "cusip": "771195104",
+   "weight_pct": 1.51
+  },
+  {
+   "ticker": "AZN",
+   "routed": "AZN",
+   "name": "AstraZeneca PLC",
+   "cusip": "G0593M107",
+   "weight_pct": 1.27
+  },
+  {
+   "ticker": "NVS",
+   "routed": "NVS",
+   "name": "Novartis AG",
+   "cusip": "66987V109",
+   "weight_pct": 1.27
+  },
+  {
+   "ticker": "NSRGY",
+   "routed": "NSRGY",
+   "name": "Nestle SA",
+   "cusip": "641069406",
+   "weight_pct": 1.22
+  },
+  {
+   "ticker": "2308 TT",
+   "routed": "2308 TT",
+   "name": "Delta Electronics Inc",
+   "cusip": "6260734",
+   "weight_pct": 1.15
+  },
+  {
+   "ticker": "SAP",
+   "routed": "SAP",
+   "name": "SAP SE",
+   "cusip": "803054204",
+   "weight_pct": 1.09
+  },
+  {
+   "ticker": "BHP",
+   "routed": "BHP",
+   "name": "BHP Group Ltd",
+   "cusip": "088606108",
+   "weight_pct": 1.08
+  },
+  {
+   "ticker": "SBGSY",
+   "routed": "SBGSY",
+   "name": "Schneider Electric SE",
+   "cusip": "80687P106",
+   "weight_pct": 0.89
+  },
+  {
+   "ticker": "RCRUY",
+   "routed": "RCRUY",
+   "name": "Recruit Holdings Co Ltd",
+   "cusip": "75629J101",
+   "weight_pct": 0.82
+  },
+  {
+   "ticker": "HTHIY",
+   "routed": "HTHIY",
+   "name": "Hitachi Ltd",
+   "cusip": "433578507",
+   "weight_pct": 0.8
+  },
+  {
+   "ticker": "TELWY",
+   "routed": "TELWY",
+   "name": "Tokyo Electron Ltd",
+   "cusip": "889110201",
+   "weight_pct": 0.78
+  },
+  {
+   "ticker": "ABBN SW",
+   "routed": "SWX:ABBN",
+   "name": "ABB Ltd",
+   "cusip": "7108899",
+   "weight_pct": 0.73
+  },
+  {
+   "ticker": "ATEYY",
+   "routed": "ATEYY",
+   "name": "Advantest Corp",
+   "cusip": "00762U200",
+   "weight_pct": 0.7
+  },
+  {
+   "ticker": "NVO",
+   "routed": "NVO",
+   "name": "Novo Nordisk A/S",
+   "cusip": "670100205",
+   "weight_pct": 0.69
+  },
+  {
+   "ticker": "PDD",
+   "routed": "PDD",
+   "name": "PDD Holdings Inc",
+   "cusip": "722304102",
+   "weight_pct": 0.69
+  },
+  {
+   "ticker": "UL",
+   "routed": "UL",
+   "name": "Unilever PLC",
+   "cusip": "904767803",
+   "weight_pct": 0.68
+  },
+  {
+   "ticker": "UMC",
+   "routed": "UMC",
+   "name": "United Microelectronics Corp",
+   "cusip": "910873405",
+   "weight_pct": 0.65
+  },
+  {
+   "ticker": "XIACY",
+   "routed": "XIACY",
+   "name": "Xiaomi Corp",
+   "cusip": "98421U108",
+   "weight_pct": 0.64
+  },
+  {
+   "ticker": "AIQUY",
+   "routed": "AIQUY",
+   "name": "Air Liquide SA",
+   "cusip": "009126202",
+   "weight_pct": 0.6
+  },
+  {
+   "ticker": "MPNGY",
+   "routed": "MPNGY",
+   "name": "Meituan",
+   "cusip": "58533E103",
+   "weight_pct": 0.58
+  },
+  {
+   "ticker": "RJHI AB",
+   "routed": "RJHI AB",
+   "name": "Al Rajhi Bank",
+   "cusip": "B12LZH9",
+   "weight_pct": 0.58
+  },
+  {
+   "ticker": "SMERY",
+   "routed": "SMERY",
+   "name": "Siemens Energy AG",
+   "cusip": "82621A203",
+   "weight_pct": 0.58
+  },
+  {
+   "ticker": "CFRUY",
+   "routed": "CFRUY",
+   "name": "Cie Financiere Richemont SA",
+   "cusip": "204319107",
+   "weight_pct": 0.56
+  },
+  {
+   "ticker": "2383 TT",
+   "routed": "2383 TT",
+   "name": "Elite Material Co Ltd",
+   "cusip": "6316121",
+   "weight_pct": 0.54
+  },
+  {
+   "ticker": "CNQ CN",
+   "routed": "TSX:CNQ",
+   "name": "CANADIAN NAT RES LTD",
+   "cusip": "2171573",
+   "weight_pct": 0.53
+  },
+  {
+   "ticker": "RIO",
+   "routed": "RIO",
+   "name": "Rio Tinto PLC",
+   "cusip": "767204100",
+   "weight_pct": 0.52
+  },
+  {
+   "ticker": "AEM CN",
+   "routed": "TSX:AEM",
+   "name": "Agnico Eagle Mines Ltd",
+   "cusip": "2009823",
+   "weight_pct": 0.51
+  },
+  {
+   "ticker": "GSK",
+   "routed": "GSK",
+   "name": "GSK PLC",
+   "cusip": "37733W204",
+   "weight_pct": 0.51
+  },
+  {
+   "ticker": "6861 JP",
+   "routed": "TYO:6861",
+   "name": "Keyence Corp",
+   "cusip": "6490995",
+   "weight_pct": 0.49
+  },
+  {
+   "ticker": "LRLCY",
+   "routed": "LRLCY",
+   "name": "L'Oreal SA",
+   "cusip": "502117203",
+   "weight_pct": 0.49
+  },
+  {
+   "ticker": "SNY",
+   "routed": "SNY",
+   "name": "Sanofi SA",
+   "cusip": "80105N105",
+   "weight_pct": 0.46
+  },
+  {
+   "ticker": "FRCOY",
+   "routed": "FRCOY",
+   "name": "Fast Retailing Co Ltd",
+   "cusip": "31188H101",
+   "weight_pct": 0.45
+  },
+  {
+   "ticker": "ARAMCO AB",
+   "routed": "ARAMCO AB",
+   "name": "Saudi Arabian Oil Co",
+   "cusip": "BJTM270",
+   "weight_pct": 0.45
+  },
+  {
+   "ticker": "3037 TT",
+   "routed": "3037 TT",
+   "name": "Unimicron Technology Corp",
+   "cusip": "6137720",
+   "weight_pct": 0.45
+  },
+  {
+   "ticker": "GMEXICOB MM",
+   "routed": "GMEXICOB MM",
+   "name": "Grupo Mexico SAB de CV",
+   "cusip": "2643674",
+   "weight_pct": 0.44
+  },
+  {
+   "ticker": "MRAAY",
+   "routed": "MRAAY",
+   "name": "Murata Manufacturing Co Ltd",
+   "cusip": "626425102",
+   "weight_pct": 0.44
+  },
+  {
+   "ticker": "GFI",
+   "routed": "GFI",
+   "name": "Gold Fields Ltd",
+   "cusip": "38059T106",
+   "weight_pct": 0.44
+  },
+  {
+   "ticker": "7011 JP",
+   "routed": "TYO:7011",
+   "name": "Mitsubishi Heavy Industries Ltd",
+   "cusip": "6597067",
+   "weight_pct": 0.42
+  },
+  {
+   "ticker": "INFY",
+   "routed": "INFY",
+   "name": "INFOSYS LTD",
+   "cusip": "456788108",
+   "weight_pct": 0.42
+  },
+  {
+   "ticker": "BYDDY",
+   "routed": "BYDDY",
+   "name": "BYD Co Ltd",
+   "cusip": "05606L100",
+   "weight_pct": 0.42
+  },
+  {
+   "ticker": "SU CN",
+   "routed": "TSX:SU",
+   "name": "Suncor Energy Inc",
+   "cusip": "B3NB1P2",
+   "weight_pct": 0.41
+  },
+  {
+   "ticker": "IFNNY",
+   "routed": "IFNNY",
+   "name": "Infineon Technologies AG",
+   "cusip": "45662N103",
+   "weight_pct": 0.41
+  },
+  {
+   "ticker": "JD",
+   "routed": "JD",
+   "name": "JD.com Inc",
+   "cusip": "47215P106",
+   "weight_pct": 0.4
+  },
+  {
+   "ticker": "CP CN",
+   "routed": "TSX:CP",
+   "name": "Canadian Pacific Kansas City Ltd",
+   "cusip": "BMBQR09",
+   "weight_pct": 0.39
+  },
+  {
+   "ticker": "3017 TT",
+   "routed": "3017 TT",
+   "name": "Asia Vital Components Co Ltd",
+   "cusip": "6544892",
+   "weight_pct": 0.38
+  },
+  {
+   "ticker": "DELTA TB",
+   "routed": "DELTA TB",
+   "name": "Delta Electronics Thailand PCL",
+   "cusip": "BRJS8F4",
+   "weight_pct": 0.37
+  },
+  {
+   "ticker": "SHECY",
+   "routed": "SHECY",
+   "name": "Shin-Etsu Chemical Co Ltd",
+   "cusip": "824551105",
+   "weight_pct": 0.36
+  },
+  {
+   "ticker": "MIELY",
+   "routed": "MIELY",
+   "name": "Mitsubishi Electric Corp",
+   "cusip": "606776201",
+   "weight_pct": 0.35
+  },
+  {
+   "ticker": "IDEXY",
+   "routed": "IDEXY",
+   "name": "Industria de Diseno Textil SA",
+   "cusip": "455793109",
+   "weight_pct": 0.34
+  },
+  {
+   "ticker": "WPM CN",
+   "routed": "TSX:WPM",
+   "name": "Wheaton Precious Metals Corp",
+   "cusip": "BF13KN5",
+   "weight_pct": 0.34
+  },
+  {
+   "ticker": "CNR CN",
+   "routed": "TSX:CNR",
+   "name": "Canadian National Railway Co",
+   "cusip": "2180632",
+   "weight_pct": 0.33
+  },
+  {
+   "ticker": "2345 TT",
+   "routed": "2345 TT",
+   "name": "Accton Technology Corp",
+   "cusip": "6005214",
+   "weight_pct": 0.33
+  },
+  {
+   "ticker": "RELX",
+   "routed": "RELX",
+   "name": "RELX PLC",
+   "cusip": "759530108",
+   "weight_pct": 0.3
+  },
+  {
+   "ticker": "CSLLY",
+   "routed": "CSLLY",
+   "name": "CSL Ltd",
+   "cusip": "12637N204",
+   "weight_pct": 0.3
+  },
+  {
+   "ticker": "NOK",
+   "routed": "NOK",
+   "name": "Nokia Oyj",
+   "cusip": "654902204",
+   "weight_pct": 0.29
+  },
+  {
+   "ticker": "2360 TT",
+   "routed": "2360 TT",
+   "name": "Chroma ATE Inc",
+   "cusip": "6212100",
+   "weight_pct": 0.29
+  },
+  {
+   "ticker": "WFAFY",
+   "routed": "WFAFY",
+   "name": "Wesfarmers Ltd",
+   "cusip": "950840306",
+   "weight_pct": 0.29
+  },
+  {
+   "ticker": "ONC",
+   "routed": "ONC",
+   "name": "BeOne Medicines Ltd",
+   "cusip": "07725L102",
+   "weight_pct": 0.28
+  },
+  {
+   "ticker": "9961 HK",
+   "routed": "HKG:9961",
+   "name": "Trip.com Group Ltd",
+   "cusip": "BNYK8H9",
+   "weight_pct": 0.27
+  },
+  {
+   "ticker": "VAL SJ",
+   "routed": "VAL SJ",
+   "name": "Valterra Platinum Ltd",
+   "cusip": "6761000",
+   "weight_pct": 0.27
+  },
+  {
+   "ticker": "HESAY",
+   "routed": "HESAY",
+   "name": "Hermes International SCA",
+   "cusip": "42751Q105",
+   "weight_pct": 0.27
+  },
+  {
+   "ticker": "WXXWY",
+   "routed": "WXXWY",
+   "name": "Wuxi Biologics Cayman Inc",
+   "cusip": "98260N108",
+   "weight_pct": 0.26
+  },
+  {
+   "ticker": "6669 TT",
+   "routed": "6669 TT",
+   "name": "Wiwynn Corp",
+   "cusip": "BF4QXG5",
+   "weight_pct": 0.26
+  },
+  {
+   "ticker": "ATLKY",
+   "routed": "ATLKY",
+   "name": "Atlas Copco AB",
+   "cusip": "049255706",
+   "weight_pct": 0.25
+  },
+  {
+   "ticker": "5803 JP",
+   "routed": "TYO:5803",
+   "name": "Fujikura Ltd",
+   "cusip": "6356707",
+   "weight_pct": 0.25
+  },
+  {
+   "ticker": "STC AB",
+   "routed": "STC AB",
+   "name": "Saudi Telecom Co",
+   "cusip": "B12M7Q5",
+   "weight_pct": 0.25
+  },
+  {
+   "ticker": "009150 KS",
+   "routed": "KRX:009150",
+   "name": "Samsung Electro-Mechanics Co Ltd",
+   "cusip": "6771689",
+   "weight_pct": 0.25
+  },
+  {
+   "ticker": "RACE IM",
+   "routed": "RACE IM",
+   "name": "Ferrari NV",
+   "cusip": "BD6G507",
+   "weight_pct": 0.25
+  },
+  {
+   "ticker": "MAADEN AB",
+   "routed": "MAADEN AB",
+   "name": "Saudi Arabian Mining Co",
+   "cusip": "B3C8VY3",
+   "weight_pct": 0.25
+  },
+  {
+   "ticker": "HOCPY",
+   "routed": "HOCPY",
+   "name": "Hoya Corp",
+   "cusip": "443251103",
+   "weight_pct": 0.24
+  },
+  {
+   "ticker": "LZAGY",
+   "routed": "LZAGY",
+   "name": "Lonza Group AG",
+   "cusip": "54338V101",
+   "weight_pct": 0.23
+  },
+  {
+   "ticker": "2357 TT",
+   "routed": "2357 TT",
+   "name": "Asustek Computer Inc",
+   "cusip": "6051046",
+   "weight_pct": 0.23
+  },
+  {
+   "ticker": "ESLOY",
+   "routed": "ESLOY",
+   "name": "EssilorLuxottica SA",
+   "cusip": "297284200",
+   "weight_pct": 0.23
+  },
+  {
+   "ticker": "CVE CN",
+   "routed": "TSX:CVE",
+   "name": "Cenovus Energy Inc",
+   "cusip": "B57FG04",
+   "weight_pct": 0.22
+  },
+  {
+   "ticker": "EMAAR UH",
+   "routed": "EMAAR UH",
+   "name": "Emaar Properties PJSC",
+   "cusip": "B01RM25",
+   "weight_pct": 0.22
+  },
+  {
+   "ticker": "FJTSY",
+   "routed": "FJTSY",
+   "name": "Fujitsu Ltd",
+   "cusip": "359590304",
+   "weight_pct": 0.22
+  },
+  {
+   "ticker": "CSUAY",
+   "routed": "CSUAY",
+   "name": "China Shenhua Energy Co Ltd",
+   "cusip": "16942A302",
+   "weight_pct": 0.22
+  },
+  {
+   "ticker": "RBGLY",
+   "routed": "RBGLY",
+   "name": "Reckitt Benckiser Group PLC",
+   "cusip": "756255303",
+   "weight_pct": 0.21
+  },
+  {
+   "ticker": "5274 TT",
+   "routed": "5274 TT",
+   "name": "ASPEED Technology Inc",
+   "cusip": "B80VKP3",
+   "weight_pct": 0.21
+  },
+  {
+   "ticker": "HLN",
+   "routed": "HLN",
+   "name": "Haleon PLC",
+   "cusip": "405552100",
+   "weight_pct": 0.21
+  },
+  {
+   "ticker": "RIO AU",
+   "routed": "ASX:RIO",
+   "name": "Rio Tinto Ltd",
+   "cusip": "6220103",
+   "weight_pct": 0.21
+  },
+  {
+   "ticker": "2301 TT",
+   "routed": "2301 TT",
+   "name": "Lite-On Technology Corp",
+   "cusip": "6519481",
+   "weight_pct": 0.21
+  },
+  {
+   "ticker": "LGRDY",
+   "routed": "LGRDY",
+   "name": "Legrand SA",
+   "cusip": "524671104",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "CCO CN",
+   "routed": "TSX:CCO",
+   "name": "Cameco Corp",
+   "cusip": "2166160",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "SDVKY",
+   "routed": "SDVKY",
+   "name": "Sandvik AB",
+   "cusip": "800212201",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "1801 HK",
+   "routed": "HKG:1801",
+   "name": "Innovent Biologics Inc",
+   "cusip": "BGR6KX5",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "ASM NA",
+   "routed": "AMS:ASM",
+   "name": "ASM International NV",
+   "cusip": "5165294",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "CLS CN",
+   "routed": "TSX:CLS",
+   "name": "Celestica Inc",
+   "cusip": "BSCB6L9",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "CSU CN",
+   "routed": "TSX:CSU",
+   "name": "Constellation Software Inc/Canada",
+   "cusip": "B15C4L6",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "GMG AU",
+   "routed": "ASX:GMG",
+   "name": "Goodman Group",
+   "cusip": "B03FYZ4",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "SCCO",
+   "routed": "SCCO",
+   "name": "Southern Copper Corp",
+   "cusip": "84265V105",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "3443 TT",
+   "routed": "3443 TT",
+   "name": "Global Unichip Corp",
+   "cusip": "B056381",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "WCN CN",
+   "routed": "TSX:WCN",
+   "name": "Waste Connections Inc",
+   "cusip": "BYQFRK5",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "CHT",
+   "routed": "CHT",
+   "name": "Chunghwa Telecom Co Ltd",
+   "cusip": "17133Q502",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "OTSKY",
+   "routed": "OTSKY",
+   "name": "Otsuka Holdings Co Ltd",
+   "cusip": "689164101",
+   "weight_pct": 0.18
+  },
+  {
+   "ticker": "ARM",
+   "routed": "ARM",
+   "name": "ARM Holdings PLC",
+   "cusip": "042068205",
+   "weight_pct": 0.18
+  },
+  {
+   "ticker": "SXYAY",
+   "routed": "SXYAY",
+   "name": "Sika AG",
+   "cusip": "82674R103",
+   "weight_pct": 0.18
+  },
+  {
+   "ticker": "DSNKY",
+   "routed": "DSNKY",
+   "name": "Daiichi Sankyo Co Ltd",
+   "cusip": "23381D102",
+   "weight_pct": 0.18
+  },
+  {
+   "ticker": "EXPGY",
+   "routed": "EXPGY",
+   "name": "Experian PLC",
+   "cusip": "30215C101",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "300750 C2",
+   "routed": "300750 C2",
+   "name": "Contemporary Amperex Technology Co Ltd",
+   "cusip": "BHQPSY7",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "ASAZY",
+   "routed": "ASAZY",
+   "name": "Assa Abloy AB",
+   "cusip": "045387107",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "K CN",
+   "routed": "TSX:K",
+   "name": "Kinross Gold Corp",
+   "cusip": "B03Z841",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "6762 JP",
+   "routed": "TYO:6762",
+   "name": "TDK Corp",
+   "cusip": "6869302",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "SDZNY",
+   "routed": "SDZNY",
+   "name": "Sandoz Group AG",
+   "cusip": "799926100",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "FANUY",
+   "routed": "FANUY",
+   "name": "FANUC Corp",
+   "cusip": "307305102",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "DOL CN",
+   "routed": "TSX:DOL",
+   "name": "Dollarama Inc",
+   "cusip": "B4TP9G2",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "GALD SW",
+   "routed": "SWX:GALD",
+   "name": "Galderma Group AG",
+   "cusip": "BRC2T72",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "GVDNY",
+   "routed": "GVDNY",
+   "name": "Givaudan SA",
+   "cusip": "37636P108",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "WEGE3 BZ",
+   "routed": "WEGE3 BZ",
+   "name": "WEG SA",
+   "cusip": "2945422",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "6971 JP",
+   "routed": "TYO:6971",
+   "name": "Kyocera Corp",
+   "cusip": "6499260",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "ALC SW",
+   "routed": "SWX:ALC",
+   "name": "Alcon AG",
+   "cusip": "BJT1GR5",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "3653 TT",
+   "routed": "3653 TT",
+   "name": "Jentech Precision Industrial Co Ltd",
+   "cusip": "B3FJBY3",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "STMMI IM",
+   "routed": "STMMI IM",
+   "name": "STMicroelectronics NV",
+   "cusip": "5962343",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "DSCSY",
+   "routed": "DSCSY",
+   "name": "Disco Corp",
+   "cusip": "25461D100",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "VWDRY",
+   "routed": "VWDRY",
+   "name": "Vestas Wind Systems A/S",
+   "cusip": "925458101",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "9992 HK",
+   "routed": "HKG:9992",
+   "name": "Pop Mart International Group Ltd",
+   "cusip": "BN6PP37",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "ERIC",
+   "routed": "ERIC",
+   "name": "Telefonaktiebolaget LM Ericsson",
+   "cusip": "294821608",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "ALE PW",
+   "routed": "ALE PW",
+   "name": "Allegro.eu SA",
+   "cusip": "BMBQDF6",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "IMPUY",
+   "routed": "IMPUY",
+   "name": "Impala Platinum Holdings Ltd",
+   "cusip": "452553308",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "UCBJY",
+   "routed": "UCBJY",
+   "name": "UCB SA",
+   "cusip": "903480101",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "ATLCY",
+   "routed": "ATLCY",
+   "name": "Atlas Copco AB",
+   "cusip": "049255805",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "BRDCY",
+   "routed": "BRDCY",
+   "name": "Bridgestone Corp",
+   "cusip": "108441205",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "3750 HK",
+   "routed": "HKG:3750",
+   "name": "Contemporary Amperex Technology Co Ltd",
+   "cusip": "BT9QPW8",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "AMADY",
+   "routed": "AMADY",
+   "name": "Amadeus IT Group SA",
+   "cusip": "02263T104",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "ALPMY",
+   "routed": "ALPMY",
+   "name": "Astellas Pharma Inc",
+   "cusip": "04623U102",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "AJNMY",
+   "routed": "AJNMY",
+   "name": "Ajinomoto Co Inc",
+   "cusip": "009707308",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "CHGCY",
+   "routed": "CHGCY",
+   "name": "Chugai Pharmaceutical Co Ltd",
+   "cusip": "171269103",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "ADDYY",
+   "routed": "ADDYY",
+   "name": "adidas AG",
+   "cusip": "00687A107",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "DSFIR NA",
+   "routed": "AMS:DSFIR",
+   "name": "DSM-Firmenich AG",
+   "cusip": "BPCPSD6",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "SABIC AB",
+   "routed": "SABIC AB",
+   "name": "Saudi Basic Industries Corp",
+   "cusip": "B1324D0",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "2379 TT",
+   "routed": "2379 TT",
+   "name": "Realtek Semiconductor Corp",
+   "cusip": "6051422",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "CAJPY",
+   "routed": "CAJPY",
+   "name": "Canon Inc",
+   "cusip": "138006309",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "YZJSGD SP",
+   "routed": "SGX:YZJSGD",
+   "name": "Yangzijiang Shipbuilding Holdings Ltd",
+   "cusip": "B1VT035",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "SZKMY",
+   "routed": "SZKMY",
+   "name": "Suzuki Motor Corp",
+   "cusip": "86959X107",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "FUJIY",
+   "routed": "FUJIY",
+   "name": "FUJIFILM Holdings Corp",
+   "cusip": "35958N107",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "SMCAY",
+   "routed": "SMCAY",
+   "name": "SMC Corp",
+   "cusip": "78445W306",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "DNZOY",
+   "routed": "DNZOY",
+   "name": "Denso Corp",
+   "cusip": "24872B100",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "SGAPY",
+   "routed": "SGAPY",
+   "name": "Singapore Telecommunications Ltd",
+   "cusip": "82929R304",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "ACWA AB",
+   "routed": "ACWA AB",
+   "name": "ACWA Power Co",
+   "cusip": "BM8SKZ4",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "2395 TT",
+   "routed": "2395 TT",
+   "name": "Advantech Co Ltd",
+   "cusip": "6202673",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "TTNDY",
+   "routed": "TTNDY",
+   "name": "Techtronic Industries Co Ltd",
+   "cusip": "87873R101",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "2368 TT",
+   "routed": "2368 TT",
+   "name": "Gold Circuit Electronics Ltd",
+   "cusip": "6107585",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "2423 HK",
+   "routed": "HKG:2423",
+   "name": "KE Holdings Inc",
+   "cusip": "BN7SX97",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "ANPDY",
+   "routed": "ANPDY",
+   "name": "ANTA Sports Products Ltd",
+   "cusip": "03662P107",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "2359 HK",
+   "routed": "HKG:2359",
+   "name": "WuXi AppTec Co Ltd",
+   "cusip": "BGHH0L6",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "601138 C1",
+   "routed": "601138 C1",
+   "name": "Foxconn Industrial Internet Co Ltd",
+   "cusip": "BG20N99",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "3034 TT",
+   "routed": "3034 TT",
+   "name": "Novatek Microelectronics Corp",
+   "cusip": "6346333",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "3665 TT",
+   "routed": "3665 TT",
+   "name": "Bizlink Holding Inc",
+   "cusip": "B5SG8Y4",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "ADVANC TB",
+   "routed": "ADVANC TB",
+   "name": "Advanced Info Service PCL",
+   "cusip": "6412568",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "NVZMY",
+   "routed": "NVZMY",
+   "name": "Novonesis Novozymes B",
+   "cusip": "670108109",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "GMAB DC",
+   "routed": "CPH:GMAB",
+   "name": "Genmab A/S",
+   "cusip": "4595739",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "TRUMY",
+   "routed": "TRUMY",
+   "name": "Terumo Corp",
+   "cusip": "88156J105",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "000270 KS",
+   "routed": "KRX:000270",
+   "name": "Kia Corp",
+   "cusip": "6490928",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "2449 TT",
+   "routed": "2449 TT",
+   "name": "King Yuan Electronics Co Ltd",
+   "cusip": "6352493",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "ALINMA AB",
+   "routed": "ALINMA AB",
+   "name": "Alinma Bank",
+   "cusip": "B39NWT3",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "028260 KS",
+   "routed": "KRX:028260",
+   "name": "SAMSUNG C&T CORP",
+   "cusip": "BSXN8K7",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "GBERY",
+   "routed": "GBERY",
+   "name": "Geberit AG",
+   "cusip": "36840V109",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "KNYJY",
+   "routed": "KNYJY",
+   "name": "Kone Oyj",
+   "cusip": "50048H101",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "AENA SM",
+   "routed": "AENA SM",
+   "name": "Aena SME SA",
+   "cusip": "BTMKJR0",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "HXGBY",
+   "routed": "HXGBY",
+   "name": "Hexagon AB",
+   "cusip": "428263107",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "SGSOY",
+   "routed": "SGSOY",
+   "name": "SGS SA",
+   "cusip": "818800104",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "ADIB UH",
+   "routed": "ADIB UH",
+   "name": "Abu Dhabi Islamic Bank PJSC",
+   "cusip": "6001728",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "BID SJ",
+   "routed": "BID SJ",
+   "name": "Bid Corp Ltd",
+   "cusip": "BZBFKT7",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "2057 HK",
+   "routed": "HKG:2057",
+   "name": "ZTO Express Cayman Inc",
+   "cusip": "BMZ1C83",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "PAAS CN",
+   "routed": "TSX:PAAS",
+   "name": "Pan American Silver Corp",
+   "cusip": "2669272",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "3661 TT",
+   "routed": "3661 TT",
+   "name": "Alchip Technologies Ltd",
+   "cusip": "B4TPSL0",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "KAOOY",
+   "routed": "KAOOY",
+   "name": "Kao Corp",
+   "cusip": "485537401",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "FSUGY",
+   "routed": "FSUGY",
+   "name": "Fortescue Ltd",
+   "cusip": "34959A206",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "IMO CN",
+   "routed": "TSX:IMO",
+   "name": "Imperial Oil Ltd",
+   "cusip": "2454241",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "ASELS TI",
+   "routed": "ASELS TI",
+   "name": "Aselsan Elektronik Sanayi Ve Ticaret AS",
+   "cusip": "B03MP41",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "1093 HK",
+   "routed": "HKG:1093",
+   "name": "CSPC Pharmaceutical Group Ltd",
+   "cusip": "6191997",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "9633 HK",
+   "routed": "HKG:9633",
+   "name": "Nongfu Spring Co Ltd",
+   "cusip": "BMGWW30",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "MKKGY",
+   "routed": "MKKGY",
+   "name": "Merck KGaA",
+   "cusip": "589339209",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "068270 KS",
+   "routed": "KRX:068270",
+   "name": "Celltrion Inc",
+   "cusip": "B0C5YV1",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "WTKWY",
+   "routed": "WTKWY",
+   "name": "Wolters Kluwer NV",
+   "cusip": "977874205",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "BXBLY",
+   "routed": "BXBLY",
+   "name": "Brambles Ltd",
+   "cusip": "105105209",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "TUPRS TI",
+   "routed": "TUPRS TI",
+   "name": "Turkiye Petrol Rafinerileri AS",
+   "cusip": "B03MYT9",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "AOT TB",
+   "routed": "AOT TB",
+   "name": "Airports of Thailand PCL",
+   "cusip": "BDFLHW9",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "NJDCY",
+   "routed": "NJDCY",
+   "name": "NIDEC CORPORATION-SPON ADR",
+   "cusip": "654090109",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "LSRCY",
+   "routed": "LSRCY",
+   "name": "Lasertec Corp",
+   "cusip": "51809L109",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "SAFCO AB",
+   "routed": "SAFCO AB",
+   "name": "SABIC Agri-Nutrients Co",
+   "cusip": "B1323K0",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "ASCCY",
+   "routed": "ASCCY",
+   "name": "Asics Corp",
+   "cusip": "04521N101",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "WSP CN",
+   "routed": "TSX:WSP",
+   "name": "WSP Global Inc",
+   "cusip": "BHR3R21",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "1308 HK",
+   "routed": "HKG:1308",
+   "name": "SITC International Holdings Co Ltd",
+   "cusip": "B61X7R5",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "HALMY",
+   "routed": "HALMY",
+   "name": "Halma PLC",
+   "cusip": "40637C308",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "3044 TT",
+   "routed": "3044 TT",
+   "name": "Tripod Technology Corp",
+   "cusip": "6305721",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "2015 HK",
+   "routed": "HKG:2015",
+   "name": "Li Auto Inc",
+   "cusip": "BMW5M00",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "TOU CN",
+   "routed": "TSX:TOU",
+   "name": "Tourmaline Oil Corp",
+   "cusip": "B3QJ0H8",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "DEWA UH",
+   "routed": "DEWA UH",
+   "name": "Dubai Electricity & Water Authority PJSC",
+   "cusip": "BJLTVJ4",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "PMAH MK",
+   "routed": "PMAH MK",
+   "name": "Press Metal Aluminium Holdings Bhd",
+   "cusip": "BF0J5S4",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "ESSITYB SS",
+   "routed": "ESSITYB SS",
+   "name": "Essity AB",
+   "cusip": "BF1K7P7",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "HTHT",
+   "routed": "HTHT",
+   "name": "H World Group Ltd",
+   "cusip": "44332N106",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "ANTO LN",
+   "routed": "LON:ANTO",
+   "name": "Antofagasta PLC",
+   "cusip": "0045614",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "LOGN SW",
+   "routed": "SWX:LOGN",
+   "name": "Logitech International SA",
+   "cusip": "B18ZRK2",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "3993 HK",
+   "routed": "HKG:3993",
+   "name": "CMOC Group Ltd",
+   "cusip": "B1VRCG6",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "BDNNY",
+   "routed": "BDNNY",
+   "name": "Boliden AB",
+   "cusip": "09752V102",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "RDY",
+   "routed": "RDY",
+   "name": "Dr Reddy's Laboratories Ltd",
+   "cusip": "256135203",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "NTOIY",
+   "routed": "NTOIY",
+   "name": "Neste Oyj",
+   "cusip": "64104Y106",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "NDEKY",
+   "routed": "NDEKY",
+   "name": "Nitto Denko Corp",
+   "cusip": "654802206",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "SOUHY",
+   "routed": "SOUHY",
+   "name": "South32 Ltd",
+   "cusip": "84473L105",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "1177 HK",
+   "routed": "HKG:1177",
+   "name": "Sino Biopharmaceutical Ltd",
+   "cusip": "B00XSF9",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "012330 KS",
+   "routed": "KRX:012330",
+   "name": "Hyundai Mobis Co Ltd",
+   "cusip": "6449544",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "KGSPY",
+   "routed": "KGSPY",
+   "name": "Kingspan Group PLC",
+   "cusip": "496402108",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "BIMAS TI",
+   "routed": "BIMAS TI",
+   "name": "BIM Birlesik Magazalar AS",
+   "cusip": "B0D0006",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "688256 C1",
+   "routed": "688256 C1",
+   "name": "Cambricon Technologies Corp Ltd",
+   "cusip": "BNHPMD5",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "DASTY",
+   "routed": "DASTY",
+   "name": "Dassault Systemes SE",
+   "cusip": "237545108",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "SGIOY",
+   "routed": "SGIOY",
+   "name": "Shionogi & Co Ltd",
+   "cusip": "824667109",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "ALFVY",
+   "routed": "ALFVY",
+   "name": "Alfa Laval AB",
+   "cusip": "015393101",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "EPOAY",
+   "routed": "EPOAY",
+   "name": "Epiroc AB",
+   "cusip": "29429L402",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "3045 TT",
+   "routed": "3045 TT",
+   "name": "Taiwan Mobile Co Ltd",
+   "cusip": "6290496",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "UPMMY",
+   "routed": "UPMMY",
+   "name": "UPM-Kymmene Oyj",
+   "cusip": "915436208",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "EDU",
+   "routed": "EDU",
+   "name": "New Oriental Education & Technology Group Inc",
+   "cusip": "647581206",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "688041 C1",
+   "routed": "688041 C1",
+   "name": "Hygon Information Technology Co Ltd",
+   "cusip": "BQZDHW6",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "KRYAY",
+   "routed": "KRYAY",
+   "name": "Kerry Group PLC",
+   "cusip": "492460100",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "NPH SJ",
+   "routed": "NPH SJ",
+   "name": "Northam Platinum Holdings Ltd",
+   "cusip": "BMZ1NS0",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "DFKUY",
+   "routed": "DFKUY",
+   "name": "Daifuku Co Ltd",
+   "cusip": "233802206",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "EEC AB",
+   "routed": "EEC AB",
+   "name": "Etihad Etisalat Co",
+   "cusip": "B12LR51",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "KOF",
+   "routed": "KOF",
+   "name": "Coca-Cola Femsa SAB de CV",
+   "cusip": "191241108",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "ORG AU",
+   "routed": "ASX:ORG",
+   "name": "Origin Energy Ltd",
+   "cusip": "6214861",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "ALMARAI AB",
+   "routed": "ALMARAI AB",
+   "name": "Almarai Co JSC",
+   "cusip": "B137VV2",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "METSO FH",
+   "routed": "METSO FH",
+   "name": "Metso Oyj",
+   "cusip": "B1FN8X9",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "SONVY",
+   "routed": "SONVY",
+   "name": "Sonova Holding AG",
+   "cusip": "83569C102",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "7735 JP",
+   "routed": "TYO:7735",
+   "name": "SCREEN Holdings Co Ltd",
+   "cusip": "6251028",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "9107 JP",
+   "routed": "TYO:9107",
+   "name": "Kawasaki Kisen Kaisha Ltd",
+   "cusip": "6484686",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "PTTEP TB",
+   "routed": "PTTEP TB",
+   "name": "PTT Exploration & Production PCL",
+   "cusip": "B1359K1",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "GIB/A CN",
+   "routed": "TSX:GIB/A",
+   "name": "CGI Inc",
+   "cusip": "BJ2L575",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "NRILY",
+   "routed": "NRILY",
+   "name": "Nomura Research Institute Ltd",
+   "cusip": "65538C206",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "7453 JP",
+   "routed": "TYO:7453",
+   "name": "Ryohin Keikaku Co Ltd",
+   "cusip": "6758455",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "9866 HK",
+   "routed": "HKG:9866",
+   "name": "NIO Inc",
+   "cusip": "BPR9XV6",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "FPH NZ",
+   "routed": "FPH NZ",
+   "name": "Fisher & Paykel Healthcare Corp Ltd",
+   "cusip": "6340250",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "HSHCY",
+   "routed": "HSHCY",
+   "name": "Haier Smart Home Co Ltd",
+   "cusip": "40523H106",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "000333 C2",
+   "routed": "000333 C2",
+   "name": "Midea Group Co Ltd",
+   "cusip": "BD5CPP1",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "SULAIMAN AB",
+   "routed": "SULAIMAN AB",
+   "name": "Dr Sulaiman Al Habib Medical Services Group Co",
+   "cusip": "BLGM738",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "7733 JP",
+   "routed": "TYO:7733",
+   "name": "Olympus Corp",
+   "cusip": "6658801",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "KHNGY",
+   "routed": "KHNGY",
+   "name": "Kuehne + Nagel International AG",
+   "cusip": "501187108",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "5347 TT",
+   "routed": "5347 TT",
+   "name": "Vanguard International Semiconductor Corp",
+   "cusip": "6109677",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "RYAAY",
+   "routed": "RYAAY",
+   "name": "Ryanair Holdings PLC",
+   "cusip": "783513203",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "4904 TT",
+   "routed": "4904 TT",
+   "name": "Far EasTone Telecommunications Co Ltd",
+   "cusip": "6421854",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "ADNOCGAS UH",
+   "routed": "ADNOCGAS UH",
+   "name": "Adnoc Gas PLC",
+   "cusip": "BPJLW35",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "DQJCY",
+   "routed": "DQJCY",
+   "name": "Pan Pacific International Holdings Corp",
+   "cusip": "69807K105",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "IHH MK",
+   "routed": "IHH MK",
+   "name": "IHH Healthcare Bhd",
+   "cusip": "B83X6P8",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "SNN",
+   "routed": "SNN",
+   "name": "Smith & Nephew PLC",
+   "cusip": "83175M205",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "IKTSY",
+   "routed": "IKTSY",
+   "name": "Intertek Group PLC",
+   "cusip": "461130106",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "207940 KS",
+   "routed": "KRX:207940",
+   "name": "Samsung Biologics Co Ltd",
+   "cusip": "BYNJCV6",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "WIT",
+   "routed": "WIT",
+   "name": "Wipro Ltd",
+   "cusip": "97651M109",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "SAUHY",
+   "routed": "SAUHY",
+   "name": "Straumann Holding AG",
+   "cusip": "86317T103",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "MONC IM",
+   "routed": "MONC IM",
+   "name": "Moncler SpA",
+   "cusip": "BGLP232",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "DIB UH",
+   "routed": "DIB UH",
+   "name": "Dubai Islamic Bank PJSC",
+   "cusip": "6283452",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "1590 TT",
+   "routed": "1590 TT",
+   "name": "Airtac International Group",
+   "cusip": "B52J816",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "ICLR",
+   "routed": "ICLR",
+   "name": "ICON PLC",
+   "cusip": "G4705A100",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "SOTGY",
+   "routed": "SOTGY",
+   "name": "Sunny Optical Technology Group Co Ltd",
+   "cusip": "86745T105",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "1519 TT",
+   "routed": "1519 TT",
+   "name": "Fortune Electric Co Ltd",
+   "cusip": "6347604",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "DPLM LN",
+   "routed": "LON:DPLM",
+   "name": "Diploma PLC",
+   "cusip": "0182663",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "002594 C2",
+   "routed": "002594 C2",
+   "name": "BYD Co Ltd",
+   "cusip": "BD5CQ69",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "AC* MM",
+   "routed": "AC* MM",
+   "name": "ARCA CONTINENTAL SAB DE CV",
+   "cusip": "2823885",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "SCHP SW",
+   "routed": "SWX:SCHP",
+   "name": "Schindler Holding AG",
+   "cusip": "B11TCY0",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "009540 KS",
+   "routed": "KRX:009540",
+   "name": "HD Korea Shipbuilding & Offshore Engineering Co Ltd",
+   "cusip": "6446620",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "SDG MK",
+   "routed": "SDG MK",
+   "name": "SD Guthrie Bhd",
+   "cusip": "BF6RHY2",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "2404 TT",
+   "routed": "2404 TT",
+   "name": "United Integrated Services Co Ltd",
+   "cusip": "6105136",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "300 HK",
+   "routed": "HKG:300",
+   "name": "Midea Group Co Ltd",
+   "cusip": "BQB7ZL7",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "SGPYY",
+   "routed": "SGPYY",
+   "name": "Sage Group PLC/The",
+   "cusip": "78663S201",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "NHYDY",
+   "routed": "NHYDY",
+   "name": "Norsk Hydro ASA",
+   "cusip": "656531605",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "6504 JP",
+   "routed": "TYO:6504",
+   "name": "Fuji Electric Co Ltd",
+   "cusip": "6356365",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "BZ",
+   "routed": "BZ",
+   "name": "Kanzhun Ltd",
+   "cusip": "48553T106",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "TRI CN",
+   "routed": "TSX:TRI",
+   "name": "Thomson Reuters Corp",
+   "cusip": "BVFC8Q9",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "RADL3 BZ",
+   "routed": "RADL3 BZ",
+   "name": "Raia Drogasil SA",
+   "cusip": "B7FQV64",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "TIH CN",
+   "routed": "TSX:TIH",
+   "name": "Toromont Industries Ltd",
+   "cusip": "2897103",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "RO SW",
+   "routed": "SWX:RO",
+   "name": "Roche Holding AG",
+   "cusip": "7108918",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "SMMNY",
+   "routed": "SMMNY",
+   "name": "Siemens Healthineers AG",
+   "cusip": "82622J104",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "3606 HK",
+   "routed": "HKG:3606",
+   "name": "Fuyao Glass Industry Group Co Ltd",
+   "cusip": "BWGCFG4",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "ORNBV FH",
+   "routed": "ORNBV FH",
+   "name": "Orion Oyj",
+   "cusip": "B17NY40",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "FUJHY",
+   "routed": "FUJHY",
+   "name": "Subaru Corp",
+   "cusip": "86428V104",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "BSL AU",
+   "routed": "ASX:BSL",
+   "name": "BlueScope Steel Ltd",
+   "cusip": "6533232",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "PSO",
+   "routed": "PSO",
+   "name": "Pearson PLC",
+   "cusip": "705015105",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "8069 TT",
+   "routed": "8069 TT",
+   "name": "E Ink Holdings Inc",
+   "cusip": "6744283",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "3533 TT",
+   "routed": "3533 TT",
+   "name": "Lotes Co Ltd",
+   "cusip": "B1GJFG8",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "MKTAY",
+   "routed": "MKTAY",
+   "name": "Makita Corp",
+   "cusip": "560877300",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "SKAB SS",
+   "routed": "SKAB SS",
+   "name": "Skanska AB",
+   "cusip": "7142091",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "373220 KS",
+   "routed": "KRX:373220",
+   "name": "LG Energy Solution Ltd",
+   "cusip": "BNSP8W5",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "SIG AU",
+   "routed": "ASX:SIG",
+   "name": "Sigma Healthcare Ltd",
+   "cusip": "BF13K02",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "4684 JP",
+   "routed": "TYO:4684",
+   "name": "Obic Co Ltd",
+   "cusip": "6136749",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "LISN SW",
+   "routed": "SWX:LISN",
+   "name": "Chocoladefabriken Lindt & Spruengli AG",
+   "cusip": "5962309",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "PTG MK",
+   "routed": "PTG MK",
+   "name": "Petronas Gas Bhd",
+   "cusip": "6703972",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "TFII CN",
+   "routed": "TSX:TFII",
+   "name": "TFI INTERNATIONAL INC",
+   "cusip": "BDRXBF4",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "267260 KS",
+   "routed": "KRX:267260",
+   "name": "HD Hyundai Electric Co Ltd",
+   "cusip": "BD4HFR9",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "6618 HK",
+   "routed": "HKG:6618",
+   "name": "JD Health International Inc",
+   "cusip": "BMW8R04",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "601088 C1",
+   "routed": "601088 C1",
+   "name": "China Shenhua Energy Co Ltd",
+   "cusip": "BP3R262",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "6361 JP",
+   "routed": "TYO:6361",
+   "name": "Ebara Corp",
+   "cusip": "6302700",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "ASR",
+   "routed": "ASR",
+   "name": "Grupo Aeroportuario del Sureste SAB de CV",
+   "cusip": "40051E202",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "SKFRY",
+   "routed": "SKFRY",
+   "name": "SKF AB",
+   "cusip": "784375404",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "ALBI AB",
+   "routed": "ALBI AB",
+   "name": "Bank AlBilad",
+   "cusip": "B12LZP7",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "6415 TT",
+   "routed": "6415 TT",
+   "name": "Silergy Corp",
+   "cusip": "BH4DMW9",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "SMNNY",
+   "routed": "SMNNY",
+   "name": "Shimano Inc",
+   "cusip": "82455C101",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "ATRL CN",
+   "routed": "TSX:ATRL",
+   "name": "AtkinsRealis Group Inc",
+   "cusip": "BRJNZ47",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "LISP SW",
+   "routed": "SWX:LISP",
+   "name": "Chocoladefabriken Lindt & Spruengli AG",
+   "cusip": "5962280",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "3529 TT",
+   "routed": "3529 TT",
+   "name": "eMemory Technology Inc",
+   "cusip": "B2PXYH2",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "T MK",
+   "routed": "T MK",
+   "name": "Telekom Malaysia Bhd",
+   "cusip": "6868398",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "UNICY",
+   "routed": "UNICY",
+   "name": "Unicharm Corp",
+   "cusip": "90460M204",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "BDRFY",
+   "routed": "BDRFY",
+   "name": "Beiersdorf AG",
+   "cusip": "07724U103",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "ADNOCDRI UH",
+   "routed": "ADNOCDRI UH",
+   "name": "ADNOC Drilling Co PJSC",
+   "cusip": "BN12D39",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "OMAB MM",
+   "routed": "OMAB MM",
+   "name": "Grupo Aeroportuario del Centro Norte SAB de CV",
+   "cusip": "B1KFX13",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "TS",
+   "routed": "TS",
+   "name": "Tenaris SA",
+   "cusip": "88031M109",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "ELM AB",
+   "routed": "ELM AB",
+   "name": "Elm Co",
+   "cusip": "BNYDSH8",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "HNNMY",
+   "routed": "HNNMY",
+   "name": "H & M Hennes & Mauritz AB",
+   "cusip": "425883105",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "CLPBY",
+   "routed": "CLPBY",
+   "name": "Coloplast A/S",
+   "cusip": "19624Y200",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "MMYT",
+   "routed": "MMYT",
+   "name": "MakeMyTrip Ltd",
+   "cusip": "V5633W109",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "ADDTB SS",
+   "routed": "ADDTB SS",
+   "name": "AddTech AB",
+   "cusip": "BLN8T44",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "NCLTY",
+   "routed": "NCLTY",
+   "name": "Nitori Holdings Co Ltd",
+   "cusip": "65479L108",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "8136 JP",
+   "routed": "TYO:8136",
+   "name": "Sanrio Co Ltd",
+   "cusip": "6776349",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "SCAB SS",
+   "routed": "SCAB SS",
+   "name": "Svenska Cellulosa AB SCA",
+   "cusip": "B1VVGZ5",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "ORKLY",
+   "routed": "ORKLY",
+   "name": "Orkla ASA",
+   "cusip": "686331109",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "600276 C1",
+   "routed": "600276 C1",
+   "name": "Jiangsu Hengrui Pharmaceuticals Co Ltd",
+   "cusip": "BP3R369",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "BELA GA",
+   "routed": "BELA GA",
+   "name": "JUMBO SA",
+   "cusip": "7243530",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "1530 HK",
+   "routed": "HKG:1530",
+   "name": "3SBio Inc",
+   "cusip": "BY9D3L9",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "TOTS3 BZ",
+   "routed": "TOTS3 BZ",
+   "name": "TOTVS SA",
+   "cusip": "B10LQP6",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "STN CN",
+   "routed": "TSX:STN",
+   "name": "Stantec Inc",
+   "cusip": "2854238",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "AMMN IJ",
+   "routed": "AMMN IJ",
+   "name": "Amman Mineral Internasional PT",
+   "cusip": "BRK2Z98",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "LNNGY",
+   "routed": "LNNGY",
+   "name": "Li Ning Co Ltd",
+   "cusip": "52989T102",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "HENKY",
+   "routed": "HENKY",
+   "name": "Henkel AG & Co KGaA",
+   "cusip": "42550U109",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "XRO AU",
+   "routed": "ASX:XRO",
+   "name": "Xero Ltd",
+   "cusip": "B8P4LP4",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "HLTOY",
+   "routed": "HLTOY",
+   "name": "Hellenic Telecommunications Organization SA",
+   "cusip": "423325307",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "SHZHY",
+   "routed": "SHZHY",
+   "name": "Shenzhou International Group Holdings Ltd",
+   "cusip": "82322R109",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "2377 TT",
+   "routed": "2377 TT",
+   "name": "Micro-Star International Co Ltd",
+   "cusip": "6133450",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "SSDOY",
+   "routed": "SSDOY",
+   "name": "Shiseido Co Ltd",
+   "cusip": "824841407",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "DNPLY",
+   "routed": "DNPLY",
+   "name": "Dai Nippon Printing Co Ltd",
+   "cusip": "233806306",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "4523 JP",
+   "routed": "TYO:4523",
+   "name": "Eisai Co Ltd",
+   "cusip": "6307200",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "ASBFY",
+   "routed": "ASBFY",
+   "name": "Associated British Foods PLC",
+   "cusip": "045519402",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "FSV CN",
+   "routed": "TSX:FSV",
+   "name": "FirstService Corp",
+   "cusip": "BJMKSJ5",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "LIFCOB SS",
+   "routed": "LIFCOB SS",
+   "name": "Lifco AB",
+   "cusip": "BL6K7K9",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "NIBEB SS",
+   "routed": "NIBEB SS",
+   "name": "Nibe Industrier AB",
+   "cusip": "BN7BZM3",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "MRP SJ",
+   "routed": "MRP SJ",
+   "name": "Mr Price Group Ltd",
+   "cusip": "BYXW419",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "PME AU",
+   "routed": "ASX:PME",
+   "name": "Pro Medicus Ltd",
+   "cusip": "6292782",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "268 HK",
+   "routed": "HKG:268",
+   "name": "Kingdee International Software Group Co Ltd",
+   "cusip": "6327587",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "BDMS TB",
+   "routed": "BDMS TB",
+   "name": "Bangkok Dusit Medical Services PCL",
+   "cusip": "BLZGSL6",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "4204 JP",
+   "routed": "TYO:4204",
+   "name": "Sekisui Chemical Co Ltd",
+   "cusip": "6793821",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "INDT SS",
+   "routed": "INDT SS",
+   "name": "Indutrade AB",
+   "cusip": "B0LDBX7",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "DIFTY",
+   "routed": "DIFTY",
+   "name": "Daito Trust Construction Co Ltd",
+   "cusip": "23405X209",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "CLCGY",
+   "routed": "CLCGY",
+   "name": "Clicks Group Ltd",
+   "cusip": "18682W205",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "ATDRY",
+   "routed": "ATDRY",
+   "name": "Autotrader Group PLC",
+   "cusip": "05277E104",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "TMICY",
+   "routed": "TMICY",
+   "name": "Trend Micro Inc/Japan",
+   "cusip": "89486M206",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "285 HK",
+   "routed": "HKG:285",
+   "name": "BYD Electronic International Co Ltd",
+   "cusip": "B29SHS5",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "SSMXY",
+   "routed": "SSMXY",
+   "name": "Sysmex Corp",
+   "cusip": "87184P109",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "CAR AU",
+   "routed": "ASX:CAR",
+   "name": "CAR Group Ltd",
+   "cusip": "BW0BGZ3",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "7701 JP",
+   "routed": "TYO:7701",
+   "name": "Shimadzu Corp",
+   "cusip": "6804369",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "CHEOY",
+   "routed": "CHEOY",
+   "name": "Cochlear Ltd",
+   "cusip": "191459205",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "DSG CN",
+   "routed": "TSX:DSG",
+   "name": "Descartes Systems Group Inc/The",
+   "cusip": "2141941",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "AHCHY",
+   "routed": "AHCHY",
+   "name": "Anhui Conch Cement Co Ltd",
+   "cusip": "035243104",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "3088 JP",
+   "routed": "TYO:3088",
+   "name": "MatsukiyoCocokara & Co",
+   "cusip": "B249GC0",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "VIPS",
+   "routed": "VIPS",
+   "name": "Vipshop Holdings Ltd",
+   "cusip": "92763W103",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "6181 HK",
+   "routed": "HKG:6181",
+   "name": "Laopu Gold Co Ltd",
+   "cusip": "BS854D3",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "1476 TT",
+   "routed": "1476 TT",
+   "name": "Eclat Textile Co Ltd",
+   "cusip": "6345783",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "2367 HK",
+   "routed": "HKG:2367",
+   "name": "Giant Biogene Holding Co ltd",
+   "cusip": "BNNJRV4",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "CDB MK",
+   "routed": "CDB MK",
+   "name": "CELCOMDIGI BHD",
+   "cusip": "6086242",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "9863 HK",
+   "routed": "HKG:9863",
+   "name": "Zhejiang Leapmotor Technology Co Ltd",
+   "cusip": "BJLVDM7",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "1357 HK",
+   "routed": "HKG:1357",
+   "name": "Meitu Inc",
+   "cusip": "BYYNH90",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "300760 C2",
+   "routed": "300760 C2",
+   "name": "Shenzhen Mindray Bio-Medical Electronics Co Ltd",
+   "cusip": "BHQK864",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "241 HK",
+   "routed": "HKG:241",
+   "name": "Alibaba Health Information Technology Ltd",
+   "cusip": "BRXVS60",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "WTC AU",
+   "routed": "ASX:WTC",
+   "name": "WiseTech Global Ltd",
+   "cusip": "BZ8GX83",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "151 HK",
+   "routed": "HKG:151",
+   "name": "Want Want China Holdings Ltd",
+   "cusip": "B2Q14Z3",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "TPIA IJ",
+   "routed": "TPIA IJ",
+   "name": "Chandra Asri Pacific Tbk PT",
+   "cusip": "B39NJF8",
+   "weight_pct": 0.01
+  },
+  {
+   "ticker": "SEK",
+   "routed": "SEK",
+   "name": "SWEDISH KRONA",
+   "cusip": "CASHSEK",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "TWD",
+   "routed": "TWD",
+   "name": "NEW TAIWAN DOLLAR",
+   "cusip": "CASHTWD",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "EUR",
+   "routed": "EUR",
+   "name": "EURO",
+   "cusip": "CASHEUR",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "BRL",
+   "routed": "BRL",
+   "name": "BRAZILIAN REAL",
+   "cusip": "CASHBRL",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "AUD",
+   "routed": "AUD",
+   "name": "AUSTRALIAN DOLLAR",
+   "cusip": "CASHAUD",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "CHF",
+   "routed": "CHF",
+   "name": "SWISS FRANC",
+   "cusip": "CASHCHF",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "CNY",
+   "routed": "CNY",
+   "name": "CHINESE YUAN",
+   "cusip": "CASHCNY",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "THB",
+   "routed": "THB",
+   "name": "THAI BAHT",
+   "cusip": "CASHTHB",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "MYR",
+   "routed": "MYR",
+   "name": "MALAYSIAN RINGGIT",
+   "cusip": "CASHMYR",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "JPY",
+   "routed": "JPY",
+   "name": "JAPANESE YEN",
+   "cusip": "CASHJPY",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "SAR",
+   "routed": "SAR",
+   "name": "SAUDI RIYAL",
+   "cusip": "CASHSAR",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "HKD",
+   "routed": "HKD",
+   "name": "HONG KONG DOLLAR",
+   "cusip": "CASHHKD",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "CAD",
+   "routed": "CAD",
+   "name": "CANADIAN DOLLAR",
+   "cusip": "CASHCAD",
+   "weight_pct": -0.02
+  }
+ ]
+}

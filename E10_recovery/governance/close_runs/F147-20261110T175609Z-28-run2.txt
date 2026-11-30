@@ -1,0 +1,301 @@
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-ry1j_3qv\estate_copy ... 15 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 2ece12437899 -> <HOME>\AppData\Local\Temp\amos-release-inventory-ry1j_3qv\releases\r20261111-2ece124 ... 11 s, 2958 files, the folder is the commit
+  gate scripts/mc_ask_plants.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_alerts.py: GREEN rc 0 in 5.2 s
+  gate scripts/mc_cl07_pool_deflation.py: GREEN rc 0 in 135.8 s
+  gate scripts/mc_cl118_rejudge_ids.py: GREEN rc 0 in 5.7 s
+  gate scripts/mc_cl123_regime_loops.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_cl132_sitting_route.py: GREEN rc 0 in 4.1 s
+  gate scripts/mc_cl134_salted_seeds.py: GREEN rc 0 in 22.8 s
+  gate scripts/mc_bar_latency_edge.py: GREEN rc 0 in 485.3 s
+  gate scripts/mc_cl163_promotion_judge_check.py: GREEN rc 0 in 13.6 s
+  gate scripts/mc_cl172_frozen_stop.py: NEEDS_ARGS rc 2 in 0.2 s
+  gate scripts/mc_cl196_ledger_raises.py: GREEN rc 0 in 8.7 s
+  gate scripts/mc_cl199_forward_stopout.py: NEEDS_ARGS rc 2 in 0.2 s
+  gate scripts/mc_cl136_shuffle_plant.py: RED rc 1 in 363.5 s
+  gate scripts/mc_cl231_series_scope.py: GREEN rc 0 in 3.3 s
+  gate scripts/mc_cl244_release_model.py: GREEN rc 0 in 12.5 s
+  gate scripts/mc_cl249_published_check.py: GREEN rc 0 in 35.2 s
+  gate scripts/mc_cl251_switch_observers.py: GREEN rc 0 in 2.7 s
+  gate scripts/mc_cl258_fidelity_readers.py: GREEN rc 0 in 5.5 s
+  gate scripts/mc_cl225_containment_fidelity.py: GREEN rc 0 in 117.8 s
+  gate scripts/mc_cl276_venue_fill_cost.py: GREEN rc 0 in 0.6 s
+  gate scripts/mc_cl279_money_path_source.py: GREEN rc 0 in 74.7 s
+  gate scripts/mc_cl259_adjusted_source.py: GREEN rc 0 in 179.1 s
+  gate scripts/mc_cl285_presample_seam.py: GREEN rc 0 in 103.1 s
+  gate scripts/mc_cl308_held_book_data.py: GREEN rc 0 in 56.9 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 141.1 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 69.1 s
+  gate scripts/mc_cl378_sealed_suite.py: GREEN rc 0 in 17.6 s
+  gate scripts/mc_cl312_citation_site.py: GREEN rc 0 in 170.3 s
+  gate scripts/mc_cl388_row_move.py: GREEN rc 0 in 41.5 s
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 4.6 s
+  gate scripts/mc_cl382_ruling_quote.py: GREEN rc 0 in 75.5 s
+  gate scripts/mc_cl395_void_reach.py: GREEN rc 0 in 5.6 s
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 12.8 s
+  gate scripts/mc_cl242_sitting_reach.py: GREEN rc 0 in 1133.9 s
+  gate scripts/mc_cl405_receipt_chain_watch.py: GREEN rc 0 in 327.2 s
+  gate scripts/mc_cl406_adopt_negation.py: GREEN rc 0 in 5.1 s
+  gate scripts/mc_cl396_g4_accounting.py: GREEN rc 0 in 428.7 s
+  gate scripts/mc_cl412_carried_decisions.py: GREEN rc 0 in 94.5 s
+  gate scripts/mc_cl413_partial_scope.py: GREEN rc 0 in 26.5 s
+  gate scripts/mc_cl452_handoff_key.py: GREEN rc 0 in 2.3 s
+  gate scripts/mc_cl430_daily_join.py: GREEN rc 0 in 237.8 s
+  gate scripts/mc_cl464_fence_roots.py: GREEN rc 0 in 472.1 s
+  gate scripts/mc_cl472_store_name_resolution.py: GREEN rc 0 in 45.5 s
+  gate scripts/mc_cl473_swing_families.py: GREEN rc 0 in 27.5 s
+  gate scripts/mc_cl475_daily_budget.py: GREEN rc 0 in 0.8 s
+  gate scripts/mc_cl460_label_drift.py: GREEN rc 0 in 883.8 s
+  gate scripts/mc_cl476_fill_convention.py: GREEN rc 0 in 152.4 s
+  gate scripts/mc_cl481_hold_selection.py: GREEN rc 0 in 5.3 s
+  gate scripts/mc_cl479_close_safety.py: GREEN rc 0 in 151.3 s
+  gate scripts/mc_cl484_premium_data_block.py: GREEN rc 0 in 272.7 s
+  gate scripts/mc_cl482_forward_trusted_prefix.py: GREEN rc 0 in 497.0 s
+  gate scripts/mc_cl491_baseline_reach.py: GREEN rc 0 in 33.7 s
+  gate scripts/mc_cl490_whole_window.py: RED rc 1 in 483.1 s
+  gate scripts/mc_cl498_500_record_gaps.py: GREEN rc 0 in 6.7 s
+  gate scripts/mc_cl501_anchor_ambiguity.py: GREEN rc 0 in 17.8 s
+  gate scripts/mc_cl505_mechanism_reading.py: GREEN rc 0 in 15.1 s
+  gate scripts/mc_cl50_convention_circuit.py: GREEN rc 0 in 0.5 s
+  gate scripts/mc_cl496_wilder_seed.py: GREEN rc 0 in 377.7 s
+  gate scripts/mc_cl517_intraday_family.py: GREEN rc 0 in 36.6 s
+  gate scripts/mc_cl521_per_bar_writes.py: GREEN rc 0 in 28.8 s
+  gate scripts/mc_cl523_twin_delay.py: GREEN rc 0 in 25.5 s
+  gate scripts/mc_cl540_daemon_pages.py: GREEN rc 0 in 1.7 s
+  gate scripts/mc_cl554_suite_time.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_cl521_judge_late_fill.py: GREEN rc 0 in 123.4 s
+  gate scripts/mc_cl572_close_queue.py: GREEN rc 0 in 4.6 s
+  gate scripts/mc_cl575_library_looks.py: GREEN rc 0 in 0.6 s
+  gate scripts/mc_cl577_rule_programme.py: GREEN rc 0 in 10.5 s
+  gate scripts/mc_cl570_range_input.py: GREEN rc 0 in 52.1 s
+  gate scripts/mc_cl591_cl592_close_cost.py: GREEN rc 0 in 38.9 s
+  gate scripts/mc_cl594_cl605_tree_lifecycle.py: GREEN rc 0 in 281.9 s
+  gate scripts/mc_cl607_heavy_gates.py: GREEN rc 0 in 24.6 s
+  gate scripts/mc_cl615_continuity_spine.py: GREEN rc 0 in 10.9 s
+  gate scripts/mc_cl616_role_registry.py: RED rc 1 in 0.2 s
+  gate scripts/mc_cl65_sesoi_v2.py: GREEN rc 0 in 46.5 s
+  gate scripts/mc_closure_chain.py: GREEN rc 0 in 1.1 s
+  gate scripts/mc_cluster_status.py: GREEN rc 0 in 2.0 s
+  gate scripts/mc_command_args.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_commit_route.py: GREEN rc 0 in 105.5 s
+  gate scripts/mc_component_grade.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_component_implementation.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_cl584_one_point_station.py: GREEN rc 0 in 576.3 s
+  gate scripts/mc_cost_corrections.py: GREEN rc 0 in 17.9 s
+  gate scripts/mc_creation_completeness.py: GREEN rc 0 in 0.8 s
+  gate scripts/mc_door_record.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_f02_gates.py: GREEN rc 0 in 5.5 s
+  gate scripts/mc_cl409_g4_intraday.py: GREEN rc 0 in 3023.6 s
+  gate scripts/mc_f03_data_gate.py: GREEN rc 0 in 73.9 s
+  gate scripts/mc_cost_block_as_of.py: GREEN rc 0 in 183.9 s
+  gate scripts/mc_f04_provisional.py: GREEN rc 0 in 179.3 s
+  gate scripts/mc_cl172_retire_option.py: GREEN rc 0 in 4387.8 s
+  gate scripts/mc_f07_hunt_allocator.py: GREEN rc 0 in 38.3 s
+  gate scripts/mc_f04_shape_map.py: GREEN rc 0 in 343.1 s
+  gate scripts/mc_f105_money_path_root.py: GREEN rc 0 in 77.6 s
+  gate scripts/mc_f108_environment_pins.py: GREEN rc 0 in 3.0 s
+  gate scripts/mc_f10_cost_input.py: GREEN rc 0 in 142.9 s
+  gate scripts/mc_f10_late_inputs.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_f121_agent_law.py: GREEN rc 0 in 34.8 s
+  gate scripts/mc_f129_activity_feed.py: GREEN rc 0 in 13.2 s
+  gate scripts/mc_f12_ensemble_rule.py: GREEN rc 0 in 444.2 s
+  gate scripts/mc_executor.py: GREEN rc 0 in 1150.4 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.3 s
+  gate scripts/mc_f132_t2_reads_and_journal.py: GREEN rc 0 in 36.2 s
+  gate scripts/mc_f14_fetch_and_time.py: GREEN rc 0 in 13.6 s
+  gate scripts/mc_f21_governance_tooling.py: GREEN rc 0 in 57.7 s
+  gate scripts/mc_f16_holder_restatement.py: GREEN rc 0 in 195.3 s
+  gate scripts/mc_f22_third_fold.py: GREEN rc 0 in 1.8 s
+  gate scripts/mc_f47_held_book_series.py: GREEN rc 0 in 1.2 s
+  gate scripts/mc_f22_harness_hygiene.py: GREEN rc 0 in 140.3 s
+  gate scripts/mc_f51_register_order_eol.py: GREEN rc 0 in 3.1 s
+  gate scripts/mc_f52_executor_writes.py: GREEN rc 0 in 62.5 s
+  gate scripts/mc_f54_opportunity_stage.py: GREEN rc 0 in 16.6 s
+  gate scripts/mc_f55_order_admission.py: GREEN rc 0 in 37.8 s
+  gate scripts/mc_f57_proxy_fidelity.py: GREEN rc 0 in 0.6 s
+  gate scripts/mc_f64_return_units.py: GREEN rc 0 in 24.6 s
+  gate scripts/mc_f109_adopt_authority.py: GREEN rc 0 in 423.9 s
+  gate-slot WAIT scripts/mc_f12_station.py: 60 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl172_retire_option.py since 2026-11-11T01:53:51Z; slot-1 pid 51716 scripts/mc_f102_averaged_trading.py since 2026-11-11T01:31:27Z; slot-2 pid 57056 scripts/mc_cl410_series_clock.py since 2026-11-11T01:45:55Z; slot-3 pid 57056 scripts/mc_cl409_g4_intraday.py since 2026-11-11T01:35:26Z
+  gate scripts/mc_f65_occasion_size.py: GREEN rc 0 in 195.5 s
+  gate scripts/mc_f50_forward_judge.py: GREEN rc 0 in 440.1 s
+  gate scripts/mc_f68_forward_cost_basis.py: GREEN rc 0 in 3.5 s
+  gate scripts/mc_f70_data_acts.py: GREEN rc 0 in 38.0 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 7.7 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.5 s
+  gate scripts/mc_f88_creation_form.py: GREEN rc 0 in 0.8 s
+  gate scripts/mc_f89_seasonality_window.py: GREEN rc 0 in 15.7 s
+  gate scripts/mc_f67_rule_fidelity.py: GREEN rc 0 in 197.4 s
+  gate scripts/mc_f95_paper_fx_notional.py: GREEN rc 0 in 2.0 s
+  gate scripts/mc_family_collinearity.py: GREEN rc 0 in 0.9 s
+  gate scripts/mc_fault_intake.py: GREEN rc 0 in 44.1 s
+  gate scripts/mc_fit_arms.py: GREEN rc 0 in 7.7 s
+  gate scripts/mc_fix_loop_detector.py: GREEN rc 0 in 1.1 s
+  gate scripts/mc_forward_exposure.py: GREEN rc 0 in 22.4 s
+  gate scripts/mc_f91_session_accountability.py: GREEN rc 0 in 214.3 s
+  gate scripts/mc_governance_interval.py: GREEN rc 0 in 2.1 s
+  gate scripts/mc_health_visibility.py: GREEN rc 0 in 1.0 s
+  gate scripts/mc_hunt_allocation.py: GREEN rc 0 in 8.2 s
+  gate scripts/mc_joint_cadence.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_git_promotion.py: GREEN rc 0 in 143.7 s
+  gate scripts/mc_joint_signal_replay.py: GREEN rc 0 in 218.9 s
+  gate scripts/mc_live_edge_monitor.py: GREEN rc 0 in 17.1 s
+  gate scripts/mc_metric_reliability_basis.py: GREEN rc 0 in 2.0 s
+  gate scripts/mc_net_metric.py: GREEN rc 0 in 2.7 s
+  gate scripts/mc_joint_signal_replay_v2.py: GREEN rc 0 in 220.0 s
+  gate scripts/mc_owner_tasks.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_pending_expiry.py: GREEN rc 0 in 1.7 s
+  gate scripts/mc_orchestration.py: GREEN rc 0 in 114.8 s
+  gate scripts/mc_pit_replay.py: GREEN rc 0 in 1.5 s
+  gate scripts/mc_per_strategy_limits.py: GREEN rc 0 in 171.9 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.1 s
+  gate scripts/mc_rulings_queue.py: GREEN rc 0 in 2.0 s
+  gate-slot WAIT scripts/mc_f12_station.py: 960 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl172_retire_option.py since 2026-11-11T01:53:51Z; slot-1 pid 51716 scripts/mc_f102_averaged_trading.py since 2026-11-11T01:31:27Z; slot-2 pid 57056 scripts/mc_cl410_series_clock.py since 2026-11-11T01:45:55Z; slot-3 pid 57056 scripts/mc_cl409_g4_intraday.py since 2026-11-11T01:35:26Z
+  gate scripts/mc_productive_increment.py: GREEN rc 0 in 102.8 s
+  gate scripts/mc_s28f_tree_binding.py: GREEN rc 0 in 63.1 s
+  gate scripts/mc_spawn_provenance.py: RED rc 1 in 0.2 s
+  gate scripts/mc_s28f_worktree_tool.py: GREEN rc 0 in 144.7 s
+  gate scripts/mc_t0_parity_lesson_identity.py: GREEN rc 0 in 2.3 s
+  gate-slot WAIT scripts/mc_f12_station.py: 1140 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl172_retire_option.py since 2026-11-11T01:53:51Z; slot-1 pid 51716 scripts/mc_f102_averaged_trading.py since 2026-11-11T01:31:27Z; slot-2 pid 57056 scripts/mc_cl410_series_clock.py since 2026-11-11T01:45:55Z; slot-3 pid 57056 scripts/mc_cl415_sibling_identity.py since 2026-11-11T02:12:12Z
+  gate scripts/mc_strategy_risk_fit.py: GREEN rc 0 in 351.0 s
+  gate scripts/mc_throttle_reliability.py: GREEN rc 0 in 271.7 s
+  gate scripts/mc_uu_none_path.py: GREEN rc 0 in 32.0 s
+  gate-slot WAIT scripts/mc_f12_station.py: 2041 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl172_retire_option.py since 2026-11-11T01:53:51Z; slot-1 pid 51716 scripts/mc_f102_averaged_trading.py since 2026-11-11T01:31:27Z; slot-2 pid 57056 scripts/mc_cl410_series_clock.py since 2026-11-11T01:45:55Z; slot-3 pid 57056 scripts/mc_cl415_sibling_identity.py since 2026-11-11T02:12:12Z
+  gate scripts/mc_uu_finder.py: TIMEOUT rc None in 900.3 s
+  gate-slot WAIT scripts/mc_f12_station.py: 2761 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl172_retire_option.py since 2026-11-11T01:53:51Z; slot-1 pid 51716 scripts/mc_f102_averaged_trading.py since 2026-11-11T01:31:27Z; slot-2 pid 57056 scripts/mc_cl416_clock_joins.py since 2026-11-11T02:39:25Z; slot-3 pid 57056 scripts/mc_cl415_sibling_identity.py since 2026-11-11T02:12:12Z
+  gate-slot WAIT scripts/mc_f12_station.py: 2941 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl172_retire_option.py since 2026-11-11T01:53:51Z; slot-1 pid 51716 scripts/mc_f102_averaged_trading.py since 2026-11-11T01:31:27Z; slot-2 pid 57056 scripts/mc_cl416_clock_joins.py since 2026-11-11T02:39:25Z; slot-3 pid 57056 scripts/mc_executor.py since 2026-11-11T02:42:24Z
+  gate-slot WAIT scripts/mc_f12_station.py: 3302 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl172_retire_option.py since 2026-11-11T01:53:51Z; slot-1 pid 51716 scripts/mc_f102_averaged_trading.py since 2026-11-11T01:31:27Z; slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_executor.py since 2026-11-11T02:42:24Z
+  gate-slot WAIT scripts/mc_f12_station.py: 3542 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl242_sitting_reach.py since 2026-11-11T02:52:52Z; slot-1 pid 51716 scripts/mc_f102_averaged_trading.py since 2026-11-11T01:31:27Z; slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_executor.py since 2026-11-11T02:42:24Z
+  gate-slot WAIT scripts/mc_f12_station.py: 4082 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl242_sitting_reach.py since 2026-11-11T02:52:52Z; slot-1 pid 51716 scripts/mc_f102_averaged_trading.py since 2026-11-11T01:31:27Z; slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f109_adopt_authority.py since 2026-11-11T03:01:44Z
+  gate scripts/mc_f102_averaged_trading.py: GREEN rc 0 in 5662.0 s
+  gate-slot WAIT scripts/mc_f12_station.py: 4322 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl242_sitting_reach.py since 2026-11-11T02:52:52Z; slot-1 pid 51716 scripts/mc_f13_breadth.py since 2026-11-11T03:05:49Z; slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f109_adopt_authority.py since 2026-11-11T03:01:44Z
+  gate-slot WAIT scripts/mc_f12_station.py: 4503 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-11T03:08:30Z; slot-1 pid 51716 scripts/mc_f13_breadth.py since 2026-11-11T03:05:49Z; slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f109_adopt_authority.py since 2026-11-11T03:01:44Z
+  gate-slot WAIT scripts/mc_f12_station.py: 4743 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-11T03:08:30Z; slot-1 pid 51716 scripts/mc_f13_breadth.py since 2026-11-11T03:05:49Z; slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate-slot WAIT scripts/mc_f12_station.py: 5463 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl409_g4_intraday.py since 2026-11-11T03:24:43Z; slot-1 pid 51716 scripts/mc_f13_breadth.py since 2026-11-11T03:05:49Z; slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate scripts/mc_f13_breadth.py: GREEN rc 0 in 1496.4 s
+  gate-slot WAIT scripts/mc_f12_station.py: 5824 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl409_g4_intraday.py since 2026-11-11T03:24:43Z; slot-1 pid 51716 scripts/mc_f21_commit_route.py since 2026-11-11T03:30:45Z; slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate scripts/mc_f21_commit_route.py: GREEN rc 0 in 462.2 s
+  gate-slot WAIT scripts/mc_f12_station.py: 6304 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl409_g4_intraday.py since 2026-11-11T03:24:43Z; slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 60 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl409_g4_intraday.py since 2026-11-11T03:24:43Z; slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate-slot WAIT scripts/mc_f12_station.py: 7205 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl409_g4_intraday.py since 2026-11-11T03:24:43Z; slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 960 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 55440 scripts/mc_cl409_g4_intraday.py since 2026-11-11T03:24:43Z; slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 1321 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate-slot WAIT scripts/mc_f12_station.py: 7625 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 2222 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate-slot WAIT scripts/mc_f12_station.py: 8526 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f12_station.py since 2026-11-11T03:12:08Z
+  gate-slot WAIT scripts/mc_f12_station.py: 9127 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f13_breadth.py since 2026-11-11T04:25:37Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 2882 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f102_averaged_trading.py since 2026-11-11T02:48:38Z; slot-3 pid 57056 scripts/mc_f13_breadth.py since 2026-11-11T04:25:37Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 3182 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f21_commit_route.py since 2026-11-11T04:31:00Z; slot-3 pid 57056 scripts/mc_f13_breadth.py since 2026-11-11T04:25:37Z
+  gate-slot WAIT scripts/mc_f12_station.py: 9487 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f21_commit_route.py since 2026-11-11T04:31:00Z; slot-3 pid 57056 scripts/mc_f13_breadth.py since 2026-11-11T04:25:37Z
+  gate-slot WAIT scripts/mc_f12_station.py: 10027 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f29_restated_caches.py since 2026-11-11T04:40:46Z; slot-3 pid 57056 scripts/mc_f13_breadth.py since 2026-11-11T04:25:37Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 3783 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f36_stage_report_notes.py since 2026-11-11T04:41:23Z; slot-3 pid 57056 scripts/mc_f13_breadth.py since 2026-11-11T04:25:37Z
+  gate-slot WAIT scripts/mc_f12_station.py: 10087 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f36_stage_report_notes.py since 2026-11-11T04:41:23Z; slot-3 pid 57056 scripts/mc_f13_breadth.py since 2026-11-11T04:25:37Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 3963 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f36_stage_report_notes.py since 2026-11-11T04:41:23Z; slot-3 pid 57056 scripts/mc_f46_register_shape.py since 2026-11-11T04:44:21Z
+  gate-slot WAIT scripts/mc_f12_station.py: 10267 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl172_retire_option.py since 2026-11-11T03:38:28Z (PID gone); slot-2 pid 57056 scripts/mc_f36_stage_report_notes.py since 2026-11-11T04:41:23Z; slot-3 pid 57056 scripts/mc_f46_register_shape.py since 2026-11-11T04:44:21Z
+  gate-slot WAIT scripts/mc_f12_station.py: 10688 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl242_sitting_reach.py since 2026-11-11T04:51:59Z (PID gone); slot-2 pid 57056 scripts/mc_f36_stage_report_notes.py since 2026-11-11T04:41:23Z; slot-3 pid 57056 scripts/mc_f46_register_shape.py since 2026-11-11T04:44:21Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 4443 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl242_sitting_reach.py since 2026-11-11T04:51:59Z (PID gone); slot-2 pid 57056 scripts/mc_f36_stage_report_notes.py since 2026-11-11T04:41:23Z; slot-3 pid 57056 scripts/mc_f46_register_shape.py since 2026-11-11T04:44:21Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 4563 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl242_sitting_reach.py since 2026-11-11T04:51:59Z (PID gone); slot-2 pid 57056 scripts/mc_f56_done_credit.py since 2026-11-11T04:54:11Z; slot-3 pid 57056 scripts/mc_f46_register_shape.py since 2026-11-11T04:44:21Z
+  gate-slot WAIT scripts/mc_f12_station.py: 10868 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl242_sitting_reach.py since 2026-11-11T04:51:59Z (PID gone); slot-2 pid 57056 scripts/mc_f56_done_credit.py since 2026-11-11T04:54:11Z; slot-3 pid 57056 scripts/mc_f66b_scratch_and_sites.py since 2026-11-11T04:54:35Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 4623 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl242_sitting_reach.py since 2026-11-11T04:51:59Z (PID gone); slot-2 pid 57056 scripts/mc_f56_done_credit.py since 2026-11-11T04:54:11Z; slot-3 pid 57056 scripts/mc_f66b_scratch_and_sites.py since 2026-11-11T04:54:35Z
+  gate-slot WAIT scripts/mc_f12_station.py: 11416 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl242_sitting_reach.py since 2026-11-11T04:51:59Z (PID gone); slot-2 pid 57056 scripts/mc_f56_done_credit.py since 2026-11-11T04:54:11Z; slot-3 pid 57056 scripts/mc_hunt_by_shape.py since 2026-11-11T05:03:35Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 5166 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_adopt_under_cooldown.py since 2026-11-11T04:00:25Z (PID gone); slot-1 pid 52488 scripts/mc_cl242_sitting_reach.py since 2026-11-11T04:51:59Z (PID gone); slot-2 pid 57056 scripts/mc_f56_done_credit.py since 2026-11-11T04:54:11Z; slot-3 pid 57056 scripts/mc_hunt_by_shape.py since 2026-11-11T05:03:35Z
+  gate-slot WAIT scripts/mc_f12_station.py: 11596 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-11T05:06:54Z (PID gone); slot-1 pid 52488 scripts/mc_cl242_sitting_reach.py since 2026-11-11T04:51:59Z (PID gone); slot-2 pid 57056 scripts/mc_uu_finder.py since 2026-11-11T05:06:47Z; slot-3 pid 57056 scripts/mc_hunt_by_shape.py since 2026-11-11T05:03:35Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 5346 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-11T05:06:54Z (PID gone); slot-1 pid 52488 scripts/mc_cl242_sitting_reach.py since 2026-11-11T04:51:59Z (PID gone); slot-2 pid 57056 scripts/mc_uu_finder.py since 2026-11-11T05:06:47Z; slot-3 pid 57056 scripts/mc_hunt_by_shape.py since 2026-11-11T05:03:35Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 5886 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-11T05:06:54Z (PID gone); slot-1 pid 52488 scripts/mc_cl409_g4_intraday.py since 2026-11-11T05:16:21Z (PID gone); slot-2 pid 57056 scripts/mc_uu_finder.py since 2026-11-11T05:06:47Z; slot-3 pid 57056 scripts/mc_hunt_by_shape.py since 2026-11-11T05:03:35Z
+  gate-slot WAIT scripts/mc_f12_station.py: 12197 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-11T05:06:54Z (PID gone); slot-1 pid 52488 scripts/mc_cl409_g4_intraday.py since 2026-11-11T05:16:21Z (PID gone); slot-2 pid 57056 scripts/mc_uu_finder.py since 2026-11-11T05:06:47Z; slot-3 pid 57056 scripts/mc_hunt_by_shape.py since 2026-11-11T05:03:35Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 6547 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_cl404_receipt_chain_anchor.py since 2026-11-11T05:06:54Z (PID gone); slot-1 pid 52488 scripts/mc_cl409_g4_intraday.py since 2026-11-11T05:16:21Z (PID gone); slot-2 pid 51716 scripts/mc_f12_station.py since 2026-11-11T05:27:09Z; slot-3 pid 57056 scripts/mc_hunt_by_shape.py since 2026-11-11T05:03:35Z
+  gate-slot WAIT scripts/mc_f29_restated_caches.py: 7207 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 52488 scripts/mc_cl410_series_clock.py since 2026-11-11T05:37:47Z (PID gone); slot-1 pid 52488 scripts/mc_cl409_g4_intraday.py since 2026-11-11T05:16:21Z (PID gone); slot-2 pid 51716 scripts/mc_f12_station.py since 2026-11-11T05:27:09Z; slot-3 pid 57056 scripts/mc_hunt_by_shape.py since 2026-11-11T05:03:35Z
+  gate scripts/mc_f29_restated_caches.py: GREEN rc 0 in 45.7 s
+  gate scripts/mc_f46_register_shape.py: GREEN rc 0 in 695.3 s
+  gate scripts/mc_f56_done_credit.py: GREEN rc 0 in 806.9 s
+  gate scripts/mc_f12_station.py: GREEN rc 0 in 3916.5 s
+  gate scripts/mc_hunt_by_shape.py: GREEN rc 0 in 2257.1 s
+  base: 11 of 194 gate(s), those failing at the head
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-e491w3ar\estate_copy ... 14 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export b14ab7b214e6 -> <HOME>\AppData\Local\Temp\amos-release-inventory-e491w3ar\releases\r20261111-b14ab7b ... 11 s, 2928 files, the folder is the commit
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 3.1 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 99.7 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 10.9 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.5 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.2 s
+  gate scripts/mc_spawn_provenance.py: RED rc 1 in 0.2 s
+  gate scripts/mc_cl136_shuffle_plant.py: RED rc 1 in 338.1 s
+  gate scripts/mc_cl490_whole_window.py: RED rc 1 in 500.5 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.3 s
+  gate scripts/mc_uu_finder.py: TIMEOUT rc None in 900.4 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-ylzr_3lt\estate_copy ... 21 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export b14ab7b214e6 -> <HOME>\AppData\Local\Temp\amos-release-inventory-ylzr_3lt\releases\r20261111-b14ab7b ... 15 s, 2928 files, the folder is the commit
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-6h41692g\estate_copy ... 21 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 3cdba642b23e -> <HOME>\AppData\Local\Temp\amos-release-inventory-6h41692g\releases\r20261111-3cdba64 ... 15 s, 2928 files, the folder is the commit
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-185028ij\estate_copy ... 18 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 5198b106084a -> <HOME>\AppData\Local\Temp\amos-release-inventory-185028ij\releases\r20261111-5198b10 ... 14 s, 2928 files, the folder is the commit
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-w7_nds1t\estate_copy ... 19 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export c1e13eb7f81d -> <HOME>\AppData\Local\Temp\amos-release-inventory-w7_nds1t\releases\r20261111-c1e13eb ... 14 s, 2931 files, the folder is the commit
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-mfguusr1\estate_copy ... 20 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 908061703315 -> <HOME>\AppData\Local\Temp\amos-release-inventory-mfguusr1\releases\r20261111-9080617 ... 14 s, 2939 files, the folder is the commit
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-41dxfhcb\estate_copy ... 20 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 25ddded8d22e -> <HOME>\AppData\Local\Temp\amos-release-inventory-41dxfhcb\releases\r20261111-25ddded ... 14 s, 2939 files, the folder is the commit
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-b38w0anf\estate_copy ... 20 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 4514a817cbec -> <HOME>\AppData\Local\Temp\amos-release-inventory-b38w0anf\releases\r20261111-4514a81 ... 14 s, 2955 files, the folder is the commit
+  gate scripts/mc_cl616_role_registry.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-l4xhyrbg\estate_copy ... 20 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export e514d39fe26f -> <HOME>\AppData\Local\Temp\amos-release-inventory-l4xhyrbg\releases\r20261111-e514d39 ... 14 s, 2957 files, the folder is the commit
+  gate scripts/mc_cl616_role_registry.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-3s1mfobr\estate_copy ... 20 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export e514d39fe26f -> <HOME>\AppData\Local\Temp\amos-release-inventory-3s1mfobr\releases\r20261111-e514d39 ... 14 s, 2957 files, the folder is the commit
+  gate scripts/mc_cl616_role_registry.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-2uno5pnk\estate_copy ... 20 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 5165f24eb4e8 -> <HOME>\AppData\Local\Temp\amos-release-inventory-2uno5pnk\releases\r20261111-5165f24 ... 14 s, 2957 files, the folder is the commit
+  gate scripts/mc_cl616_role_registry.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-ga85ivxq\estate_copy ... 20 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 05e51ea8cc8f -> <HOME>\AppData\Local\Temp\amos-release-inventory-ga85ivxq\releases\r20261111-05e51ea ... 14 s, 2957 files, the folder is the commit
+  gate scripts/mc_cl616_role_registry.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-q_yzfmtu\estate_copy ... 25 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 7eb6afd3b6ea -> <HOME>\AppData\Local\Temp\amos-release-inventory-q_yzfmtu\releases\r20261111-7eb6afd ... 14 s, 2957 files, the folder is the commit
+  gate scripts/mc_cl616_role_registry.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-fkq_8yzs\estate_copy ... 24 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export e75ad7d9ef17 -> <HOME>\AppData\Local\Temp\amos-release-inventory-fkq_8yzs\releases\r20261111-e75ad7d ... 15 s, 2958 files, the folder is the commit
+  gate scripts/mc_cl616_role_registry.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-_6m3_oxt\estate_copy ... 20 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 2ece12437899 -> <HOME>\AppData\Local\Temp\amos-release-inventory-_6m3_oxt\releases\r20261111-2ece124 ... 14 s, 2958 files, the folder is the commit
+  gate scripts/mc_cl616_role_registry.py: RED rc 1 in 0.2 s
+HANDOFF CHECK F147-NR7-SINGLE-VARIANT (session adaptive-apex-oneclick-prod-3c, HEAD 2ece1243): PASS
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  364 file(s): green at HEAD; red only in the live tree (green at HEAD, another session's uncommitted lines): ['tests/test_gate_state_manifest.py::test_the_copier_carries_every_declared_file_of_the_commit_and_names_the_absent', 'tests/test_wave_claims.py::test_the_commit_route_enforces_the_claim', 'tests/test_release_gate_history.py::test_plant_the_candidate_release_is_never_given_a_git_dir', 'tests/test_cl265_cl270_ask_rung.py::test_an_unreadable_floor_reads_closed']
+  ok  A  addendum 1124, 7 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-10
+  ok  G  183 of 194 selected gate(s) pass at the fold's head; RED before the fold, named: scripts/mc_cl136_shuffle_plant.py (RED at base and head; NO fault row names it) [head: budget 900 s, ran 363.5 s, rc 1; base: budget 900 s, ran 338.1 s, rc 1]; scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 141.1 s, rc 1; base: budget 900 s, ran 99.7 s, rc 1]; scripts/mc_cl394_ruled_negation.py (RED at base and head; CL-585) [head: budget 900 s, ran 4.6 s, rc 1; base: budget 900 s, ran 3.1 s, rc 1]; scripts/mc_cl490_whole_window.py (RED at base and head; CL-588) [head: budget 900 s, ran 483.1 s, rc 1; base: budget 900 s, ran 500.5 s, rc 1]; scripts/mc_f100_vault_readers.py (TIMEOUT at base and head; CL-462, CL-562) [head: budget 900 s, ran 900.3 s, rc None; base: budget 900 s, ran 900.3 s, rc None]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 7.7 s, rc 1; base: budget 900 s, ran 10.9 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 5.5 s, rc 1; base: budget 900 s, ran 5.5 s, rc 1]; scripts/mc_register_row_shape.py (RED at base and head; CL-509) [head: budget 900 s, ran 1.1 s, rc 1; base: budget 900 s, ran 1.2 s, rc 1]; scripts/mc_spawn_provenance.py (RED at base and head; CL-512) [head: budget 900 s, ran 0.2 s, rc 1; base: budget 900 s, ran 0.2 s, rc 1]; scripts/mc_uu_finder.py (TIMEOUT at base and head; NO fault row names it) [head: budget 900 s, ran 900.3 s, rc None; base: budget 900 s, ran 900.4 s, rc None]; NOT the fold's (CL-441), named: scripts/mc_cl616_role_registry.py (RED at the fold's head, absent at its base; no fold commit turns it failing against its own parent: 3cdba642 ABSENT->ABSENT, c1e13eb7 ABSENT->ABSENT, 25ddded8 ABSENT->ABSENT, e514d39f RED->RED, 5165f24e RED->RED, 7eb6afd3 RED->RED, 2ece1243 RED->RED; NO fault row names it) [head: budget 900 s, ran 0.2 s, rc 1]
+CLOSED F147-NR7-SINGLE-VARIANT (adaptive-apex-oneclick-prod-3c, 2026-11-10); the nightly re-verifies it

@@ -1,0 +1,24 @@
+  phase: verify started 2026-11-20T16:23:49Z
+  phase: T started 2026-11-20T16:24:47Z
+  phase: T rerun at head started 2026-11-20T16:32:37Z
+  phase: T rerun at head finished 2026-11-20T16:33:50Z
+  phase: T finished 2026-11-20T16:33:50Z
+  phase: verify finished 2026-11-20T16:33:50Z
+HANDOFF CHECK F27-FAULT-INTAKE (session A9, HEAD 75c5bde7): FAIL
+  BAD R  open row(s) ['CL-159', 'CL-834', 'CL-939', 'CL-942']
+  BAD B  the board does not read the cluster DONE
+  ok  T  29 file(s): green at HEAD; red only in the live tree (green at HEAD, another session's uncommitted lines): ['tests/test_f21_ninth_fold.py::test_cl533_a_definition_change_breaking_an_unlanded_importer_is_refused', 'tests/test_f21_ninth_fold.py::test_cl533_a_module_already_broken_at_head_is_inherited_not_refused']
+  ok  A  addendum 1211, 6 cited commit(s) at HEAD
+  ok  L  1 line(s), each tagged
+  ok  H  report received 2026-11-13
+  BAD G  NOT RUN: R, B already failed, so the close cannot pass; G runs when every other check passes
+  phase: red cause started 2026-11-20T16:33:50Z
+  red cause: locating tests/test_f21_ninth_fold.py::test_cl533_a_definition_change_breaking_an_unlanded_importer_is_refused over 1172 commit(s) (714 code, 458 vault)
+  red cause: tests/test_f21_ninth_fold.py::test_cl533_a_definition_change_breaking_an_unlanded_importer_is_refused finished in 3396 s, 1 probe(s): ENV
+  red cause: locating tests/test_f21_ninth_fold.py::test_cl533_a_module_already_broken_at_head_is_inherited_not_refused over 1172 commit(s) (714 code, 458 vault)
+  red cause: tests/test_f21_ninth_fold.py::test_cl533_a_module_already_broken_at_head_is_inherited_not_refused finished in 61 s, 1 probe(s): ENV
+  red cause: localisation total 3457 s over 2 red(s), 2 probe(s), 1682 commit selection(s)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["1172:green"], "red": "tests/test_f21_ninth_fold.py::test_cl533_a_definition_change_breaking_an_unlanded_importer_is_refused", "repo": null, "seconds": 3395.7, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["1172:green"], "red": "tests/test_f21_ninth_fold.py::test_cl533_a_module_already_broken_at_head_is_inherited_not_refused", "repo": null, "seconds": 61.3, "session": null}
+  phase: red cause finished 2026-11-20T17:34:56Z
+NOT CLOSED: F27-FAULT-INTAKE stays OPEN to A9 — finish what is listed above

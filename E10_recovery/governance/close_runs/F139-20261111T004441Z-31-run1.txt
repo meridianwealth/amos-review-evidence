@@ -1,0 +1,11 @@
+HANDOFF CHECK F139-SUITE-TIME-ONE-RUNNER (session adaptive-apex-oneclick-prod-0d, HEAD 53fd4051): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_health_benchmark.py::test_every_logged_fault_has_a_class_and_no_class_is_invented [red at HEAD and in the live tree] - AssertionError: fault-log rows with no class — give each one a class in adaptive_apex/health/benchmark.py FAULT_CLASS, or K00 with a reason
+  ok  A  addendum 1128, 5 cited commit(s) at HEAD
+  ok  L  2 line(s), each tagged
+  ok  H  report received 2026-11-11
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_health_benchmark.py::test_every_logged_fault_has_a_class_and_no_class_is_invented over 76 commit(s) (29 code, 47 vault)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["76:green"], "red": "tests/test_health_benchmark.py::test_every_logged_fault_has_a_class_and_no_class_is_invented", "repo": null, "session": null}
+NOT CLOSED: F139-SUITE-TIME-ONE-RUNNER stays OPEN to adaptive-apex-oneclick-prod-0d — finish what is listed above

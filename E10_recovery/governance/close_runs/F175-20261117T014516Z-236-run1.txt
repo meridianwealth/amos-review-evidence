@@ -1,0 +1,21 @@
+  phase: verify started 2026-11-25T23:16:41Z
+  phase: T started 2026-11-25T23:16:54Z
+  phase: T rerun at head started 2026-11-26T00:20:41Z
+  phase: T rerun at head finished 2026-11-26T00:22:39Z
+  phase: T finished 2026-11-26T00:22:39Z
+  phase: verify finished 2026-11-26T00:22:39Z
+HANDOFF CHECK F175-REVERSION-EXITS (session A4, HEAD f1519d91): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_cl874_landing_turn.py::test_a_waiter_lands_after_the_holder_lets_go [red at HEAD and in the live tree] - assert 0.001014399982523173 > 0.2
+  ok  A  addendum 1217, 2 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-13
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  phase: red cause started 2026-11-26T00:22:39Z
+  red cause: locating tests/test_cl874_landing_turn.py::test_a_waiter_lands_after_the_holder_lets_go over 1065 commit(s) (561 code, 504 vault)
+  red cause: tests/test_cl874_landing_turn.py::test_a_waiter_lands_after_the_holder_lets_go finished in 3162 s, 1 probe(s): ENV
+  red cause: localisation total 3162 s over 1 red(s), 1 probe(s), 1874 commit selection(s)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["1065:green"], "red": "tests/test_cl874_landing_turn.py::test_a_waiter_lands_after_the_holder_lets_go", "repo": null, "seconds": 3162.1, "session": null}
+  phase: red cause finished 2026-11-26T01:21:11Z
+NOT CLOSED: F175-REVERSION-EXITS stays OPEN to A4 — finish what is listed above

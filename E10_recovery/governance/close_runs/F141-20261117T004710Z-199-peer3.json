@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_register_order_is_derived.py::test_the_written_column_matches_what_the_register_implies` reads red since vault commit 0adad7e7cf by A3 (F191-ONE-HAND-PER-SESSION)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F141-LIBRARY-RETIRED close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by vault commit 0adad7e7cf of A3 (F191-ONE-HAND-PER-SESSION); probes 697:red, 697:unlinked red, 0:green, 348:green, 522:green, 609:green, 653:green, 675:green, 686:green, 691:green, 694:green, 695:green, 696:red, 695:green, 696:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F191-ONE-HAND-PER-SESSION"
+}

@@ -1,0 +1,365 @@
+venue clock offset +0.679s
+runs written: {'BTC-USD': 802, 'ETH-USD': 656, 'SOL-USD': 436}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  SOL-USD      runs   436 informative   29 median 0.46443943037087154 lower95 4.782245583304687e-12 limit-censored 0.6206896551724138
+  BTC-USD      runs   802 informative   55 median 0.859706411184009 lower95 0.006339113260494496 limit-censored 0.8181818181818182
+  ETH-USD      runs   656 informative  158 median 3.3898246742265325e-12 lower95 0.0 limit-censored 0.9683544303797469
+  __pooled__   runs  1894 informative  242 median 0.023959713359597686 lower95 2.5376391530432557e-10 limit-censored 0.8925619834710744
+venue clock offset +1.320s
+runs written: {'BTC-USD': 1022, 'ETH-USD': 665, 'SOL-USD': 506}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1022 informative   73 median 1.0193804222474843 lower95 0.1280251348579309 limit-censored 0.9041095890410958
+  ETH-USD      runs   665 informative   78 median 0.0 lower95 0.0 limit-censored 0.9102564102564102
+  SOL-USD      runs   506 informative   22 median 2.9709874857729186e-12 lower95 0.0 limit-censored 0.7272727272727273
+  __pooled__   runs  2193 informative  173 median 4.601873774314766e-12 lower95 0.0 limit-censored 0.884393063583815
+venue clock offset +1.440s
+runs written: {'BTC-USD': 1052, 'ETH-USD': 522, 'SOL-USD': 423}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1052 informative   61 median 0.5446066597627288 lower95 0.029875921424160602 limit-censored 0.9016393442622951
+  ETH-USD      runs   522 informative   43 median 0.00042808383615220314 lower95 0.0 limit-censored 0.7906976744186046
+  SOL-USD      runs   423 informative   20 median 0.9416213661774104 lower95 0.0 limit-censored 0.7
+  __pooled__   runs  1997 informative  124 median 0.16610186668173352 lower95 0.0040398144053702435 limit-censored 0.8306451612903226
+venue clock offset +1.558s
+runs written: {'BTC-USD': 1461, 'ETH-USD': 886, 'SOL-USD': 549}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  SOL-USD      runs   549 informative   18 median 0.2234420107992835 lower95 None limit-censored 0.8333333333333334
+  BTC-USD      runs  1461 informative  122 median 0.2669048731990279 lower95 1.6679095038737798e-10 limit-censored 0.9098360655737705
+  ETH-USD      runs   886 informative  162 median 0.0 lower95 -0.0 limit-censored 0.9074074074074074
+  __pooled__   runs  2896 informative  302 median 0.0 lower95 0.0 limit-censored 0.9039735099337748
+venue clock offset +0.062s
+runs written: {'BTC-USD': 1162, 'ETH-USD': 624, 'SOL-USD': 365}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1162 informative   71 median 0.1470860394167237 lower95 0.013380129420627425 limit-censored 0.8873239436619719
+  SOL-USD      runs   365 informative   21 median 0.0 lower95 -0.0 limit-censored 1.0
+  ETH-USD      runs   624 informative   42 median 1.0509397835119713e-11 lower95 0.0 limit-censored 0.9523809523809523
+  __pooled__   runs  2151 informative  134 median 0.011175462389488406 lower95 1.489817548829007e-12 limit-censored 0.9253731343283582
+venue clock offset +0.484s
+runs written: {'BTC-USD': 1014, 'ETH-USD': 750, 'SOL-USD': 499}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  SOL-USD      runs   499 informative   31 median -0.0 lower95 -0.0 limit-censored 0.8064516129032258
+  ETH-USD      runs   750 informative  128 median 0.04198543278301947 lower95 -0.0 limit-censored 0.8046875
+  BTC-USD      runs  1014 informative   81 median 0.023683964738330513 lower95 0.0 limit-censored 0.8641975308641975
+  __pooled__   runs  2263 informative  240 median 0.021404757110642707 lower95 0.0 limit-censored 0.825
+venue clock offset +0.650s
+runs written: {'BTC-USD': 1178, 'ETH-USD': 621, 'SOL-USD': 454}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1178 informative  104 median 0.0 lower95 0.0 limit-censored 0.8173076923076923
+  ETH-USD      runs   621 informative   60 median 0.2737763345048819 lower95 0.0 limit-censored 0.75
+  SOL-USD      runs   454 informative   18 median -0.0 lower95 None limit-censored 0.8888888888888888
+  __pooled__   runs  2253 informative  182 median 2.48117854714929e-12 lower95 0.0 limit-censored 0.8021978021978022
+venue clock offset +0.430s
+runs written: {'BTC-USD': 1437, 'ETH-USD': 725, 'SOL-USD': 487}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  ETH-USD      runs   725 informative   97 median 0.0 lower95 0.0 limit-censored 0.8556701030927835
+  BTC-USD      runs  1437 informative   88 median 0.08998469823967598 lower95 0.0 limit-censored 0.8295454545454546
+  SOL-USD      runs   487 informative   27 median 2.485551461262734e-12 lower95 -0.0 limit-censored 0.8518518518518519
+  __pooled__   runs  2649 informative  212 median 0.0 lower95 0.0 limit-censored 0.8443396226415094
+venue clock offset +0.887s
+runs written: {'BTC-USD': 1376, 'ETH-USD': 394, 'SOL-USD': 418}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  ETH-USD      runs   394 informative   27 median 0.04060889079196947 lower95 -0.0 limit-censored 0.6666666666666666
+  BTC-USD      runs  1376 informative   42 median 0.6582741374383361 lower95 -0.0 limit-censored 0.9047619047619048
+  SOL-USD      runs   418 informative   20 median 0.28351435704092626 lower95 -0.0 limit-censored 0.8
+  __pooled__   runs  2188 informative   89 median 0.10252686706439214 lower95 1.6801573765469937e-11 limit-censored 0.8089887640449438
+venue clock offset +1.016s
+runs written: {'BTC-USD': 826, 'ETH-USD': 517, 'SOL-USD': 529}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   826 informative  100 median 0.0 lower95 0.0 limit-censored 0.98
+  SOL-USD      runs   529 informative   67 median 2.054155087546343e-12 lower95 0.0 limit-censored 0.8059701492537313
+  ETH-USD      runs   517 informative   81 median -0.0 lower95 0.0 limit-censored 0.9259259259259259
+  __pooled__   runs  1872 informative  248 median 0.0 lower95 0.0 limit-censored 0.9153225806451613
+venue clock offset +0.156s
+runs written: {'BTC-USD': 947, 'ETH-USD': 508, 'SOL-USD': 499}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   947 informative   89 median 5.137247935953313e-10 lower95 -0.0 limit-censored 0.8651685393258427
+  ETH-USD      runs   508 informative   82 median 0.0 lower95 0.0 limit-censored 0.926829268292683
+  SOL-USD      runs   499 informative   43 median 0.0 lower95 0.0 limit-censored 0.7906976744186046
+  __pooled__   runs  1954 informative  214 median -0.0 lower95 0.0 limit-censored 0.8738317757009346
+venue clock offset +0.288s
+runs written: {'BTC-USD': 929, 'ETH-USD': 404, 'SOL-USD': 455}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   929 informative   60 median 0.17884015736137338 lower95 0.0 limit-censored 0.8
+  ETH-USD      runs   404 informative   46 median 0.7970141907791282 lower95 0.0 limit-censored 0.782608695652174
+  SOL-USD      runs   455 informative   46 median 0.0 lower95 0.0 limit-censored 0.9782608695652174
+  __pooled__   runs  1788 informative  152 median 2.568975362433373e-12 lower95 0.0 limit-censored 0.8486842105263158
+venue clock offset +0.371s
+runs written: {'BTC-USD': 828, 'ETH-USD': 493, 'SOL-USD': 539}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   828 informative   52 median 0.2525096843821151 lower95 -0.0 limit-censored 0.8846153846153846
+  ETH-USD      runs   493 informative   16 median 0.36673991714598786 lower95 None limit-censored 0.625
+  SOL-USD      runs   539 informative   58 median -0.0 lower95 -0.0 limit-censored 0.9827586206896551
+  __pooled__   runs  1860 informative  126 median 1.172394931584581e-12 lower95 -0.0 limit-censored 0.8968253968253969
+venue clock offset +2.081s
+runs written: {'BTC-USD': 986, 'ETH-USD': 516, 'SOL-USD': 451}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   986 informative   73 median 0.5624849615734937 lower95 0.16460381096812232 limit-censored 0.6438356164383562
+  SOL-USD      runs   451 informative   29 median 5.225500108704953e-12 lower95 0.0 limit-censored 0.6206896551724138
+  ETH-USD      runs   516 informative   90 median 0.13343854307430375 lower95 0.017916927341495397 limit-censored 0.6555555555555556
+  __pooled__   runs  1953 informative  192 median 0.21339709314600333 lower95 0.03488949566351318 limit-censored 0.6458333333333334
+venue clock offset +0.200s
+runs written: {'BTC-USD': 2890, 'ETH-USD': 1068, 'SOL-USD': 1175}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  2890 informative  379 median 0.0 lower95 0.0 limit-censored 0.7255936675461742
+  SOL-USD      runs  1175 informative  184 median -0.0 lower95 0.0 limit-censored 0.8804347826086957
+  ETH-USD      runs  1068 informative  304 median 0.0 lower95 0.0 limit-censored 0.8782894736842105
+  __pooled__   runs  5133 informative  867 median -0.0 lower95 0.0 limit-censored 0.81199538638985
+venue clock offset -0.873s
+runs written: {'BTC-USD': 1276, 'ETH-USD': 407, 'SOL-USD': 589}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1276 informative  131 median 0.008904445264527315 lower95 -0.0 limit-censored 0.8473282442748091
+  ETH-USD      runs   407 informative   59 median 0.0 lower95 -0.0 limit-censored 0.847457627118644
+  SOL-USD      runs   589 informative   88 median 0.07699110190849294 lower95 -0.0 limit-censored 0.8977272727272727
+  __pooled__   runs  2272 informative  278 median 5.7642949865444137e-11 lower95 0.0 limit-censored 0.8633093525179856
+venue clock offset -0.526s
+runs written: {'BTC-USD': 683, 'ETH-USD': 342, 'SOL-USD': 315}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  SOL-USD      runs   315 informative    4 median 0.5001136798783739 lower95 None limit-censored 0.5
+  ETH-USD      runs   342 informative   71 median 0.0 lower95 0.0 limit-censored 0.8873239436619719
+  BTC-USD      runs   683 informative   66 median 0.0 lower95 0.0 limit-censored 0.8484848484848485
+  __pooled__   runs  1340 informative  141 median 0.0 lower95 0.0 limit-censored 0.8581560283687943
+venue clock offset -0.433s
+runs written: {'BTC-USD': 1361, 'ETH-USD': 625, 'SOL-USD': 643}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1361 informative  160 median 5.272286205676666e-12 lower95 0.0 limit-censored 0.9375
+  ETH-USD      runs   625 informative  104 median 0.0 lower95 -0.0 limit-censored 0.9230769230769231
+  SOL-USD      runs   643 informative   68 median -0.0 lower95 -0.0 limit-censored 0.8823529411764706
+  __pooled__   runs  2629 informative  332 median 0.0 lower95 0.0 limit-censored 0.9216867469879518
+venue clock offset -0.254s
+runs written: {'BTC-USD': 968, 'ETH-USD': 419, 'SOL-USD': 478}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   968 informative  135 median 2.93001390140261e-11 lower95 -0.0 limit-censored 0.9111111111111111
+  SOL-USD      runs   478 informative   45 median -0.0 lower95 -0.0 limit-censored 0.9333333333333333
+  ETH-USD      runs   419 informative   62 median 0.0 lower95 0.0 limit-censored 0.9032258064516129
+  __pooled__   runs  1865 informative  242 median 0.0 lower95 -0.0 limit-censored 0.9132231404958677
+venue clock offset +1.240s
+runs written: {'BTC-USD': 1002, 'ETH-USD': 443, 'SOL-USD': 466}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1002 informative  125 median 0.19843026364147387 lower95 0.0 limit-censored 0.864
+  SOL-USD      runs   466 informative   24 median -0.0 lower95 -0.0 limit-censored 0.9166666666666666
+  ETH-USD      runs   443 informative   60 median 0.07451370668535273 lower95 0.0 limit-censored 0.8166666666666667
+  __pooled__   runs  1911 informative  209 median 0.010646321431829366 lower95 -0.0 limit-censored 0.8564593301435407
+venue clock offset -0.002s
+runs written: {'BTC-USD': 967, 'ETH-USD': 772, 'SOL-USD': 607}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   967 informative   44 median 0.12017901142245667 lower95 6.904415904994014e-12 limit-censored 0.8409090909090909
+  ETH-USD      runs   772 informative  151 median 0.08571645871576888 lower95 0.005927891285637426 limit-censored 0.8211920529801324
+  SOL-USD      runs   607 informative   50 median 0.0 lower95 -0.0 limit-censored 0.8
+  __pooled__   runs  2346 informative  245 median 0.0451121745585029 lower95 1.490547719635868e-11 limit-censored 0.8204081632653061
+venue clock offset +0.237s
+SOL-USD: tape failed: Trades?pair=SOLUSD&since=1793809075541403770: ['EGeneral:No data']
+BTC-USD: book failed: Depth?pair=XXBTZUSD&count=100: ['EGeneral:No data']
+ETH-USD: tape failed: Trades?pair=XETHZUSD&since=1793809067892184208: ['EGeneral:No data']
+SOL-USD: book failed: Depth?pair=SOLUSD&count=100: ['EGeneral:No data']
+SOL-USD: tape failed: Trades?pair=SOLUSD&since=1793809075541403770: ['EGeneral:No data']
+BTC-USD: tape failed: Trades?pair=XXBTZUSD&since=1793809086551002264: ['EGeneral:No data']
+BTC-USD: book failed: Depth?pair=XXBTZUSD&count=100: ['EGeneral:No data']
+SOL-USD: book failed: Depth?pair=SOLUSD&count=100: ['EGeneral:No data']
+runs written: {'BTC-USD': 3614, 'ETH-USD': 2012, 'SOL-USD': 1220}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  ETH-USD      runs  2012 informative  691 median 0.0 lower95 0.0 limit-censored 0.9363241678726484
+  BTC-USD      runs  3614 informative  733 median 0.0 lower95 -0.0 limit-censored 0.9167803547066848
+  SOL-USD      runs  1220 informative  192 median -0.0 lower95 0.0 limit-censored 0.8697916666666666
+  __pooled__   runs  6846 informative 1616 median -0.0 lower95 0.0 limit-censored 0.9195544554455446
+venue clock offset -0.348s
+BTC-USD: book failed: Depth?pair=XXBTZUSD&count=100: ['EGeneral:No data']
+runs written: {'BTC-USD': 1853, 'ETH-USD': 2274, 'SOL-USD': 1007}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  ETH-USD      runs  2274 informative  453 median 0.0 lower95 0.0 limit-censored 0.9580573951434879
+  BTC-USD      runs  1853 informative  256 median -0.0 lower95 0.0 limit-censored 0.88671875
+  SOL-USD      runs  1007 informative   71 median -0.0 lower95 -0.0 limit-censored 0.8028169014084507
+  __pooled__   runs  5134 informative  780 median 0.0 lower95 0.0 limit-censored 0.9205128205128205
+venue clock offset +0.369s
+runs written: {'BTC-USD': 1624, 'ETH-USD': 911, 'SOL-USD': 792}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1624 informative  166 median -0.0 lower95 0.0 limit-censored 0.8734939759036144
+  ETH-USD      runs   911 informative  141 median -0.0 lower95 -0.0 limit-censored 0.8581560283687943
+  SOL-USD      runs   792 informative   36 median -0.0 lower95 0.0 limit-censored 0.9444444444444444
+  __pooled__   runs  3327 informative  343 median -0.0 lower95 -0.0 limit-censored 0.8746355685131195
+venue clock offset +0.430s
+runs written: {'BTC-USD': 2684, 'ETH-USD': 1192, 'SOL-USD': 825}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  ETH-USD      runs  1192 informative  330 median 0.0 lower95 0.0 limit-censored 0.8393939393939394
+  SOL-USD      runs   825 informative  113 median -0.0 lower95 0.0 limit-censored 0.8761061946902655
+  BTC-USD      runs  2684 informative  548 median -0.0 lower95 0.0 limit-censored 0.8740875912408759
+  __pooled__   runs  4701 informative  991 median 0.0 lower95 -0.0 limit-censored 0.8627648839556004
+venue clock offset +0.635s
+runs written: {'BTC-USD': 7110, 'ETH-USD': 3848, 'SOL-USD': 2690}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  7110 informative 2404 median -0.0 lower95 -0.0 limit-censored 0.8693843594009983
+  ETH-USD      runs  3848 informative 1584 median 0.0 lower95 -0.0 limit-censored 0.8743686868686869
+  SOL-USD      runs  2690 informative  551 median 0.0 lower95 -0.0 limit-censored 0.8638838475499092
+  __pooled__   runs 13648 informative 4539 median -0.0 lower95 -0.0 limit-censored 0.8704560475875743
+venue clock offset +0.412s
+runs written: {'BTC-USD': 4391, 'ETH-USD': 1492, 'SOL-USD': 1043}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  4391 informative 1050 median 0.0 lower95 -0.0 limit-censored 0.861904761904762
+  ETH-USD      runs  1492 informative  526 median 0.0 lower95 -0.0 limit-censored 0.8992395437262357
+  SOL-USD      runs  1043 informative  111 median -0.0 lower95 -0.0 limit-censored 0.8558558558558559
+  __pooled__   runs  6926 informative 1687 median 0.0 lower95 0.0 limit-censored 0.8731475992886781
+venue clock offset +0.479s
+runs written: {'BTC-USD': 800, 'ETH-USD': 348, 'SOL-USD': 569}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   800 informative   43 median -0.0 lower95 -0.0 limit-censored 0.813953488372093
+  ETH-USD      runs   348 informative   13 median 0.3293732542488743 lower95 None limit-censored 0.8461538461538461
+  SOL-USD      runs   569 informative   10 median 0.4857559262177301 lower95 None limit-censored 0.9
+  __pooled__   runs  1717 informative   66 median 4.706151862187623e-12 lower95 0.0 limit-censored 0.8333333333333334
+venue clock offset +0.851s
+runs written: {'BTC-USD': 697, 'ETH-USD': 334, 'SOL-USD': 539}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   697 informative   38 median 0.7811628723281537 lower95 0.08478776328360574 limit-censored 0.7368421052631579
+  ETH-USD      runs   334 informative   17 median 1.015701293617702 lower95 None limit-censored 0.8235294117647058
+  SOL-USD      runs   539 informative   11 median 0.0 lower95 None limit-censored 1.0
+  __pooled__   runs  1570 informative   66 median 0.8552552634217244 lower95 0.2554544818986262 limit-censored 0.803030303030303
+venue clock offset +1.050s
+runs written: {'BTC-USD': 2695, 'ETH-USD': 1507, 'SOL-USD': 1023}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  2695 informative  503 median 0.0 lower95 -0.0 limit-censored 0.8807157057654076
+  ETH-USD      runs  1507 informative  309 median 0.0 lower95 -0.0 limit-censored 0.9158576051779935
+  SOL-USD      runs  1023 informative   97 median -0.0 lower95 -0.0 limit-censored 0.9175257731958762
+  __pooled__   runs  5225 informative  909 median 0.0 lower95 0.0 limit-censored 0.8965896589658966
+venue clock offset +1.283s
+runs written: {'BTC-USD': 2888, 'ETH-USD': 1909, 'SOL-USD': 934}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  2888 informative  503 median -0.0 lower95 -0.0 limit-censored 0.8648111332007953
+  ETH-USD      runs  1909 informative  475 median -0.0 lower95 -0.0 limit-censored 0.92
+  SOL-USD      runs   934 informative   72 median 0.0 lower95 0.0 limit-censored 0.8472222222222222
+  __pooled__   runs  5731 informative 1050 median -0.0 lower95 0.0 limit-censored 0.8885714285714286
+venue clock offset -0.979s
+runs written: {'BTC-USD': 1484, 'ETH-USD': 509, 'SOL-USD': 488}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1484 informative   84 median 1.5531309023479525e-11 lower95 0.0 limit-censored 0.8690476190476191
+  ETH-USD      runs   509 informative   88 median -0.0 lower95 0.0 limit-censored 0.8295454545454546
+  SOL-USD      runs   488 informative    7 median -0.0 lower95 None limit-censored 0.8571428571428571
+  __pooled__   runs  2481 informative  179 median 0.0 lower95 0.0 limit-censored 0.8491620111731844
+venue clock offset -0.274s
+runs written: {'BTC-USD': 1488, 'ETH-USD': 633, 'SOL-USD': 483}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1488 informative   70 median 0.0 lower95 0.0 limit-censored 0.8428571428571429
+  ETH-USD      runs   633 informative   51 median 1.6505023720724552e-12 lower95 -0.0 limit-censored 0.8431372549019608
+  SOL-USD      runs   483 informative   22 median 0.0 lower95 0.0 limit-censored 0.8181818181818182
+  __pooled__   runs  2604 informative  143 median -0.0 lower95 0.0 limit-censored 0.8391608391608392
+venue clock offset +0.118s
+runs written: {'BTC-USD': 3669, 'ETH-USD': 2135, 'SOL-USD': 1137}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  3669 informative 1009 median 0.0 lower95 -0.0 limit-censored 0.908820614469772
+  ETH-USD      runs  2135 informative  617 median -0.0 lower95 -0.0 limit-censored 0.93354943273906
+  SOL-USD      runs  1137 informative  188 median -0.0 lower95 -0.0 limit-censored 0.9414893617021277
+  __pooled__   runs  6941 informative 1814 median 0.0 lower95 0.0 limit-censored 0.9206174200661521
+venue clock offset +0.623s
+runs written: {'BTC-USD': 1656, 'ETH-USD': 727, 'SOL-USD': 534}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1656 informative  106 median 0.19737901892389448 lower95 0.01589540873469434 limit-censored 0.8584905660377359
+  ETH-USD      runs   727 informative   95 median 0.0 lower95 -0.0 limit-censored 0.8631578947368421
+  SOL-USD      runs   534 informative   18 median 2.2104302938815967e-12 lower95 None limit-censored 0.7222222222222222
+  __pooled__   runs  2917 informative  219 median 1.5588746833868065e-11 lower95 -0.0 limit-censored 0.8493150684931506
+venue clock offset +0.835s
+runs written: {'BTC-USD': 2242, 'ETH-USD': 879, 'SOL-USD': 757}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  2242 informative  290 median -0.0 lower95 0.0 limit-censored 0.9103448275862069
+  SOL-USD      runs   757 informative   55 median -0.0 lower95 0.0 limit-censored 0.8727272727272727
+  ETH-USD      runs   879 informative  128 median 1.5492946433413399e-12 lower95 -0.0 limit-censored 0.8671875
+  __pooled__   runs  3878 informative  473 median 0.0 lower95 0.0 limit-censored 0.8942917547568711
+venue clock offset +1.038s
+runs written: {'BTC-USD': 1818, 'ETH-USD': 838, 'SOL-USD': 720}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1818 informative  143 median 1.2213941785545708e-11 lower95 0.0 limit-censored 0.9090909090909091
+  ETH-USD      runs   838 informative  159 median 0.0 lower95 0.0 limit-censored 0.9182389937106918
+  SOL-USD      runs   720 informative   67 median 0.0 lower95 0.0 limit-censored 0.8955223880597015
+  __pooled__   runs  3376 informative  369 median -0.0 lower95 -0.0 limit-censored 0.9105691056910569
+venue clock offset +0.913s
+runs written: {'BTC-USD': 2070, 'ETH-USD': 688, 'SOL-USD': 692}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  2070 informative  163 median 0.0020316974220288505 lower95 8.96229537536911e-11 limit-censored 0.8650306748466258
+  SOL-USD      runs   692 informative   45 median 0.0 lower95 0.0 limit-censored 0.6666666666666666
+  ETH-USD      runs   688 informative  107 median -0.0 lower95 0.0 limit-censored 0.8878504672897196
+  __pooled__   runs  3450 informative  315 median 0.0 lower95 0.0 limit-censored 0.8444444444444444
+venue clock offset +0.316s
+runs written: {'BTC-USD': 1652, 'ETH-USD': 703, 'SOL-USD': 565}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  SOL-USD      runs   565 informative   40 median 0.20023846737144735 lower95 -0.0 limit-censored 0.875
+  BTC-USD      runs  1652 informative   99 median 0.27881147433684783 lower95 5.62726074648315e-11 limit-censored 0.9090909090909091
+  ETH-USD      runs   703 informative  103 median 0.0 lower95 -0.0 limit-censored 0.8543689320388349
+  __pooled__   runs  2920 informative  242 median 0.0013100388592187302 lower95 0.0 limit-censored 0.8801652892561983
+venue clock offset +2.293s
+runs written: {'BTC-USD': 1429, 'ETH-USD': 932, 'SOL-USD': 500}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  ETH-USD      runs   932 informative  203 median 0.0 lower95 0.0 limit-censored 0.9310344827586207
+  BTC-USD      runs  1429 informative  104 median -0.0 lower95 -0.0 limit-censored 0.8557692307692307
+  SOL-USD      runs   500 informative   16 median -0.0 lower95 None limit-censored 0.9375
+  __pooled__   runs  2861 informative  323 median -0.0 lower95 -0.0 limit-censored 0.9071207430340558
+venue clock offset +1.237s
+kappa_collector: cycle on 2026-11-18 failed: PermissionError(13, 'Permission denied'); sleeping to the next
+venue clock offset +0.086s
+runs written: {'BTC-USD': 1056, 'ETH-USD': 571, 'SOL-USD': 445}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  SOL-USD      runs   445 informative   14 median 0.2724165741277717 lower95 None limit-censored 0.9285714285714286
+  BTC-USD      runs  1056 informative   98 median 3.59065448922149e-10 lower95 2.91554642965187e-11 limit-censored 0.8979591836734694
+  ETH-USD      runs   571 informative   84 median -0.0 lower95 0.0 limit-censored 0.9166666666666666
+  __pooled__   runs  2072 informative  196 median 3.670858451465842e-11 lower95 1.0601131334741061e-12 limit-censored 0.9081632653061225
+venue clock offset -0.380s
+kappa_collector: cycle on 2026-11-19 failed: PermissionError(13, 'Permission denied'); sleeping to the next
+venue clock offset +0.213s
+runs written: {'BTC-USD': 1889, 'ETH-USD': 1001, 'SOL-USD': 400}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1889 informative  269 median -0.0 lower95 -0.0 limit-censored 0.9219330855018587
+  SOL-USD      runs   400 informative   16 median -0.0 lower95 None limit-censored 0.9375
+  ETH-USD      runs  1001 informative  262 median -0.0 lower95 -0.0 limit-censored 0.8358778625954199
+  __pooled__   runs  3290 informative  547 median -0.0 lower95 -0.0 limit-censored 0.8811700182815356
+venue clock offset -0.252s
+runs written: {'BTC-USD': 3658, 'ETH-USD': 1457, 'SOL-USD': 1216}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  3658 informative  833 median 0.0 lower95 0.0 limit-censored 0.8715486194477791
+  ETH-USD      runs  1457 informative  409 median 0.0 lower95 0.0 limit-censored 0.8753056234718827
+  SOL-USD      runs  1216 informative  104 median -0.0 lower95 0.0 limit-censored 0.9903846153846154
+  __pooled__   runs  6331 informative 1346 median 0.0 lower95 -0.0 limit-censored 0.8818722139673105
+venue clock offset +0.235s
+runs written: {'BTC-USD': 1241, 'ETH-USD': 466, 'SOL-USD': 373}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1241 informative  212 median 1.1182324667512887e-12 lower95 -0.0 limit-censored 0.9292452830188679
+  ETH-USD      runs   466 informative   50 median 0.0 lower95 0.0 limit-censored 0.9
+  SOL-USD      runs   373 informative   25 median -0.0 lower95 -0.0 limit-censored 0.96
+  __pooled__   runs  2080 informative  287 median -0.0 lower95 0.0 limit-censored 0.926829268292683
+venue clock offset +0.512s
+runs written: {'BTC-USD': 1375, 'ETH-USD': 544, 'SOL-USD': 399}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1375 informative  204 median 1.4607001104298506e-12 lower95 0.0 limit-censored 0.8627450980392157
+  SOL-USD      runs   399 informative   19 median -0.0 lower95 None limit-censored 0.8421052631578947
+  ETH-USD      runs   544 informative   69 median -0.0 lower95 0.0 limit-censored 0.9565217391304348
+  __pooled__   runs  2318 informative  292 median -0.0 lower95 0.0 limit-censored 0.8835616438356164
+venue clock offset -0.212s
+runs written: {'BTC-USD': 1521, 'ETH-USD': 378, 'SOL-USD': 326}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs  1521 informative  175 median 7.279613948229702e-13 lower95 0.0 limit-censored 0.8857142857142857
+  ETH-USD      runs   378 informative  103 median 0.033449679139030505 lower95 8.526021584705184e-12 limit-censored 0.9223300970873787
+  SOL-USD      runs   326 informative   11 median 0.0 lower95 None limit-censored 0.9090909090909091
+  __pooled__   runs  2225 informative  289 median 3.832096608465463e-12 lower95 -0.0 limit-censored 0.8996539792387543
+venue clock offset +0.055s
+runs written: {'BTC-USD': 1570, 'ETH-USD': 372, 'SOL-USD': 395}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  ETH-USD      runs   372 informative   51 median 0.27422007556816563 lower95 0.013156265006023184 limit-censored 0.5686274509803921
+  BTC-USD      runs  1570 informative  138 median 1.1791677285084133e-10 lower95 5.88826395562897e-12 limit-censored 0.8260869565217391
+  SOL-USD      runs   395 informative   15 median -0.0 lower95 None limit-censored 0.8
+  __pooled__   runs  2337 informative  204 median 2.606373023895888e-05 lower95 5.535334228933684e-12 limit-censored 0.7598039215686274
+venue clock offset +0.356s
+runs written: {'BTC-USD': 893, 'ETH-USD': 294, 'SOL-USD': 413}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   893 informative  120 median 4.5611620475535005e-12 lower95 0.0 limit-censored 0.8416666666666667
+  SOL-USD      runs   413 informative   17 median -0.0 lower95 None limit-censored 0.8235294117647058
+  ETH-USD      runs   294 informative   30 median -0.0 lower95 0.0 limit-censored 0.9333333333333333
+  __pooled__   runs  1600 informative  167 median -0.0 lower95 -0.0 limit-censored 0.8562874251497006
+venue clock offset -0.357s
+kappa_collector: cycle on 2026-11-27 failed: PermissionError(13, 'Permission denied'); sleeping to the next
+venue clock offset -0.080s
+runs written: {'BTC-USD': 962, 'ETH-USD': 254, 'SOL-USD': 258}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  BTC-USD      runs   962 informative   35 median 0.017076826713529936 lower95 -0.0 limit-censored 0.8857142857142857
+  ETH-USD      runs   254 informative   15 median 0.0 lower95 None limit-censored 0.8666666666666667
+  SOL-USD      runs   258 informative   15 median 0.0 lower95 None limit-censored 0.9333333333333333
+  __pooled__   runs  1474 informative   65 median 2.5840994070381146e-12 lower95 -0.0 limit-censored 0.8923076923076924
+venue clock offset -0.153s
+runs written: {'BTC-USD': 590, 'ETH-USD': 284, 'SOL-USD': 279}
+summary appended -> data\health\kraken_kappa_summaries.jsonl
+  ETH-USD      runs   284 informative   37 median -0.0 lower95 -0.0 limit-censored 0.972972972972973
+  SOL-USD      runs   279 informative   32 median 0.0 lower95 0.0 limit-censored 0.875
+  BTC-USD      runs   590 informative   33 median -0.0 lower95 -0.0 limit-censored 0.8484848484848485
+  __pooled__   runs  1153 informative  102 median 0.0 lower95 -0.0 limit-censored 0.9019607843137255

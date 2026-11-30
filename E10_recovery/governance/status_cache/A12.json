@@ -1,0 +1,1 @@
+{"end_reason": "clear", "ended": "2026-11-29 16:20:02Z", "hand": "F72-FILL-CAPTURE-UNSCHEDULED#4", "next": "close waits on (a) Hussain cancelling the stale F72 close -281 and (b) M14-E24's carrier after CL-992 (routed to amos-assistant); then handoff_check, close submit", "progress_on": "2026-11-29 20:24:00Z", "session": "A12", "step": 21}

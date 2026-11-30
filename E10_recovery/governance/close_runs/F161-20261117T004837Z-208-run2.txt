@@ -1,0 +1,53 @@
+  phase: verify started 2026-11-20T01:05:56Z
+Traceback (most recent call last):
+  File "<HOME>\AppData\Local\Temp\handoff_head_zr1yjxc7\wt\tools\handoff_check.py", line 132, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "<HOME>\AppData\Local\Temp\handoff_head_zr1yjxc7\wt\tools\handoff_check.py", line 98, in main
+    v = HC.verify(a.cluster, state=state, run_tests=not a.no_tests,
+                  run_gates=bool(a.close) and not a.no_tests, gates_at=a.gates_at)
+  File "<HOME>\AppData\Local\Temp\handoff_head_zr1yjxc7\wt\adaptive_apex\governance\handoff_check.py", line 2157, in verify
+    checks["T"] = _check_tests(files, sel, c, a, repo=repo, at_head_f=at_head_f,
+                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                               tests_f=tests_f, exists_f=exists_f,
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+                               state=state, clusters=clusters, excused_out=excused,
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                               reds_out=reds)
+                               ^^^^^^^^^^^^^^
+  File "<HOME>\AppData\Local\Temp\handoff_head_zr1yjxc7\wt\adaptive_apex\governance\handoff_check.py", line 1426, in _check_tests
+    res = (tests_f or (lambda ts: run_pytest(ts, repo, rename, workers=CLOSE_WORKERS)))(run)
+  File "<HOME>\AppData\Local\Temp\handoff_head_zr1yjxc7\wt\adaptive_apex\governance\handoff_check.py", line 1426, in <lambda>
+    res = (tests_f or (lambda ts: run_pytest(ts, repo, rename, workers=CLOSE_WORKERS)))(run)
+                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>\AppData\Local\Temp\handoff_head_zr1yjxc7\wt\adaptive_apex\governance\handoff_check.py", line 396, in run_pytest
+    r = subprocess.run([sys.executable, "-m", "pytest", "-v", "-rfE", "-p", "no:cacheprovider",
+                        *TDL.PLUGIN_ARGS, *(par or []), *tests], cwd=str(repo), capture_output=True, text=True,
+    ...<5 lines>...
+                       # so a long node id lost CL-617's reason. Wide enough for any node id.
+                       env=TDL.with_plugin_path(_child_env(env, lane_file)))
+  File "<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 554, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1038, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1552, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 206] The filename or extension is too long

@@ -1,0 +1,1763 @@
+{
+ "board": "S&P 500 Shariah via SPUS",
+ "fund": "SPUS",
+ "source": "SPUS full daily holdings, fund-published CSV (https://www.sp-funds.com/wp-content/uploads/data/TidalFG_Holdings_SPUS.csv); holdings dated 2026-09-18; fetched 2026-09-18; 219 securities (grade B: issuer-published)",
+ "verified_on": "2026-09-18",
+ "fetched_on": "2026-09-18",
+ "tickers": [
+  "NVDA",
+  "AAPL",
+  "MSFT",
+  "GOOGL",
+  "AVGO",
+  "MU",
+  "TSLA",
+  "LLY",
+  "AMD",
+  "XOM",
+  "JNJ",
+  "ABBV",
+  "CSCO",
+  "MRK",
+  "PG",
+  "LRCX",
+  "AMAT",
+  "PANW",
+  "HD",
+  "ORCL",
+  "CRWD",
+  "GEV",
+  "TMO",
+  "TXN",
+  "SNDK",
+  "IBM",
+  "KLAC",
+  "LIN",
+  "MRVL",
+  "ANET",
+  "CRM",
+  "QCOM",
+  "GILD",
+  "PEP",
+  "ADI",
+  "STX",
+  "ABT",
+  "UNP",
+  "COP",
+  "WELL",
+  "NOW",
+  "UBER",
+  "TJX",
+  "ISRG",
+  "DHR",
+  "VRTX",
+  "NEM",
+  "BKNG",
+  "PLD",
+  "MDT",
+  "ACN",
+  "GLW",
+  "FTNT",
+  "LOW",
+  "MCK",
+  "FCX",
+  "ADBE",
+  "SYK",
+  "EQIX",
+  "TT",
+  "CSX",
+  "VRT",
+  "PWR",
+  "JCI",
+  "EMR",
+  "CEG",
+  "MMM",
+  "WM",
+  "SLB",
+  "MDLZ",
+  "CDNS",
+  "EOG",
+  "ROST",
+  "SHW",
+  "REGN",
+  "SNPS",
+  "ITW",
+  "ECL",
+  "CMI",
+  "UPS",
+  "DASH",
+  "TGT",
+  "CL",
+  "ORLY",
+  "CTAS",
+  "NSC",
+  "LITE",
+  "BSX",
+  "MNST",
+  "TEL",
+  "COR",
+  "APD",
+  "URI",
+  "NUE",
+  "NXPI",
+  "TER",
+  "CRH",
+  "CTVA",
+  "FAST",
+  "COHR",
+  "MPWR",
+  "EBAY",
+  "EW",
+  "CAH",
+  "BDX",
+  "FIX",
+  "CIEN",
+  "GWW",
+  "ROK",
+  "ADSK",
+  "CARR",
+  "GRMN",
+  "A",
+  "WAB",
+  "ROP",
+  "ADM",
+  "WDAY",
+  "OXY",
+  "FERG",
+  "RSG",
+  "IDXX",
+  "NKE",
+  "AZO",
+  "MCHP",
+  "FANG",
+  "FLEX",
+  "DHI",
+  "WAT",
+  "NTAP",
+  "DXCM",
+  "EXPE",
+  "ODFL",
+  "STLD",
+  "KVUE",
+  "CTSH",
+  "JBL",
+  "HAL",
+  "GEHC",
+  "KMB",
+  "VMC",
+  "ON",
+  "RMD",
+  "BIIB",
+  "XYL",
+  "WSM",
+  "IR",
+  "CPRT",
+  "OTIS",
+  "LH",
+  "EXPD",
+  "DOV",
+  "MLM",
+  "PPG",
+  "HSY",
+  "VRSN",
+  "EL",
+  "PHM",
+  "FSLR",
+  "HUBB",
+  "WST",
+  "CF",
+  "ULTA",
+  "VLTO",
+  "TPR",
+  "CHD",
+  "FFIV",
+  "Q",
+  "TPL",
+  "CHRW",
+  "JBHT",
+  "CDW",
+  "RDDT",
+  "DD",
+  "PKG",
+  "GPC",
+  "MTD",
+  "STE",
+  "TSCO",
+  "INCY",
+  "EFX",
+  "BBY",
+  "AVY",
+  "IT",
+  "TRMB",
+  "IEX",
+  "RVTY",
+  "GDDY",
+  "MAS",
+  "ZBRA",
+  "PTC",
+  "WY",
+  "FICO",
+  "NDSN",
+  "AKAM",
+  "TYL",
+  "GNRC",
+  "ALB",
+  "RL",
+  "DECK",
+  "CSGP",
+  "CRL",
+  "FDXF",
+  "ALLE",
+  "COO",
+  "CLX",
+  "TECH",
+  "LULU",
+  "MKC",
+  "SWKS",
+  "LII",
+  "BLDR",
+  "AOS",
+  "TTD",
+  "ROL",
+  "PNR",
+  "ALGN",
+  "PODD",
+  "2602335D",
+  "003654100CVR"
+ ],
+ "holdings": [
+  {
+   "ticker": "NVDA",
+   "routed": "NVDA",
+   "name": "NVIDIA Corp",
+   "cusip": "67066G104",
+   "weight_pct": 13.76
+  },
+  {
+   "ticker": "AAPL",
+   "routed": "AAPL",
+   "name": "Apple Inc",
+   "cusip": "037833100",
+   "weight_pct": 12.82
+  },
+  {
+   "ticker": "MSFT",
+   "routed": "MSFT",
+   "name": "Microsoft Corp",
+   "cusip": "594918104",
+   "weight_pct": 9.58
+  },
+  {
+   "ticker": "GOOGL",
+   "routed": "GOOGL",
+   "name": "Alphabet Inc",
+   "cusip": "02079K305",
+   "weight_pct": 5.27
+  },
+  {
+   "ticker": "AVGO",
+   "routed": "AVGO",
+   "name": "Broadcom Inc",
+   "cusip": "11135F101",
+   "weight_pct": 4.24
+  },
+  {
+   "ticker": "MU",
+   "routed": "MU",
+   "name": "Micron Technology Inc",
+   "cusip": "595112103",
+   "weight_pct": 2.84
+  },
+  {
+   "ticker": "TSLA",
+   "routed": "TSLA",
+   "name": "Tesla Inc",
+   "cusip": "88160R101",
+   "weight_pct": 2.66
+  },
+  {
+   "ticker": "LLY",
+   "routed": "LLY",
+   "name": "Eli Lilly & Co",
+   "cusip": "532457108",
+   "weight_pct": 2.35
+  },
+  {
+   "ticker": "AMD",
+   "routed": "AMD",
+   "name": "Advanced Micro Devices Inc",
+   "cusip": "007903107",
+   "weight_pct": 2.29
+  },
+  {
+   "ticker": "XOM",
+   "routed": "XOM",
+   "name": "ExxonMobil Holdings Corp",
+   "cusip": "30233Q108",
+   "weight_pct": 1.75
+  },
+  {
+   "ticker": "JNJ",
+   "routed": "JNJ",
+   "name": "Johnson & Johnson",
+   "cusip": "478160104",
+   "weight_pct": 1.68
+  },
+  {
+   "ticker": "ABBV",
+   "routed": "ABBV",
+   "name": "AbbVie Inc",
+   "cusip": "00287Y109",
+   "weight_pct": 1.22
+  },
+  {
+   "ticker": "CSCO",
+   "routed": "CSCO",
+   "name": "Cisco Systems Inc",
+   "cusip": "17275R102",
+   "weight_pct": 1.14
+  },
+  {
+   "ticker": "MRK",
+   "routed": "MRK",
+   "name": "Merck & Co Inc",
+   "cusip": "58933Y105",
+   "weight_pct": 0.94
+  },
+  {
+   "ticker": "PG",
+   "routed": "PG",
+   "name": "Procter & Gamble Co/The",
+   "cusip": "742718109",
+   "weight_pct": 0.9
+  },
+  {
+   "ticker": "LRCX",
+   "routed": "LRCX",
+   "name": "Lam Research Corp",
+   "cusip": "512807306",
+   "weight_pct": 0.88
+  },
+  {
+   "ticker": "AMAT",
+   "routed": "AMAT",
+   "name": "Applied Materials Inc",
+   "cusip": "038222105",
+   "weight_pct": 0.86
+  },
+  {
+   "ticker": "PANW",
+   "routed": "PANW",
+   "name": "Palo Alto Networks Inc",
+   "cusip": "697435105",
+   "weight_pct": 0.79
+  },
+  {
+   "ticker": "HD",
+   "routed": "HD",
+   "name": "Home Depot Inc/The",
+   "cusip": "437076102",
+   "weight_pct": 0.79
+  },
+  {
+   "ticker": "ORCL",
+   "routed": "ORCL",
+   "name": "Oracle Corp",
+   "cusip": "68389X105",
+   "weight_pct": 0.66
+  },
+  {
+   "ticker": "CRWD",
+   "routed": "CRWD",
+   "name": "Crowdstrike Holdings Inc",
+   "cusip": "22788C105",
+   "weight_pct": 0.65
+  },
+  {
+   "ticker": "GEV",
+   "routed": "GEV",
+   "name": "GE Vernova Inc",
+   "cusip": "36828A101",
+   "weight_pct": 0.64
+  },
+  {
+   "ticker": "TMO",
+   "routed": "TMO",
+   "name": "Thermo Fisher Scientific Inc",
+   "cusip": "883556102",
+   "weight_pct": 0.63
+  },
+  {
+   "ticker": "TXN",
+   "routed": "TXN",
+   "name": "Texas Instruments Inc",
+   "cusip": "882508104",
+   "weight_pct": 0.61
+  },
+  {
+   "ticker": "SNDK",
+   "routed": "SNDK",
+   "name": "Sandisk Corp",
+   "cusip": "80004C200",
+   "weight_pct": 0.61
+  },
+  {
+   "ticker": "IBM",
+   "routed": "IBM",
+   "name": "International Business Machines Corp",
+   "cusip": "459200101",
+   "weight_pct": 0.58
+  },
+  {
+   "ticker": "KLAC",
+   "routed": "KLAC",
+   "name": "KLA CORP",
+   "cusip": "482480100",
+   "weight_pct": 0.57
+  },
+  {
+   "ticker": "LIN",
+   "routed": "LIN",
+   "name": "Linde PLC",
+   "cusip": "G54950103",
+   "weight_pct": 0.55
+  },
+  {
+   "ticker": "MRVL",
+   "routed": "MRVL",
+   "name": "MARVELL TECHNOLOGY INC",
+   "cusip": "573874104",
+   "weight_pct": 0.54
+  },
+  {
+   "ticker": "ANET",
+   "routed": "ANET",
+   "name": "Arista Networks Inc",
+   "cusip": "040413205",
+   "weight_pct": 0.53
+  },
+  {
+   "ticker": "CRM",
+   "routed": "CRM",
+   "name": "Salesforce Inc",
+   "cusip": "79466L302",
+   "weight_pct": 0.51
+  },
+  {
+   "ticker": "QCOM",
+   "routed": "QCOM",
+   "name": "QUALCOMM Inc",
+   "cusip": "747525103",
+   "weight_pct": 0.51
+  },
+  {
+   "ticker": "GILD",
+   "routed": "GILD",
+   "name": "Gilead Sciences Inc",
+   "cusip": "375558103",
+   "weight_pct": 0.49
+  },
+  {
+   "ticker": "PEP",
+   "routed": "PEP",
+   "name": "PepsiCo Inc",
+   "cusip": "713448108",
+   "weight_pct": 0.47
+  },
+  {
+   "ticker": "ADI",
+   "routed": "ADI",
+   "name": "Analog Devices Inc",
+   "cusip": "032654105",
+   "weight_pct": 0.46
+  },
+  {
+   "ticker": "STX",
+   "routed": "STX",
+   "name": "Seagate Technology Holdings PLC",
+   "cusip": "G7997R103",
+   "weight_pct": 0.46
+  },
+  {
+   "ticker": "ABT",
+   "routed": "ABT",
+   "name": "Abbott Laboratories",
+   "cusip": "002824100",
+   "weight_pct": 0.46
+  },
+  {
+   "ticker": "UNP",
+   "routed": "UNP",
+   "name": "Union Pacific Corp",
+   "cusip": "907818108",
+   "weight_pct": 0.43
+  },
+  {
+   "ticker": "COP",
+   "routed": "COP",
+   "name": "ConocoPhillips",
+   "cusip": "20825C104",
+   "weight_pct": 0.42
+  },
+  {
+   "ticker": "WELL",
+   "routed": "WELL",
+   "name": "Welltower Inc",
+   "cusip": "95040Q104",
+   "weight_pct": 0.42
+  },
+  {
+   "ticker": "NOW",
+   "routed": "NOW",
+   "name": "ServiceNow Inc",
+   "cusip": "81762P102",
+   "weight_pct": 0.38
+  },
+  {
+   "ticker": "UBER",
+   "routed": "UBER",
+   "name": "Uber Technologies Inc",
+   "cusip": "90353T100",
+   "weight_pct": 0.37
+  },
+  {
+   "ticker": "TJX",
+   "routed": "TJX",
+   "name": "TJX Cos Inc/The",
+   "cusip": "872540109",
+   "weight_pct": 0.36
+  },
+  {
+   "ticker": "ISRG",
+   "routed": "ISRG",
+   "name": "Intuitive Surgical Inc",
+   "cusip": "46120E602",
+   "weight_pct": 0.36
+  },
+  {
+   "ticker": "DHR",
+   "routed": "DHR",
+   "name": "Danaher Corp",
+   "cusip": "235851102",
+   "weight_pct": 0.36
+  },
+  {
+   "ticker": "VRTX",
+   "routed": "VRTX",
+   "name": "Vertex Pharmaceuticals Inc",
+   "cusip": "92532F100",
+   "weight_pct": 0.34
+  },
+  {
+   "ticker": "NEM",
+   "routed": "NEM",
+   "name": "Newmont Corp",
+   "cusip": "651639106",
+   "weight_pct": 0.34
+  },
+  {
+   "ticker": "BKNG",
+   "routed": "BKNG",
+   "name": "Booking Holdings Inc",
+   "cusip": "09857L108",
+   "weight_pct": 0.34
+  },
+  {
+   "ticker": "PLD",
+   "routed": "PLD",
+   "name": "Prologis Inc",
+   "cusip": "74340W103",
+   "weight_pct": 0.33
+  },
+  {
+   "ticker": "MDT",
+   "routed": "MDT",
+   "name": "Medtronic PLC",
+   "cusip": "G5960L103",
+   "weight_pct": 0.32
+  },
+  {
+   "ticker": "ACN",
+   "routed": "ACN",
+   "name": "Accenture PLC",
+   "cusip": "G1151C101",
+   "weight_pct": 0.3
+  },
+  {
+   "ticker": "GLW",
+   "routed": "GLW",
+   "name": "Corning Inc",
+   "cusip": "219350105",
+   "weight_pct": 0.3
+  },
+  {
+   "ticker": "FTNT",
+   "routed": "FTNT",
+   "name": "Fortinet Inc",
+   "cusip": "34959E109",
+   "weight_pct": 0.29
+  },
+  {
+   "ticker": "LOW",
+   "routed": "LOW",
+   "name": "Lowe's Cos Inc",
+   "cusip": "548661107",
+   "weight_pct": 0.28
+  },
+  {
+   "ticker": "MCK",
+   "routed": "MCK",
+   "name": "McKesson Corp",
+   "cusip": "58155Q103",
+   "weight_pct": 0.28
+  },
+  {
+   "ticker": "FCX",
+   "routed": "FCX",
+   "name": "Freeport-McMoRan Inc",
+   "cusip": "35671D857",
+   "weight_pct": 0.27
+  },
+  {
+   "ticker": "ADBE",
+   "routed": "ADBE",
+   "name": "Adobe Inc",
+   "cusip": "00724F101",
+   "weight_pct": 0.26
+  },
+  {
+   "ticker": "SYK",
+   "routed": "SYK",
+   "name": "Stryker Corp",
+   "cusip": "863667101",
+   "weight_pct": 0.25
+  },
+  {
+   "ticker": "EQIX",
+   "routed": "EQIX",
+   "name": "Equinix Inc",
+   "cusip": "29444U700",
+   "weight_pct": 0.25
+  },
+  {
+   "ticker": "TT",
+   "routed": "TT",
+   "name": "Trane Technologies PLC",
+   "cusip": "G8994E103",
+   "weight_pct": 0.24
+  },
+  {
+   "ticker": "CSX",
+   "routed": "CSX",
+   "name": "CSX Corp",
+   "cusip": "126408103",
+   "weight_pct": 0.24
+  },
+  {
+   "ticker": "VRT",
+   "routed": "VRT",
+   "name": "Vertiv Holdings Co",
+   "cusip": "92537N108",
+   "weight_pct": 0.24
+  },
+  {
+   "ticker": "PWR",
+   "routed": "PWR",
+   "name": "Quanta Services Inc",
+   "cusip": "74762E102",
+   "weight_pct": 0.24
+  },
+  {
+   "ticker": "JCI",
+   "routed": "JCI",
+   "name": "Johnson Controls International plc",
+   "cusip": "G51502105",
+   "weight_pct": 0.23
+  },
+  {
+   "ticker": "EMR",
+   "routed": "EMR",
+   "name": "Emerson Electric Co",
+   "cusip": "291011104",
+   "weight_pct": 0.22
+  },
+  {
+   "ticker": "CEG",
+   "routed": "CEG",
+   "name": "Constellation Energy Corp",
+   "cusip": "21037T109",
+   "weight_pct": 0.22
+  },
+  {
+   "ticker": "MMM",
+   "routed": "MMM",
+   "name": "3M Co",
+   "cusip": "88579Y101",
+   "weight_pct": 0.22
+  },
+  {
+   "ticker": "WM",
+   "routed": "WM",
+   "name": "Waste Management Inc",
+   "cusip": "94106L109",
+   "weight_pct": 0.21
+  },
+  {
+   "ticker": "SLB",
+   "routed": "SLB",
+   "name": "SLB Ltd",
+   "cusip": "806857108",
+   "weight_pct": 0.21
+  },
+  {
+   "ticker": "MDLZ",
+   "routed": "MDLZ",
+   "name": "Mondelez International Inc",
+   "cusip": "609207105",
+   "weight_pct": 0.21
+  },
+  {
+   "ticker": "CDNS",
+   "routed": "CDNS",
+   "name": "Cadence Design Systems Inc",
+   "cusip": "127387108",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "EOG",
+   "routed": "EOG",
+   "name": "EOG Resources Inc",
+   "cusip": "26875P101",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "ROST",
+   "routed": "ROST",
+   "name": "Ross Stores Inc",
+   "cusip": "778296103",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "SHW",
+   "routed": "SHW",
+   "name": "Sherwin-Williams Co/The",
+   "cusip": "824348106",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "REGN",
+   "routed": "REGN",
+   "name": "Regeneron Pharmaceuticals Inc",
+   "cusip": "75886F107",
+   "weight_pct": 0.2
+  },
+  {
+   "ticker": "SNPS",
+   "routed": "SNPS",
+   "name": "Synopsys Inc",
+   "cusip": "871607107",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "ITW",
+   "routed": "ITW",
+   "name": "Illinois Tool Works Inc",
+   "cusip": "452308109",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "ECL",
+   "routed": "ECL",
+   "name": "Ecolab Inc",
+   "cusip": "278865100",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "CMI",
+   "routed": "CMI",
+   "name": "Cummins Inc",
+   "cusip": "231021106",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "UPS",
+   "routed": "UPS",
+   "name": "United Parcel Service Inc",
+   "cusip": "911312106",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "DASH",
+   "routed": "DASH",
+   "name": "DoorDash Inc",
+   "cusip": "25809K105",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "TGT",
+   "routed": "TGT",
+   "name": "Target Corp",
+   "cusip": "87612E106",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "CL",
+   "routed": "CL",
+   "name": "Colgate-Palmolive Co",
+   "cusip": "194162103",
+   "weight_pct": 0.19
+  },
+  {
+   "ticker": "ORLY",
+   "routed": "ORLY",
+   "name": "O'Reilly Automotive Inc",
+   "cusip": "67103H107",
+   "weight_pct": 0.18
+  },
+  {
+   "ticker": "CTAS",
+   "routed": "CTAS",
+   "name": "Cintas Corp",
+   "cusip": "172908105",
+   "weight_pct": 0.18
+  },
+  {
+   "ticker": "NSC",
+   "routed": "NSC",
+   "name": "Norfolk Southern Corp",
+   "cusip": "655844108",
+   "weight_pct": 0.18
+  },
+  {
+   "ticker": "LITE",
+   "routed": "LITE",
+   "name": "Lumentum Holdings Inc",
+   "cusip": "55024U109",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "BSX",
+   "routed": "BSX",
+   "name": "Boston Scientific Corp",
+   "cusip": "101137107",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "MNST",
+   "routed": "MNST",
+   "name": "Monster Beverage Corp",
+   "cusip": "61174X109",
+   "weight_pct": 0.17
+  },
+  {
+   "ticker": "TEL",
+   "routed": "TEL",
+   "name": "TE Connectivity PLC",
+   "cusip": "G87052109",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "COR",
+   "routed": "COR",
+   "name": "Cencora Inc",
+   "cusip": "03073E105",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "APD",
+   "routed": "APD",
+   "name": "Air Products and Chemicals Inc",
+   "cusip": "009158106",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "URI",
+   "routed": "URI",
+   "name": "United Rentals Inc",
+   "cusip": "911363109",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "NUE",
+   "routed": "NUE",
+   "name": "Nucor Corp",
+   "cusip": "670346105",
+   "weight_pct": 0.16
+  },
+  {
+   "ticker": "NXPI",
+   "routed": "NXPI",
+   "name": "NXP Semiconductors NV",
+   "cusip": "N6596X109",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "TER",
+   "routed": "TER",
+   "name": "Teradyne Inc",
+   "cusip": "880770102",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "CRH",
+   "routed": "CRH",
+   "name": "CRH PLC",
+   "cusip": "G25508105",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "CTVA",
+   "routed": "CTVA",
+   "name": "Corteva Inc",
+   "cusip": "22052L104",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "FAST",
+   "routed": "FAST",
+   "name": "Fastenal Co",
+   "cusip": "311900104",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "COHR",
+   "routed": "COHR",
+   "name": "Coherent Corp",
+   "cusip": "19247G107",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "MPWR",
+   "routed": "MPWR",
+   "name": "Monolithic Power Systems Inc",
+   "cusip": "609839105",
+   "weight_pct": 0.15
+  },
+  {
+   "ticker": "EBAY",
+   "routed": "EBAY",
+   "name": "eBay Inc",
+   "cusip": "278642103",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "EW",
+   "routed": "EW",
+   "name": "Edwards Lifesciences Corp",
+   "cusip": "28176E108",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "CAH",
+   "routed": "CAH",
+   "name": "Cardinal Health Inc",
+   "cusip": "14149Y108",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "BDX",
+   "routed": "BDX",
+   "name": "Becton Dickinson & Co",
+   "cusip": "075887109",
+   "weight_pct": 0.14
+  },
+  {
+   "ticker": "FIX",
+   "routed": "FIX",
+   "name": "Comfort Systems USA Inc",
+   "cusip": "199908104",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "CIEN",
+   "routed": "CIEN",
+   "name": "Ciena Corp",
+   "cusip": "171779309",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "GWW",
+   "routed": "GWW",
+   "name": "WW Grainger Inc",
+   "cusip": "384802104",
+   "weight_pct": 0.13
+  },
+  {
+   "ticker": "ROK",
+   "routed": "ROK",
+   "name": "Rockwell Automation Inc",
+   "cusip": "773903109",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "ADSK",
+   "routed": "ADSK",
+   "name": "Autodesk Inc",
+   "cusip": "052769106",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "CARR",
+   "routed": "CARR",
+   "name": "Carrier Global Corp",
+   "cusip": "14448C104",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "GRMN",
+   "routed": "GRMN",
+   "name": "Garmin Ltd",
+   "cusip": "H2906T109",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "A",
+   "routed": "A",
+   "name": "Agilent Technologies Inc",
+   "cusip": "00846U101",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "WAB",
+   "routed": "WAB",
+   "name": "Westinghouse Air Brake Technologies Corp",
+   "cusip": "929740108",
+   "weight_pct": 0.12
+  },
+  {
+   "ticker": "ROP",
+   "routed": "ROP",
+   "name": "Roper Technologies Inc",
+   "cusip": "776696106",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "ADM",
+   "routed": "ADM",
+   "name": "Archer-Daniels-Midland Co",
+   "cusip": "039483102",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "WDAY",
+   "routed": "WDAY",
+   "name": "Workday Inc",
+   "cusip": "98138H101",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "OXY",
+   "routed": "OXY",
+   "name": "Occidental Petroleum Corp",
+   "cusip": "674599105",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "FERG",
+   "routed": "FERG",
+   "name": "Ferguson Enterprises Inc",
+   "cusip": "31488V107",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "RSG",
+   "routed": "RSG",
+   "name": "Republic Services Inc",
+   "cusip": "760759100",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "IDXX",
+   "routed": "IDXX",
+   "name": "IDEXX Laboratories Inc",
+   "cusip": "45168D104",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "NKE",
+   "routed": "NKE",
+   "name": "NIKE Inc",
+   "cusip": "654106103",
+   "weight_pct": 0.11
+  },
+  {
+   "ticker": "AZO",
+   "routed": "AZO",
+   "name": "AutoZone Inc",
+   "cusip": "053332102",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "MCHP",
+   "routed": "MCHP",
+   "name": "Microchip Technology Inc",
+   "cusip": "595017104",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "FANG",
+   "routed": "FANG",
+   "name": "Diamondback Energy Inc",
+   "cusip": "25278X109",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "FLEX",
+   "routed": "FLEX",
+   "name": "Flex Ltd",
+   "cusip": "Y2573F102",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "DHI",
+   "routed": "DHI",
+   "name": "DR Horton Inc",
+   "cusip": "23331A109",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "WAT",
+   "routed": "WAT",
+   "name": "Waters Corp",
+   "cusip": "941848103",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "NTAP",
+   "routed": "NTAP",
+   "name": "NetApp Inc",
+   "cusip": "64110D104",
+   "weight_pct": 0.1
+  },
+  {
+   "ticker": "DXCM",
+   "routed": "DXCM",
+   "name": "Dexcom Inc",
+   "cusip": "252131107",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "EXPE",
+   "routed": "EXPE",
+   "name": "Expedia Group Inc",
+   "cusip": "30212P303",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "ODFL",
+   "routed": "ODFL",
+   "name": "Old Dominion Freight Line Inc",
+   "cusip": "679580100",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "STLD",
+   "routed": "STLD",
+   "name": "Steel Dynamics Inc",
+   "cusip": "858119100",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "KVUE",
+   "routed": "KVUE",
+   "name": "Kenvue Inc",
+   "cusip": "49177J102",
+   "weight_pct": 0.09
+  },
+  {
+   "ticker": "CTSH",
+   "routed": "CTSH",
+   "name": "Cognizant Technology Solutions Corp",
+   "cusip": "192446102",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "JBL",
+   "routed": "JBL",
+   "name": "Jabil Inc",
+   "cusip": "466313103",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "HAL",
+   "routed": "HAL",
+   "name": "Halliburton Co",
+   "cusip": "406216101",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "GEHC",
+   "routed": "GEHC",
+   "name": "GE HealthCare Technologies Inc",
+   "cusip": "36266G107",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "KMB",
+   "routed": "KMB",
+   "name": "Kimberly-Clark Corp",
+   "cusip": "494368103",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "VMC",
+   "routed": "VMC",
+   "name": "Vulcan Materials Co",
+   "cusip": "929160109",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "ON",
+   "routed": "ON",
+   "name": "ON Semiconductor Corp",
+   "cusip": "682189105",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "RMD",
+   "routed": "RMD",
+   "name": "ResMed Inc",
+   "cusip": "761152107",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "BIIB",
+   "routed": "BIIB",
+   "name": "Biogen Inc",
+   "cusip": "09062X103",
+   "weight_pct": 0.08
+  },
+  {
+   "ticker": "XYL",
+   "routed": "XYL",
+   "name": "Xylem Inc/NY",
+   "cusip": "98419M100",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "WSM",
+   "routed": "WSM",
+   "name": "Williams-Sonoma Inc",
+   "cusip": "969904101",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "IR",
+   "routed": "IR",
+   "name": "Ingersoll Rand Inc",
+   "cusip": "45687V106",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "CPRT",
+   "routed": "CPRT",
+   "name": "Copart Inc",
+   "cusip": "217204106",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "OTIS",
+   "routed": "OTIS",
+   "name": "Otis Worldwide Corp",
+   "cusip": "68902V107",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "LH",
+   "routed": "LH",
+   "name": "Labcorp Holdings Inc",
+   "cusip": "504922105",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "EXPD",
+   "routed": "EXPD",
+   "name": "Expeditors International of Washington Inc",
+   "cusip": "302130109",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "DOV",
+   "routed": "DOV",
+   "name": "Dover Corp",
+   "cusip": "260003108",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "MLM",
+   "routed": "MLM",
+   "name": "Martin Marietta Materials Inc",
+   "cusip": "573284106",
+   "weight_pct": 0.07
+  },
+  {
+   "ticker": "PPG",
+   "routed": "PPG",
+   "name": "PPG Industries Inc",
+   "cusip": "693506107",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "HSY",
+   "routed": "HSY",
+   "name": "Hershey Co/The",
+   "cusip": "427866108",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "VRSN",
+   "routed": "VRSN",
+   "name": "VeriSign Inc",
+   "cusip": "92343E102",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "EL",
+   "routed": "EL",
+   "name": "Estee Lauder Cos Inc/The",
+   "cusip": "518439104",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "PHM",
+   "routed": "PHM",
+   "name": "PulteGroup Inc",
+   "cusip": "745867101",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "FSLR",
+   "routed": "FSLR",
+   "name": "First Solar Inc",
+   "cusip": "336433107",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "HUBB",
+   "routed": "HUBB",
+   "name": "Hubbell Inc",
+   "cusip": "443510607",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "WST",
+   "routed": "WST",
+   "name": "West Pharmaceutical Services Inc",
+   "cusip": "955306105",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "CF",
+   "routed": "CF",
+   "name": "CF Industries Holdings Inc",
+   "cusip": "125269100",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "ULTA",
+   "routed": "ULTA",
+   "name": "ULTA BEAUTY INC",
+   "cusip": "90384S303",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "VLTO",
+   "routed": "VLTO",
+   "name": "Veralto Corp",
+   "cusip": "92338C103",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "TPR",
+   "routed": "TPR",
+   "name": "Tapestry Inc",
+   "cusip": "876030107",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "CHD",
+   "routed": "CHD",
+   "name": "Church & Dwight Co Inc",
+   "cusip": "171340102",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "FFIV",
+   "routed": "FFIV",
+   "name": "F5 Inc",
+   "cusip": "315616102",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "Q",
+   "routed": "Q",
+   "name": "Qnity Electronics Inc",
+   "cusip": "74743L100",
+   "weight_pct": 0.06
+  },
+  {
+   "ticker": "TPL",
+   "routed": "TPL",
+   "name": "Texas Pacific Land Corp",
+   "cusip": "88262P102",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "CHRW",
+   "routed": "CHRW",
+   "name": "CH Robinson Worldwide Inc",
+   "cusip": "12541W209",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "JBHT",
+   "routed": "JBHT",
+   "name": "JB Hunt Transport Services Inc",
+   "cusip": "445658107",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "CDW",
+   "routed": "CDW",
+   "name": "CDW Corp/DE",
+   "cusip": "12514G108",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "RDDT",
+   "routed": "RDDT",
+   "name": "Reddit Inc",
+   "cusip": "75734B100",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "DD",
+   "routed": "DD",
+   "name": "DuPont de Nemours Inc",
+   "cusip": "26614N201",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "PKG",
+   "routed": "PKG",
+   "name": "Packaging Corp of America",
+   "cusip": "695156109",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "GPC",
+   "routed": "GPC",
+   "name": "Genuine Parts Co",
+   "cusip": "372460105",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "MTD",
+   "routed": "MTD",
+   "name": "Mettler-Toledo International Inc",
+   "cusip": "592688105",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "STE",
+   "routed": "STE",
+   "name": "STERIS PLC",
+   "cusip": "G8473T100",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "TSCO",
+   "routed": "TSCO",
+   "name": "Tractor Supply Co",
+   "cusip": "892356106",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "INCY",
+   "routed": "INCY",
+   "name": "Incyte Corp",
+   "cusip": "45337C102",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "EFX",
+   "routed": "EFX",
+   "name": "Equifax Inc",
+   "cusip": "294429105",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "BBY",
+   "routed": "BBY",
+   "name": "Best Buy Co Inc",
+   "cusip": "086516101",
+   "weight_pct": 0.05
+  },
+  {
+   "ticker": "AVY",
+   "routed": "AVY",
+   "name": "Avery Dennison Corp",
+   "cusip": "053611109",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "IT",
+   "routed": "IT",
+   "name": "Gartner Inc",
+   "cusip": "366651107",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "TRMB",
+   "routed": "TRMB",
+   "name": "Trimble Inc",
+   "cusip": "896239100",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "IEX",
+   "routed": "IEX",
+   "name": "IDEX Corp",
+   "cusip": "45167R104",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "RVTY",
+   "routed": "RVTY",
+   "name": "Revvity Inc",
+   "cusip": "714046109",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "GDDY",
+   "routed": "GDDY",
+   "name": "GoDaddy Inc",
+   "cusip": "380237107",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "MAS",
+   "routed": "MAS",
+   "name": "Masco Corp",
+   "cusip": "574599106",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "ZBRA",
+   "routed": "ZBRA",
+   "name": "Zebra Technologies Corp",
+   "cusip": "989207105",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "PTC",
+   "routed": "PTC",
+   "name": "PTC Inc",
+   "cusip": "69370C100",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "WY",
+   "routed": "WY",
+   "name": "Weyerhaeuser Co",
+   "cusip": "962166104",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "FICO",
+   "routed": "FICO",
+   "name": "Fair Isaac Corp",
+   "cusip": "303250104",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "NDSN",
+   "routed": "NDSN",
+   "name": "Nordson Corp",
+   "cusip": "655663102",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "AKAM",
+   "routed": "AKAM",
+   "name": "Akamai Technologies Inc",
+   "cusip": "00971T101",
+   "weight_pct": 0.04
+  },
+  {
+   "ticker": "TYL",
+   "routed": "TYL",
+   "name": "Tyler Technologies Inc",
+   "cusip": "902252105",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "GNRC",
+   "routed": "GNRC",
+   "name": "Generac Holdings Inc",
+   "cusip": "368736104",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "ALB",
+   "routed": "ALB",
+   "name": "Albemarle Corp",
+   "cusip": "012653101",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "RL",
+   "routed": "RL",
+   "name": "Ralph Lauren Corp",
+   "cusip": "751212101",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "DECK",
+   "routed": "DECK",
+   "name": "Deckers Outdoor Corp",
+   "cusip": "243537107",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "CSGP",
+   "routed": "CSGP",
+   "name": "CoStar Group Inc",
+   "cusip": "22160N109",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "CRL",
+   "routed": "CRL",
+   "name": "Charles River Laboratories International Inc",
+   "cusip": "159864107",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "FDXF",
+   "routed": "FDXF",
+   "name": "Fedex Freight Holding Co Inc",
+   "cusip": "314352105",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "ALLE",
+   "routed": "ALLE",
+   "name": "Allegion plc",
+   "cusip": "G0176J109",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "COO",
+   "routed": "COO",
+   "name": "Cooper Cos Inc/The",
+   "cusip": "216648501",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "CLX",
+   "routed": "CLX",
+   "name": "Clorox Co/The",
+   "cusip": "189054109",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "TECH",
+   "routed": "TECH",
+   "name": "Bio-Techne Corp",
+   "cusip": "09073M104",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "LULU",
+   "routed": "LULU",
+   "name": "Lululemon Athletica Inc",
+   "cusip": "550021109",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "MKC",
+   "routed": "MKC",
+   "name": "McCormick & Co Inc/MD",
+   "cusip": "579780206",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "SWKS",
+   "routed": "SWKS",
+   "name": "Skyworks Solutions Inc",
+   "cusip": "83088M102",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "LII",
+   "routed": "LII",
+   "name": "Lennox International Inc",
+   "cusip": "526107107",
+   "weight_pct": 0.03
+  },
+  {
+   "ticker": "BLDR",
+   "routed": "BLDR",
+   "name": "Builders FirstSource Inc",
+   "cusip": "12008R107",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "AOS",
+   "routed": "AOS",
+   "name": "A O Smith Corp",
+   "cusip": "831865209",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "TTD",
+   "routed": "TTD",
+   "name": "Trade Desk Inc/The",
+   "cusip": "88339J105",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "ROL",
+   "routed": "ROL",
+   "name": "Rollins Inc",
+   "cusip": "775711104",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "PNR",
+   "routed": "PNR",
+   "name": "Pentair PLC",
+   "cusip": "G7S00T104",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "ALGN",
+   "routed": "ALGN",
+   "name": "Align Technology Inc",
+   "cusip": "016255101",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "PODD",
+   "routed": "PODD",
+   "name": "Insulet Corp",
+   "cusip": "45784P101",
+   "weight_pct": 0.02
+  },
+  {
+   "ticker": "2602335D",
+   "routed": "2602335D",
+   "name": "TPG Inc",
+   "cusip": "BBG01Y2F01K3",
+   "weight_pct": 0.0
+  },
+  {
+   "ticker": "003654100CVR",
+   "routed": "003654100CVR",
+   "name": "ABIOMED INC",
+   "cusip": "003654100CVR",
+   "weight_pct": 0.0
+  }
+ ]
+}

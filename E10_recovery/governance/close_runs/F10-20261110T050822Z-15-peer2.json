@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_f98_store_writes.py::test_no_standing_loop_rewrites_a_store_in_place` reads red since code commit 8d99d74de8 by adaptive-apex-oneclick-prod-6c (F140-CLOSE-COST)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F10-LOOP-COST-INPUT close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit 8d99d74de8 of adaptive-apex-oneclick-prod-6c (F140-CLOSE-COST); probes 35:red, 0:green, 17:green, 26:green, 30:green, 32:red, 31:red, 30:green, 31:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F140-CLOSE-COST"
+}

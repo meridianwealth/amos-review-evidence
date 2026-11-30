@@ -1,0 +1,9 @@
+fee tiers read PER PAIR: 3 of 3 priced by the venue
+  taker 80.0 / maker 40.0 bps: 3 pair(s)
+  3/3  last SOL-USD spread 2.73 bps
+
+measured 3 instruments · not listed 0 · sample failures 0
+quoted spread bps: median 0.338  p10 0.016  p90 2.726  max 2.726
+exactly zero (would be refused): 0
+cannot absorb USD 1,000 on the visible book: 0
+-> data\health\per_instrument_cost.jsonl

@@ -1,0 +1,9 @@
+HANDOFF CHECK F119-S28-RELEASE-FLOW (session adaptive-apex-oneclick-prod-8a, HEAD 4fd58857): FAIL
+  BAD R  open row(s) ['CL-643']
+  ok  B  board DONE
+  ok  T  794 file(s) pass but for 4 red(s) another OPEN fault owns (R-F91-7): tests/test_46_7_not_satisfiable.py::test_no_module_computes_a_precision_or_recall_figure [red at HEAD and in the live tree] -> CL-630 (F149-AGENT-ROLE-REGISTRY, ok); tests/test_addendum_citations_are_quote_verified.py::test_every_code_path_the_newest_addendum_names_resolves [red at HEAD and in the live tree] -> CL-581 (F45-CITATION-ARTIFACTS-PATH, ok); tests/test_r24_proposal_legs.py::test_the_nonconforming_note_count_only_falls_and_no_note_regresses [red at HEAD and in the live tree] -> CL-322 (F74-STANDING-REDS-UNOWNED, LEGACY); tests/test_f49_windowed_rho.py::test_the_gate_artifact_is_green_with_every_plant_red [red at HEAD and in the live tree] -> CL-582 (F49-SAME-DAY-RHO-PROXY, ok)
+  ok  A  addendum 1118, 2 cited commit(s) at HEAD
+  ok  L  5 line(s), each tagged
+  ok  H  report received 2026-11-10
+  BAD G  NOT RUN: R already failed, so the close cannot pass; G runs when every other check passes
+NOT CLOSED: F119-S28-RELEASE-FLOW stays OPEN to adaptive-apex-oneclick-prod-8a — finish what is listed above

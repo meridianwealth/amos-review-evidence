@@ -1,0 +1,3 @@
+usage: loop_shared_watch.py [-h] (--once | --continuous) [--root ROOT]
+                            [--interval-seconds INTERVAL_SECONDS]
+loop_shared_watch.py: error: one of the arguments --once --continuous is required

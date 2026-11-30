@@ -1,0 +1,11 @@
+HANDOFF CHECK F148-CONTINUITY-SPINE (session adaptive-apex-oneclick-prod-6c, HEAD 69a2b2bb): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_46_7_not_satisfiable.py::test_no_module_computes_a_precision_or_recall_figure [red at HEAD and in the live tree]; excuse REFUSED - tests/test_46_7_not_satisfiable.py::test_no_module_computes_a_precision_or_recall_figure: CL-630 NOT_EXACT
+  ok  A  addendum 1121, 3 cited commit(s) at HEAD
+  ok  L  4 line(s), each tagged
+  ok  H  report received 2026-11-10
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_46_7_not_satisfiable.py::test_no_module_computes_a_precision_or_recall_figure over 49 commit(s) (3 code, 46 vault)
+RED CAUSE {"candidates": [], "cluster": "F149-AGENT-ROLE-REGISTRY", "commit": "19007f01966964f1ea3f0dcc0530c5eb3760e4b4", "evidence": "turned red by code commit 19007f0196 of adaptive-apex-oneclick-prod-3d (F149-AGENT-ROLE-REGISTRY); refined from the selected commit 4130af0e3a over 12 unselected commits", "kind": "test", "label": "PEER", "probes": ["49:red", "49:unlinked red", "0:green", "24:green", "36:green", "42:red", "39:red", "37:green", "38:green", "38:green", "39:red", "refine 6:green", "refine 9:green", "refine 10:green", "refine 11:red", "refine 10:green", "refine 11:red"], "red": "tests/test_46_7_not_satisfiable.py::test_no_module_computes_a_precision_or_recall_figure", "repo": "code", "session": "adaptive-apex-oneclick-prod-3d"}
+NOT CLOSED: F148-CONTINUITY-SPINE stays OPEN to adaptive-apex-oneclick-prod-6c — finish what is listed above

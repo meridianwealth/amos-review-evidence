@@ -1,0 +1,43 @@
+  seeded BTC-USD  5973 bars, last 2026-11-18
+  seeded BTC-USD/USD-DEFLATED5973 bars, last 2026-11-18
+  seeded ETH-USD  4121 bars, last 2026-11-17
+  seeded ETH-USD/USD-DEFLATED4121 bars, last 2026-11-17
+  seeded ADA-USD  3334 bars, last 2026-11-17
+  seeded ADA-USD/USD-DEFLATED3334 bars, last 2026-11-17
+  seeded ATOM-USD 2805 bars, last 2026-11-17
+  seeded ATOM-USD/USD-DEFLATED2805 bars, last 2026-11-17
+  seeded AVAX-USD 2294 bars, last 2026-11-17
+  seeded AVAX-USD/USD-DEFLATED2294 bars, last 2026-11-17
+  seeded DOT-USD  2280 bars, last 2026-11-17
+  seeded DOT-USD/USD-DEFLATED2280 bars, last 2026-11-17
+  seeded LINK-USD 3346 bars, last 2026-11-17
+  seeded LINK-USD/USD-DEFLATED3346 bars, last 2026-11-17
+  seeded SOL-USD  2412 bars, last 2026-11-17
+  seeded SOL-USD/USD-DEFLATED2412 bars, last 2026-11-17
+  seeded XLM-USD  4487 bars, last 2026-11-17
+  seeded XLM-USD/USD-DEFLATED4487 bars, last 2026-11-17
+  seeded XRP-USD  4853 bars, last 2026-11-17
+  seeded XRP-USD/USD-DEFLATED4853 bars, last 2026-11-17
+  seed stitch: widest gap 2 day(s) between the EOD cache and today, recorded per row as seed_gap_days
+  polling every 60s -> regime_loop_calls.jsonl
+
+  02:17:33  ADA-USD  LOW_VOLATILITY_RANGE  px=0.15         as_of=2026-11-17
+  02:17:33  ATOM-USD VOLATILE_DRAWDOWN     px=1.30         as_of=2026-11-17
+  02:17:33  AVAX-USD VOLATILE_DRAWDOWN     px=7.00         as_of=2026-11-17
+  02:17:33  DOT-USD  VOLATILE_DRAWDOWN     px=0.71         as_of=2026-11-17
+  02:17:33  ETH-USD  LOW_VOLATILITY_RANGE  px=1774.21      as_of=2026-11-17
+  02:17:33  LINK-USD VOLATILE_DRAWDOWN     px=9.02         as_of=2026-11-17
+  02:17:33  SOL-USD  LOW_VOLATILITY_RANGE  px=73.37        as_of=2026-11-17
+  02:17:33  BTC-USD  LOW_VOLATILITY_RANGE  px=62763.70     as_of=2026-11-18
+  02:17:33  XLM-USD  LOW_VOLATILITY_RANGE  px=0.14         as_of=2026-11-17
+  02:17:33  XRP-USD  LOW_VOLATILITY_RANGE  px=0.96         as_of=2026-11-17
+  02:17:33  ADA-USD/USD-DEFLATEDLOW_VOLATILITY_RANGE  px=0.01         as_of=2026-11-17
+  02:17:33  ATOM-USD/USD-DEFLATEDVOLATILE_DRAWDOWN     px=0.04         as_of=2026-11-17
+  02:17:33  AVAX-USD/USD-DEFLATEDVOLATILE_DRAWDOWN     px=0.24         as_of=2026-11-17
+  02:17:33  DOT-USD/USD-DEFLATEDVOLATILE_DRAWDOWN     px=0.02         as_of=2026-11-17
+  02:17:33  ETH-USD/USD-DEFLATEDLOW_VOLATILITY_RANGE  px=59.90        as_of=2026-11-17
+  02:17:33  LINK-USD/USD-DEFLATEDVOLATILE_DRAWDOWN     px=0.30         as_of=2026-11-17
+  02:17:33  SOL-USD/USD-DEFLATEDLOW_VOLATILITY_RANGE  px=2.48         as_of=2026-11-17
+  02:17:33  BTC-USD/USD-DEFLATEDLOW_VOLATILITY_RANGE  px=2118.96      as_of=2026-11-18
+  02:17:33  XLM-USD/USD-DEFLATEDLOW_VOLATILITY_RANGE  px=0.00         as_of=2026-11-17
+  02:17:33  XRP-USD/USD-DEFLATEDLOW_VOLATILITY_RANGE  px=0.03         as_of=2026-11-17

@@ -1,0 +1,31 @@
+{
+ "board": "Dow Jones Islamic Market via Wahed UMMA",
+ "source": "UMMA holdings (stockanalysis.com listing of fund-published data), live-verified 2026-09-09; top-25 by weight \u2014 mostly non-US listings (KRX/TYO/SWX/LON...), stored verbatim; only plain US-route tickers are admissible until non-US equity data routes exist",
+ "verified_on": "2026-09-09",
+ "tickers": [
+  "KRX:005930",
+  "KRX:000660",
+  "TSM",
+  "AMS:ASML",
+  "TSX:CSU",
+  "SWX:ROP",
+  "ETR:IFX",
+  "LON:ULVR",
+  "SWX:NOVN",
+  "LON:AZN",
+  "TYO:8035",
+  "TYO:6981",
+  "SWX:NESN",
+  "ASX:BHP",
+  "ETR:SAP",
+  "EPA:SU",
+  "TYO:6098",
+  "TYO:6857",
+  "TYO:6501",
+  "SWX:ABBN",
+  "CPH:NOVO.B",
+  "SWX:CFR",
+  "TSX:SU",
+  "EPA:AI"
+ ]
+}

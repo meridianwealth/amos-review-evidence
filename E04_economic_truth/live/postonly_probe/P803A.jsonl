@@ -1,0 +1,132 @@
+{"acts": ["expire", "cancel", "match", "touch"], "kind": "start", "run_id": "P803A", "t": 1795191010.7432094}
+{"act": "expire", "ask": 45315.2, "bid": 45298.8, "kind": "touch", "run_id": "P803A", "t": 1795191010.764342}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191010.7953174, "timeout_s": 60}
+{"kind": "intent", "ref": "P803A-expire", "request": {"expire_after_s": 300, "order_type": "LIMIT", "post_only": true, "price": 43033.8, "quantity": 0.00015447, "side": "BUY", "symbol": "BTC-GBP", "tif": "GTD"}, "run_id": "P803A", "t": 1795191010.798101}
+{"answer": {"order_id": "h:014975a4841e", "status": "SUBMITTED"}, "kind": "submit_answer", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191010.8252218}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191010.8809142, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191025.925586, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191025.9471414, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191040.9693072, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191040.9904304, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191056.0142236, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191056.447549, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191071.5883322, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191071.6114578, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191086.6338449, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191086.6569715, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191101.680391, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191101.7022226, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191116.7227705, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191116.7517414, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191131.7871704, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191131.8202379, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191146.849431, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191146.872351, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191161.8952236, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191161.916882, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191176.9366882, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191177.358743, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191192.3832982, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191192.406205, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191207.4307191, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191207.4524302, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191222.4766092, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191222.7995596, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191237.8211095, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191237.8428566, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191252.866086, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191252.89023, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191267.9114816, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191267.9333792, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191283.0205252, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191283.0456266, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191298.0678148, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191298.0904896, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-expire", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191313.115417, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-expire", "run_id": "P803A", "t": 1795191313.1919014, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "expired", "reason": null, "ref": "P803A-expire", "state": "expired"}}
+{"act": "expire", "kind": "act_end", "named": true, "run_id": "P803A", "state": "expired", "t": 1795191313.1951022}
+{"act": "cancel", "ask": 45556.1, "bid": 45527.9, "kind": "touch", "run_id": "P803A", "t": 1795191313.2129326}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191313.2483945, "timeout_s": 60}
+{"kind": "intent", "ref": "P803A-cancel", "request": {"order_type": "LIMIT", "post_only": true, "price": 43251.5, "quantity": 0.00015365, "side": "BUY", "symbol": "BTC-GBP", "tif": "GTC"}, "run_id": "P803A", "t": 1795191313.252558}
+{"answer": {"order_id": "h:ab5fd5b1e1d4", "status": "SUBMITTED"}, "kind": "submit_answer", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191313.285559}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191313.368757, "view": null}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191328.3902733, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191328.4136548, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191343.4446578, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191343.4672525, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191358.5245764, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191358.5463169, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191373.5744033, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191373.5973175, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191388.6183853, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191388.6425807, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191403.6663585, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191403.6899085, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191418.7143772, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191418.7364705, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191433.757624, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191433.7786963, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191448.8039455, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191448.825782, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191463.849443, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191463.8719513, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191478.9008656, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191478.9335022, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191493.9568129, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191493.9854832, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191509.0075634, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191509.0299063, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191524.0516298, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191524.0779934, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191539.099564, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191539.4190054, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191554.4476964, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191554.4701347, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191569.494243, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191569.5183413, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191584.543719, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191584.724827, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191599.7487562, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191599.7729976, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191614.7966535, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191614.822864, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "cancel_answer", "ref": "P803A-cancel", "result": "canceled", "run_id": "P803A", "t": 1795191614.8449757}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191614.8698971, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-cancel", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191629.8915124, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-cancel", "run_id": "P803A", "t": 1795191629.9560888, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "canceled", "reason": "User requested", "ref": "P803A-cancel", "state": "canceled"}}
+{"act": "cancel", "kind": "act_end", "named": true, "run_id": "P803A", "state": "canceled", "t": 1795191629.9597046}
+{"act": "match", "ask": 45304.0, "bid": 45302.6, "kind": "touch", "run_id": "P803A", "t": 1795191629.982241}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191630.0275183, "timeout_s": 60}
+{"kind": "intent", "ref": "P803A-match", "request": {"order_type": "LIMIT", "post_only": true, "price": 45304.0, "quantity": 0.00015451, "side": "BUY", "symbol": "BTC-GBP", "tif": "GTC"}, "run_id": "P803A", "t": 1795191630.0305355}
+{"answer": {"order_id": "h:761d75ca3da5", "status": "SUBMITTED"}, "kind": "submit_answer", "ref": "P803A-match", "run_id": "P803A", "t": 1795191630.0574267}
+{"kind": "found", "ref": "P803A-match", "run_id": "P803A", "t": 1795191630.1332185, "view": null}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191645.159054, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-match", "run_id": "P803A", "t": 1795191645.235436, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "canceled", "reason": "Post only order", "ref": "P803A-match", "state": "canceled"}}
+{"act": "match", "kind": "act_end", "named": true, "run_id": "P803A", "state": "accepted_then_canceled", "t": 1795191645.2395122}
+{"act": "touch", "ask": 45246.6, "bid": 45244.8, "kind": "touch", "run_id": "P803A", "t": 1795191645.2581706}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191645.2836497, "timeout_s": 60}
+{"kind": "intent", "ref": "P803A-touch", "request": {"expire_after_s": 300, "order_type": "LIMIT", "post_only": true, "price": 45244.8, "quantity": 0.0001547, "side": "BUY", "symbol": "BTC-GBP", "tif": "GTD"}, "run_id": "P803A", "t": 1795191645.291407}
+{"answer": {"order_id": "h:dfd96cc5a191", "status": "SUBMITTED"}, "kind": "submit_answer", "ref": "P803A-touch", "run_id": "P803A", "t": 1795191645.3140564}
+{"kind": "found", "ref": "P803A-touch", "run_id": "P803A", "t": 1795191645.444909, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-touch", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191660.4702353, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-touch", "run_id": "P803A", "t": 1795191660.492026, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-touch", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191675.5181456, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-touch", "run_id": "P803A", "t": 1795191675.5421343, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-touch", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191690.6138709, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-touch", "run_id": "P803A", "t": 1795191690.8864324, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-touch", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191705.912406, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-touch", "run_id": "P803A", "t": 1795191706.003284, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-touch", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191721.031477, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-touch", "run_id": "P803A", "t": 1795191721.28031, "view": {"avg_price": 45244.7, "cost": 6.99937, "fee": 0.028, "filled_qty": 0.0001547, "maker": null, "raw_status": "closed", "reason": null, "ref": "P803A-touch", "state": "filled"}}
+{"act": "touch", "kind": "act_end", "named": true, "run_id": "P803A", "state": "filled", "t": 1795191721.2841454}
+{"act": "unwind", "ask": 45237.0, "bid": 45201.5, "kind": "touch", "run_id": "P803A", "t": 1795191721.3051379}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191721.330286, "timeout_s": 60}
+{"kind": "intent", "ref": "P803A-unwind-post", "request": {"order_type": "LIMIT", "post_only": true, "price": 45237.0, "quantity": 0.0001547, "side": "SELL", "symbol": "BTC-GBP", "tif": "GTC"}, "run_id": "P803A", "t": 1795191721.33417}
+{"answer": {"order_id": "h:6759941503a6", "status": "SUBMITTED"}, "kind": "submit_answer", "ref": "P803A-unwind-post", "run_id": "P803A", "t": 1795191721.3581328}
+{"kind": "found", "ref": "P803A-unwind-post", "run_id": "P803A", "t": 1795191721.423341, "view": null}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191736.445185, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-unwind-post", "run_id": "P803A", "t": 1795191736.467967, "view": {"avg_price": null, "cost": 0.0, "fee": 0.0, "filled_qty": 0.0, "maker": null, "raw_status": "open", "reason": null, "ref": "P803A-unwind-post", "state": "open"}}
+{"kind": "deadman_armed", "run_id": "P803A", "t": 1795191751.4896355, "timeout_s": 60}
+{"kind": "found", "ref": "P803A-unwind-post", "run_id": "P803A", "t": 1795191751.5554237, "view": {"avg_price": 45236.9, "cost": 6.99816, "fee": 0.028, "filled_qty": 0.0001547, "maker": null, "raw_status": "closed", "reason": null, "ref": "P803A-unwind-post", "state": "filled"}}
+{"kind": "deadman_disarmed", "run_id": "P803A", "t": 1795191751.5788703}
+{"acts": [["expire", "expired"], ["cancel", "canceled"], ["match", "accepted_then_canceled"], ["touch", "filled"]], "findings": [], "held": 0.0, "kind": "end", "orders_sent": 5, "run_id": "P803A", "stop_reason": "all four acts done", "stranded": false, "t": 1795191751.583893}

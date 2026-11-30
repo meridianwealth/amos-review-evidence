@@ -1,0 +1,186 @@
+no open tickets
+
+conditional rulings WATCHED, not asked (0) — owed the moment the trigger holds:
+
+rulings DEFERRED to an occasion (1) - ruled, not asked, not handed; raise each when its occasion comes:
+  CL-221: the futures eligibility question, raised again by the assistant once the first strategies are promoted to T2 and Stage 1 is exited (scripts/score_milestone.py reads the exit; decla
+
+OWED IN PROSE, ON NO RULINGS LINE (111) — route each: a dated note whose RULINGS line raises it, or *Dated note <date> (<who>) — <id> RULED / NOT OWED / CARRIED BY ADD-M: <quote>.*
+  ADD-537.p3096af: That is a true statement about trading fx in USD 1,000 clips, not a defect - but it is a conclusion resting on a value its own file calls a placeholder, so it is Hussain's to rule, not mine.
+  ADD-547.pcbdf2f: Blocked on: Hussain's ruling on the proposal (the research note §6 gives its shape).
+  ADD-567.p5d41e7: Needs a ruling on the planted strengths and where power is owed (H2's applied), then the §46.3 repair.
+  ADD-572.p22a183: Recommendation, Hussain's to rule (§51 amendment to R-CL-15): retire drawdown_envelope as a gate-1 door — seven doors — keeping the calculated limit as the stop-out it is.
+  ADD-665.p183ea2: The sizing framework is NOT ruled.
+  ADD-665.p49049c: L still OWED). After the multi-strategy risk research and its break-test (scratchpad portfolio_risk_research.md
+  ADD-665.p8fdb9e: L itself is a BLANK BRACKET and is not ruled
+  ADD-665.pfc9a9b: no single-instrument strategy can reach confirmatory power at the SESOI (59 to 2,093 holdout years), so whether §18's label applies to new strategies only is owed a ruling.
+  ADD-665.pfe076c: Still owed, each a separate question: the shape assignments for the 10 unmapped families (draft: scripts/loop_background.py KU_HYPS, which already gives them shapes, an R4(a) contradiction with the ma
+  ADD-665.p85a27c: Still owed: the retention rule (proposal 2: drop 0.70 for the pass-at-decision-but-fail-at-+15m flip
+  ADD-665.p4ac8cd: Still owed: CL-39 sub-ruling 7 (FX strategies that need volume), CL-41's two rulings, and CL-65's two follow-ups (the 25 bps minimum net edge
+  ADD-665.p80593c: and a measurement correction is registered like a fee change, so as-ofs before 2026-09-29 resolve the refuted 20.37, which is raised for Hussain as a design question.
+  ADD-665.pb49025: With CL-39's seven sub-rulings and CL-41 still owed, F03's build may proceed on CL-39 and CL-40.
+  ADD-665.p0da9f5: CL-41 (i) still OWED. Evidence: the required-depth research and break-test (scripts/mc_cl41_required_depth.py, artifacts/cl41_required_depth_2026-10-09/, GREEN, 7 of 7 invariants, 6 plants RED).
+  ADD-665.pf55392: Still owed under CL-39: keeping the discarded Binance OHLCV fields (question 5), and martingale_dca's shape review.
+  ADD-665.pd45891: Still owed under CL-39: martingale_dca's shape review (CL-30).
+  ADD-672.pd91f20: That is CL-105's mechanism, and its routing is Hussain's to rule.
+  ADD-672.paa6bf6: L09 CR-SCREEN-CORE takes 189, whose YES ruling cell is kept because the spec answer is still owed.
+  ADD-672.p5213ee: RAISED for Hussain, not logged: a measurement CORRECTION is registered like a genuine fee CHANGE, as a new effective-dated version.
+  ADD-691.p785fd1: A tighter margin is a trade of fills against sensitivity, and so it is Hussain's call.
+  ADD-702.p21fea0: LEFTOVERS: - whether means the creation pass (what the code counts) or survival in the forward stage (the spec's word ) — LIMIT — a separate question for Hussain, named in the research note §6, not ra
+  ADD-706.p8aa6d1: the alternative is to keep W. Hussain's to rule.
+  ADD-727.p6e6855: So by the rule fixed beforehand, no statistic change is recommended and S0 stays. Recommended instead, post-hoc and Hussain's to rule: an addition-only membership act is never a never-fall FALL, with 
+  ADD-748.p4e29c6: Moving them is a NEW NUMBER in a decision path — the drill's step-6 HALT class — so they are CL-279 (F47 HELD-BOOK-SERIES-KEY, K04, Needs a ruling YES, logged through the door), not this fold.
+  ADD-749.p63c811: the closing act is RAISED for Hussain.
+  ADD-773.pf0b170: the ruled event it also needs is CL-314, Needs a ruling YES, before Hussain).
+  ADD-777.pdb9d92: LEFTOVERS: CL-308 — MXNZAR.FOREX's daily file carries a 1000x vendor unit step on 2025-05-02 and its reverse on 2026-10-12, and g4's held book weights S-BG-7900 on it with no data guard (F03, needs a 
+  ADD-791.pa405ea: R-CL244-9 is NOT ruled: he asked what the probe is for before deciding.
+  ADD-795.p0387d4: CL-314 (the ruled event and its nightly condition, F91's row) is NOT ruled and is on amos-assistant's presentation queue.
+  ADD-811.pa0b6c5: LEFTOVERS: - CL-329 — creation's fx floor _fx_commission_floor_bps keeps the add form (8.4 against 8.0 bps a round trip at USD 5,000), pinned at 8.4 by three tests in tests/test_cell_cost.py (F10, pro
+  ADD-860.p2e87be: Logged through the door: CL-380 (K05, into F27, Needs a ruling YES): F27's default gate cannot read GREEN — its HEALTHY draft carries no owner_module (the rule landed in 6cfdbd56, 2026-10-08) and its 
+  ADD-861.p008c9e: Logged through the door as CL-381 (K05, new cluster F110-LEARNED-GATE-CR007, Needs a ruling YES
+  ADD-862.pb5d19b: Both read Needs a ruling , so the cluster is not DONE until each is built or its holder named.
+  ADD-868.p9fbfa0: What was presented. prod-49's solved proposal for CL-380 (F27, K05, Needs a ruling YES), saved from its scratchpad as CL380_proposal.md with CL380_proposed_patch.diff.
+  ADD-873.p487036: Refusing those would re-queue up to 20 rows on his sitting, so it logged CL-384 (F35, K05, Needs a ruling YES) with three options: widen the refusal, keep the fallback, or refuse only from a dated cut
+  ADD-873.p707a95: CL-384 itself is NOT ruled: its three options (widen the refusal, keep the fallback, refuse from a dated cut) remain his, to be put to him researched and break-tested.
+  ADD-876.p77c372: - The wider refusal would re-queue up to 20 rows on the sitting, so it is Hussain's: logged as CL-384 (F35, Needs a ruling YES).
+  ADD-878.pea87bc: CL-385 logged through the door into a new cluster F112-RELEASE-INTERPRETER-ISOLATION (Needs a ruling YES).
+  ADD-887.pccd0dc: The claim was first taken with --no-ruling-check because that cell still read Needs a ruling, then re-taken without it once the cell was recorded.
+  ADD-887.p5af70a: First, CL-330's cell still read Needs a ruling until amos-assistant recorded 838 on it.
+  ADD-887.pbd0931: Second, the cluster's newly logged CL-398 (Kraken, Needs a ruling YES) blocks claims, while CL-330's own build is fully ruled.
+  ADD-909.p2abaf4: Logged as CL-403 through the door: Needs a ruling YES, cluster F93, class K00:venue, vault 272dc51.
+  ADD-926.pe2008d: - Logged through the door as CL-430 (K00:measured, cluster F02, owned by prod-49, Needs a ruling YES), vault row at open-items.md line 1014.
+  ADD-926.p5e3fce: LEFTOVERS: - CL-430 — LIMIT — logged through the door, Needs a ruling YES, Hussain's choice on R-CL409-1's content
+  ADD-937.pf62360: Needs a ruling because it adds a step to the ratified close of addendum 733).
+  ADD-938.p1a89ce: The suite half of CL-425 remains a question for Hussain when prod-07 raises it with its research.
+  ADD-945.pa1e8cb: Logged as CL-416 (F14, K11, Needs a ruling YES).
+  ADD-948.p15fcec: That fallback is CL-384's (F111, Needs a ruling YES)
+  ADD-969.p750fe1: That is logged as CL-439 (K14, F10, Needs a ruling YES): measuring the majors' books would move ETH and SOL off the interim, a drop in a money-path charge.
+  ADD-969.pf43364: Fixed inside this diff (the leftovers rule), logged as CL-440 (K05, Needs a ruling no).
+  ADD-979.pc4041c: LEFTOVERS: the list is a frozen declaration that the next ruling moving a gate's state must update — LIMIT — an entry needs a ruling id, and G names a stale entry whose gate went GREEN LEFTOVERS: F75'
+  ADD-980.p807012: LEFTOVERS: the hook reads the command text, not the program — LIMIT — a script that runs git itself evades it, and the nightly and the sandbox are the backstop LEFTOVERS: the benchmark rule is dormant
+  ADD-1016.pbbdad9: Authority. CL-479's cell reads Needs a ruling YES, so the claim refused ( ).
+  ADD-1016.p77e967: Its conditions are kept: - option (3) and the OTC question are open questions FOR HUSSAIN, and nothing is built on them
+  ADD-1017.pce1841: The claim was taken with the ruling check off, because CL-475 (and later CL-488) read Needs a ruling YES and a blocked cluster holds no claim.
+  ADD-1017.p63f925: removing it multiplies sweeps a day and so trials a day, under a budget that measures its own output (CL-488, logged through the door this session, K05, Needs a ruling YES).
+  ADD-1018.p02d6da: Rulings. - Why the ruling block was bypassed. CL-473's cell read Needs a ruling YES, and tools/fold_claim.py refuses a ruling-blocked cluster.
+  ADD-1018.p74be61: Logged through the door (tools/log_fault.py, both held by amos-assistant for Hussain's hand): - CL-485 (K05, new cluster F124-RSI-FORM, Needs a ruling YES): r_rsi's docstring says Wilder's RSI and its
+  ADD-1020.pd08c34: Rulings. - Why the ruling block was bypassed. CL-481's cell reads Needs a ruling YES, and tools/fold_claim.py refuses a ruling-blocked cluster.
+  ADD-1024.p2127f7: logged 2026-10-30 from the live-review session: the creation loop runs serially and needs a ruling on daily trial budgets and the shared vendor budget) and CL-488 (logged by prod-2f in the F07 build, 
+  ADD-1026.p7808ab: The two count defects are not ruled here: they are door rows on Hussain's word.
+  ADD-1025.pa7d9bf: The claim was refused while CL-480's cell read Needs a ruling YES, so this session researched the two rulings, routed them to amos-assistant and held the build in its scratchpad.
+  ADD-1025.pb21c4f: Logged through the door, Needs a ruling YES, in F16.
+  ADD-1036.p181c53: Found in the build, logged through the door (vault 931fdb63): - CL-503 (K09, F10, owned by this session, Needs a ruling no).
+  ADD-1036.p81153a: - CL-504 (K14, Needs a ruling YES).
+  ADD-1040.p4c2aca: logged 2026-11-02 by prod-7a from the F28 build's decline re-read, K-class SCENARIOS, Needs a ruling YES): adaptive_apex/scenarios/apex_harness_m11.py j1_1_oracle reads ANY order with order_size_gbp >
+  ADD-1043.pe1e9de: K03, Needs a ruling YES): the daily digest and the bot's read-only commands render nothing of the live release's activity, although the creation funnel, the judgement record, the forward exposure read
+  ADD-1033.pe6bdf9: Its cell reads Needs a ruling no.
+  ADD-1044.pac053f: Needs a ruling YES): five creation strategies in T1 paper (S-BG-8878 ABBN.SW, S-BG-10385 009150.KO, S-BG-12567 DPLM.LSE, S-BG-14325 MCK.US, S-BG-15164 PSO.US) are REFUSED at T2 because no cost schedul
+  ADD-1045.p2ca47a: logged 2026-10-16 in the F81 build, Needs a ruling YES): the pre-registered closer for the US spread point, the IBKR quote sampler on a stratified US subset, cannot produce a COUNTED sample on this ac
+  ADD-1056.p28acaf: Needs a ruling YES on two questions).
+  ADD-1056.p1f2f02: (vi) question (b), whether an a-priori delay bound may stand in for the measured one until 29 fills exist per venue and leg, is NOT ruled by this act and is presented next.
+  ADD-1056.p6997e0: LEFTOVERS: question (b) of CL-517, the delay bound, is still owed and is presented next — RULING CL-517 LEFTOVERS: the US-equity leg of the first scope waits on CL-286's feed being enabled by Hussain,
+  ADD-1063.p2ac5fc: Question (ii), how a decision whose delay bound exceeds its bar is priced, is NOT ruled by this act and is presented next.
+  ADD-1063.p05cee6: LEFTOVERS: question (ii) of CL-521 is still owed and is presented next — RULING CL-521 LEFTOVERS: the scheduler build lands under F132 (prod-8a's hand) while the row CL-521 sits in F131 on the board, 
+  ADD-1065.p04eb58: that time-in-force is not ruled anywhere and is a named gap, to be ruled with R-CL521-1's order module before any sub-day strategy goes live, and if ruled otherwise this ruling is re-read, not silentl
+  ADD-1066.p67edc2: The assistant, by its own rule that a ruling arriving through another session is a report and not the record, put the same question to him in this session in plain terms: five names trading without a 
+  ADD-1066.p97b4db: (vi) the OTHER half of CL-529, that the refusals and the registration-needs list reached no one, is NOT ruled by this act and stays the row's open build (the baseline-shelf release of addendum 1036 al
+  ADD-1075.p2c7362: (vii) the separate station-versus-book finding is NOT ruled here: it is recorded for Hussain and is prod-92's to log through the door as its own fault if it survives a read against addendum 814's meth
+  ADD-1078.pcd85a5: Logged through the door to F12 as CL-559, Needs a ruling YES.
+  ADD-1080.pa8eea1: The claim for this note and the CLAUDE.md pointer was taken with --no-ruling-check, because CL-565, logged last by this build, reads Needs a ruling YES and blocks a new claim on the cluster.
+  ADD-1083.p97f83b: What was presented. CL-570 (logged through the fault door the same day into F04-SHAPE-MAP-COVERAGE, Needs a ruling YES): every rule function receives (date, close) rows, so no range-reading rule can b
+  ADD-1083.pe31806: (iv) for equities and FX the 1035 ratification stands as written, and whether either re-opens is its own question for Hussain, each with its own break test
+  ADD-1086.p41ba21: The wider option, the nearest close on any bar, was named as a separate yes and is NOT ruled.
+  ADD-1093.p90e2d4: The wider idea, the close nearest the bound on any bar, is NOT ruled and is not built.
+  ADD-1097.pc6efda: Any further growth is a new question to him.
+  ADD-1098.pd3354a: Still owed: the register fold of CL-568 and CL-578.
+  ADD-1127.p85c465: Logged through the door as CL-629 (K05, F131, needs a ruling).
+  ADD-1129.p3bbc72: What was presented. CL-629 (F131-INTRADAY-HORIZON, logged under addendum 1127, Needs a ruling YES): the live loop's intraday bars come from EODHD, which publishes them in one batch a day, 5 to 29 hour
+  ADD-1146.p6f849f: R-CL486-1 and R-CL486-2 are NOT ruled: he will decide them together after a two-way-ratchet research of whether a judged strategy's params and consumed inputs should be stored at admission rather than
+  ADD-1174.p189ade: The builder draft is not ruled.
+  ADD-1178.p69ba66: LEFTOVERS: while F21 (ALONE) builds, an existing tier-3 hand that starts building takes a claim that F21's alone claim must wait for — LIMIT — the drain stops NEW hands only, and whether existing hand
+  ADD-1180.pe818f0: The definition is not ruled
+  ADD-1180.p03d0b9: CL-686 (the residue already in the live ledgers) is not ruled by this.
+  ADD-1181.p7e0969: Steps 2 and 4 to 8 of research/R-F164B-routing.md section 11.5 are NOT ruled and are not built.
+  ADD-1182.pd22ee9: that is not ruled here.
+  ADD-1182.p59da18: R-CL652-2 (PSLV, SPPP, GLTR read as ratified under addendum 137) is presented separately and is not ruled by this note.
+  ADD-1182.p88e26d: The TIER (review with a records flag, or a fifth tier coordinate) and the QUALIFICATION (RP-COORD-1 and its pass bar) are not ruled by this note.
+  ADD-1182.pd381e8: The tier and the extended duties are NOT ruled by this note
+  ADD-1184.p70cac3: it applies to every forward holder (CL-704, F178, A3, needs a ruling)
+  ADD-1185.p9ec9ea: The fifth tier (coordinate) and the forward block are not ruled by this note.
+  ADD-1185.p6e3051: The forward block is not ruled by this note.
+  ADD-1221.pe68ae3: The comparator is pre-registered (KC4-countable), so it is Hussain's to rule, never this build's (R3).
+  ADD-1222.pa26f68: Options: (a) adopt EB_HC as T1's expectation and stop-out basis, built after R-L02-1's replay shadow has data, recorded on the judged row, no creation gate (a non-zero bar is a new number, his to rule
+  ADD-1242.p4f437f: S1-2 is not ruled by these words.
+  ADD-1262.p2fa514: That is (b)'s question, still owed under Hussain's four-step method.
+  ADD-1300.pfd44e4: the judge-holdout discount A1 raised is NOT ruled and is not opened by this note.
+  ADD-1347.p059436: A defect found mid-build whose fix needs a ruling should open its OWN cluster, handed through the coordinator, not join the cluster being built.
+  ADD-1378.p742138: Not asked and not ruled here: F236's scope (CL-888 needs his ruling before a build
+  ADD-1388.p635b59: His to rule: who is woken, the interval, and a daily dollar ceiling that he names.
+  ADD-1431.p9239b1: The judge-of-its-date route is NOT ruled.
+
+conditional in prose, WATCHED (9):
+  ADD-665.p03f803: Owed when a lower L is first set: whether a lower L applies from the next high-water mark (recommended) or at once, which can fire the stop immediately while in drawdown.
+  ADD-739.p585d6c: owed only if the backlog does not shrink - the precision sample was labelled by the rule's author — LIMIT — not blind
+  ADD-769.p282659: a per-instrument value is a code change, F59's own how_to_decide line - an always-valid sequential version that could stop early on a large move — LIMIT — a refinement for the ruling to ask for, not d
+  ADD-781.p259497: - a budget by route is not built — LIMIT - CL-43's conditional ruling, owed only if budget is allocated by route
+  ADD-781.p6349c2: documented in ORIGINS and glossary §21 - a budget by route is not built — LIMIT — CL-43's conditional ruling, owed only if budget is allocated by route - the wired-reach checker reads a station's NAME
+  ADD-781.p6349c2: documented in ORIGINS and glossary §21 - a budget by route is not built — LIMIT — CL-43's conditional ruling, owed only if budget is allocated by route - the wired-reach checker reads a station's NAME
+  ADD-1326.p5b176f: a second interim at the head is owed once it lands (A7) CL-860 - the basket lane is not wired, so it stays dark in this release CL-697 - a fold leaves a stale promotion carry CL-841 - carried.py refus
+  ADD-1348.p521aba: it is re-owed only when the series fingerprint changes.
+  ADD-1368.p9e69bc: As ruled. R-CL814-1, option (A), Hussain verbatim (ledger note fbdf37fe under addendum 1348): once, hold-only, through the loop's own judge, at the worst executable convention fixed in code, counted i
+
+FAULT ROWS CLOSED WITH THEIR RULING STILL OWED (19) — the sitting asks OPEN rows only: note the answer in the ruling cell, or raise it on a RULINGS line:
+  CL-75 [FOLDED 2026-10-26 as CR-PREMIUM-AND-BUCKET-ROUTE (]: YES
+  CL-91 [FIXED 2026-10-05 (addendum 592: TREND against the ]: YES — the planted strengths and where power is owed (I49)
+  CL-174 [FOLDED 2026-10-09 as CR-LIVE-ORDER-PATH (row L19, ]: YES — the exit design for live positions (a venue-held stop or OCO on every position, a client-side stop, or both). CL-73 calls it "447's OCO ruling", and no su
+  CL-189 [FOLDED 2026-10-09 as CR-SCREEN-CORE (row L09, reop]: YES — the spec is SILENT on the statistic for three shapes (crosssectional, datedevent, threshold); each needs a spec answer before its statistic is built. rati
+  CL-250 [FOLDED 2026-10-14 as CR-KILL-SWITCH-READING (adden]: YES — the repair changes a pinned scenario builder, a §46.3 repair (adaptiveapex/scenarios/builderpin.py requires its ScenarioChange entry with the verdict pred
+  CL-251 [FOLDED 2026-10-14 as CR-KILL-SWITCH-READING (adden]: R-CL251-1 RATIFIED 2026-10-15 (addendum 715) with the wording its break test forced: P0 only while a live order runner holds the account lock or on two consecut
+  CL-252 [FOLDED 2026-10-14 as CR-KILL-SWITCH-READING (adden]: RATIFIED 2026-10-15 (addendum 715; R-CL230-3 with the wording its break test forced, built in addendum 721) - was: YES — confirm two SELF-RESOLVED, PROVISIONAL 
+  CL-253 [FOLDED 2026-10-15 as CR-LIVE-STORES (L52, addendum]: YES — the CL-167 ruling's two sentences both claim these files (live record files leave git; write-once files stay in git): keep them W (a session commits them,
+  CL-265 [FOLDED 2026-10-15 as CR-LIVE-STORES (L52, addendum]: YES — what a missing or unreadable rung reads. Failing closed to COMMANDS is absorbing today (at COMMANDS asks are refused, so no ratings can re-earn ASK); fail
+  CL-266 [FOLDED 2026-10-15 as CR-BREADTH-AND-THEME (addendu]: YES — the remedy changes R-F13-2's reading of R5 (a soft or cut-free representative statistic, the raw rank as the FALL leg, or a FALL that requires the raw ran
+  CL-267 [FOLDED 2026-10-15 as CR-KILL-SWITCH-READING (adden]: RULED 2026-10-15 by Hussain ("accept", ledger addendum 724) - was: YES - accepting a BOM moves readings from STOP toward GO, a HALT-class choice (addendum 718):
+  CL-268 [FOLDED 2026-10-15 as CR-KILL-SWITCH-READING (adden]: RULED 2026-10-15 by Hussain ("accept", ledger addendum 724) - was: YES - a retry delays a STOP and can turn a transient STOP into GO, a HALT-class choice (adden
+  CL-270 [FOLDED 2026-10-15 as CR-LIVE-STORES (L52, addendum]: YES — how the tier re-earns when asks are refused at COMMANDS: (a) the owner re-arms it by an explicit command, recorded with its reason; (b) a stand-down cause
+  CL-576 [FOLDED_DONE 2026-11-06 (no register row; session p]: YES — bound seasonality to equity cells, or keep it on fx and crypto as a counted test of an uncited effect; research/R-F89-seasonality-window.md carries the co
+  CL-788 [BUILT 2026-11-20, PROVISIONAL (F46, session A4, bu]: YES — (d) only: Hussain's confirm of R-F46-1 and R-F46-2
+  CL-837 [FIXED 2026-11-20 (session A12, worktree wt-A12, cl]: R-CL837-1, a self-resolved PROVISIONAL (FIXDRILL.md dated addition of 2026-11-20), sent back for its four steps (ledger 6d451fde) and re-presented READY from…
+  CL-937 [BUILT 2026-11-20, PROVISIONAL (F254, session A14, ]: YES — R-CL895-1: the basis of a round-trip prior (a measured completed-trip table on the Phase 1 basket, or the instrument's own measured minimum);
+  CL-941 [BUILT 2026-11-20, PROVISIONAL (F03, session A2, bu]: YES — excluding or repairing a series edge bar changes what the judge reads (a decision-path change, drill step 6)
+  CL-948 [BUILT 2026-11-20, PROVISIONAL (F03, session A2, bu]: YES — repairing or excluding a block of bars changes what the judge reads (a decision-path change); under the 2026-11-20 direction (ledger note 0766b79b) it get
+
+RULED, OWNED BY NO ROW (29) — a ruling given that no row, cluster, register row or item carries: anchor it (*Dated note <date> (<who>) — ADD-N ANCHORED TO CL-n / ROW Lnn / BUILT (addendum M)*) or open its row through the door:
+  ADD-796 UNANCHORED: D7 §3.2 RATIFIED by Hussain, "ratified"
+  ADD-799 UNRESOLVED [R-CC-1]: R-CC-1 RATIFIED by Hussain, "yes"
+  ADD-850 UNRESOLVED [R-SP-1]: R-SP-1 RULED by Hussain, "yes" (R6)
+  ADD-850 UNRESOLVED [R-SP-2]: R-SP-2 RULED by Hussain, "r-sp2 recommendation taken" (N = 10, A = 72 h, replay owed)
+  ADD-851 UNRESOLVED [R-SP-3]: R-SP-3 RULED by Hussain, "yes" (single-landing rule, a)
+  ADD-853 UNRESOLVED [R-SP-4]: R-SP-4 RULED by Hussain, "d"
+  ADD-853 UNRESOLVED [R-SP-5]: R-SP-5 RULED by Hussain, "yes" (strict class)
+  ADD-929 UNRESOLVED [R-GIT-1]: R-GIT-1 RULED by Hussain, "recommendation taken" (promote, then export, then adopt; the live-ready line is the only export source)
+  ADD-930 UNRESOLVED [R-GIT-2]: R-GIT-2 RULED by Hussain, "yes" (the session-start duty at every hand; a build waiting on promotion goes first)
+  ADD-931 UNRESOLVED [R-GIT-3]: R-GIT-3 RULED by Hussain, "recommendation taken" (daily promotion attempt, weekly adoption plus urgent, shrink-only by-name carried set)
+  ADD-940 UNRESOLVED [R-LAW-1]: R-LAW-1 RULED by Hussain, "yes" (a SessionStart hook presents the governing clauses and the session's binding)
+  ADD-941 UNRESOLVED [R-LAW-2]: R-LAW-2 RULED by Hussain, "yes" (a PreToolUse hook enforces the standing rules by refusal, report-only for one week first)
+  ADD-942 UNRESOLVED [R-LAW-3]: R-LAW-3 RULED by Hussain, "yes" (the governance hooks and deny rules live in the managed settings file with the two locks, and the nightly fingerprints it)
+  ADD-942.note1 UNANCHORED: Dated note, 2026-10-29 (RULED by Hussain, via amos-assistant; the install's timing):
+  ADD-943 UNRESOLVED [R-LAW-4]: R-LAW-4 RULED by Hussain, "yes" (the four-rung ladder on refusal rows only, rung 3 his)
+  ADD-944 UNRESOLVED [R-LAW-5]: R-LAW-5 RULED by Hussain, "yes" (28.H deferred to a draft on the first week of refusal record)
+  ADD-965.note2 UNANCHORED: Dated note, 2026-10-29 (RULED by Hussain, via amos-assistant; the third BTC break world):
+  ADD-975 UNANCHORED: RELEASE ADOPTION RULED by Hussain, "adopt now and then from then on it can get promoted automatically" (r20261028-c10a975 adopted interim; promotion automatic b
+  ADD-991 UNANCHORED: the twelve ownerless CODE RED gates RULED by Hussain, "yes" (prod-e0 triages and logs one row per mechanism through the door)
+  ADD-997 UNANCHORED: the benchmark hold RULED by Hussain, "ok ratified" (lifted now; future holds by his addendum only, the record written to match)
+  ADD-1004 UNANCHORED: session names RULED by Hussain, "nope. let's do A1,A2,A3.. so on" (the A1 to A9 map above; rename by release and re-hand on this addendum)
+  ADD-1096 UNANCHORED: every self-resolved provisional on the ledger through addendum 1095 RATIFIED by Hussain as built, "yes", on the assistant's question whether his acceptance cove
+  ADD-1130.note2 UNANCHORED: Dated note, 2026-11-11 (session amos-assistant) — ADOPTION OF r20261111-b88fad4 RULED.
+  ADD-1134 UNANCHORED: RULED by Hussain, "yes": his word relayed by amos-assistant counts for Claude Code settings, skill and agent writes, and every session routes what it needs from
+  ADD-1236.note1 UNANCHORED: Dated note, 2026-11-16 (session amos-assistant) - S1-1's section 42 instrument (value proposition) RATIFIED by Hussain in the assistant session, as drafted by l
+  ADD-1238.note4 UNANCHORED: Dated note, 2026-11-16 (session amos-assistant) - S1-6's section 42 instrument (continuation economics) RATIFIED by Hussain, with his hourly rate at 0 for now.
+  ADD-1261.note1 UNANCHORED: Dated note, 2026-11-16 (session amos-assistant) - SIX PROVISIONALS RATIFIED by Hussain in the assistant session.
+  ADD-1313.note2 UNANCHORED: Dated note, 2026-11-18 (session amos-assistant) - CRASH REPAIR RULED by Hussain in the assistant session, "yes go ahead with the repair".
+  ADD-1325.note2 UNANCHORED: Dated note, 2026-11-19 (session amos-assistant) - ADOPTION OF r20261118-9af1181 RULED.
+
+RULING CELL AND LEDGER DISAGREE (0) - STANDING_RULED: asked, though the ledger says it stands ruled (an R2 re-ask: record it); DEFERRED_RECORDED_WHOLE: retired, though the ruling defers part to him (record it with --still-open, or --deferred-to for a named later occasion):
+
+[exit 0]

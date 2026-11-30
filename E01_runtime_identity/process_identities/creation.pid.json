@@ -1,0 +1,1 @@
+{"pid": 21976, "script": "scripts/loop_background.py", "log": "data/loop_state/bg_run.log", "started_at": 1795148265, "create_time": 1795148265.6691146, "git_commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc", "source_fp": "895ec6876a90e062", "release": "r20261118-9af1181", "root": "C:\\dev\\AdaptiveApex\\releases\\r20261118-9af1181"}

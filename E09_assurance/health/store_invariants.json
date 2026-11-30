@@ -1,0 +1,465 @@
+{
+ "candidates": {},
+ "established": {
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/forward/lessons.jsonl\", \"field\": \"lesson_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/forward/lessons.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/forward/telemetry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/loop_state/bg_passes.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/tester/t0_parity.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/tester/t1_state.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/tester/telemetry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lesson_resolutions.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/lessons.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/forward/processed.jsonl\", \"b\": \"data/forward/telemetry.jsonl\", \"field\": \"telemetry_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/telemetry.jsonl\", \"b\": \"data/forward/processed.jsonl\", \"field\": \"telemetry_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/telemetry.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/forward/telemetry.jsonl\", \"kind\": \"implies\", \"then\": \"observed_cost_bps\", \"when\": \"running_score_fell\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-17"
+  },
+  "{\"a\": \"data/forward/telemetry.jsonl\", \"kind\": \"implies\", \"then\": \"observed_parameter_drift_steps\", \"when\": \"running_score_fell\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-17"
+  },
+  "{\"a\": \"data/governance/coordinator_checks.jsonl\", \"b\": \"data/governance/hook_heartbeat.jsonl\", \"field\": \"session_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-23"
+  },
+  "{\"a\": \"data/governance/figure_checks.jsonl\", \"b\": \"data/governance/hook_heartbeat.jsonl\", \"field\": \"session_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-22"
+  },
+  "{\"a\": \"data/governance/session_states.jsonl\", \"b\": \"data/governance/hook_heartbeat.jsonl\", \"field\": \"session_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-26"
+  },
+  "{\"a\": \"data/governance/test_durations.jsonl\", \"kind\": \"implies\", \"then\": \"commit\", \"when\": \"clean\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-24"
+  },
+  "{\"a\": \"data/governance/test_durations.jsonl\", \"kind\": \"implies\", \"then\": \"lane\", \"when\": \"clean\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-23"
+  },
+  "{\"a\": \"data/loop_state/bg_events.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-18"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"cluster_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-24"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"edge_false\": 0.0501, \"edge_true\": 0.0499, \"flag\": \"kc4_pass\", \"kind\": \"divides\", \"number\": \"kc4_spa_p\", \"true_is\": \"low\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"edge_false\": 0.0504, \"edge_true\": 0.0499, \"flag\": \"kc4_pass\", \"kind\": \"divides\", \"number\": \"kc4_spa_p\", \"true_is\": \"low\"}": {
+   "basis": "divides form: held on the stores as committed 2026-09-17 (b7ff7f9) and on 2026-10-02 (addendum 509)",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"edge_false\": 1.246743259646778, \"edge_true\": 1.2688332193221048, \"flag\": \"kc1_benchmark_met\", \"kind\": \"divides\", \"number\": \"kc1_ratio\", \"true_is\": \"high\"}": {
+   "basis": "divides form: held on the stores as committed 2026-09-17 (b7ff7f9) and on 2026-10-02 (addendum 509)",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"edge_false\": 1.2488298749115723, \"edge_true\": 1.2504719377354274, \"flag\": \"kc1_benchmark_met\", \"kind\": \"divides\", \"number\": \"kc1_ratio\", \"true_is\": \"high\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-13"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"edge_false\": 1.2488298749115723, \"edge_true\": 1.250940348680119, \"flag\": \"kc1_benchmark_met\", \"kind\": \"divides\", \"number\": \"kc1_ratio\", \"true_is\": \"high\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"kind\": \"implies\", \"then\": \"g2_cell_score\", \"when\": \"kc4_pass\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-20"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"kind\": \"implies\", \"then\": \"g2_creation_score\", \"when\": \"kc1_benchmark_met\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"kind\": \"implies\", \"then\": \"g2_creation_score\", \"when\": \"kc4_pass\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"kind\": \"implies\", \"then\": \"g2_inputs\", \"when\": \"kc4_pass\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-20"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"kind\": \"implies\", \"then\": \"g3\", \"when\": \"kc1_benchmark_met\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"kind\": \"implies\", \"then\": \"g3\", \"when\": \"kc4_pass\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"kind\": \"implies\", \"then\": \"kc1_ratio\", \"when\": \"kc4_pass\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-20"
+  },
+  "{\"a\": \"data/loop_state/bg_failures.jsonl\", \"kind\": \"implies\", \"then\": \"presample\", \"when\": \"kc1_benchmark_met\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-19"
+  },
+  "{\"a\": \"data/loop_state/bg_passes.jsonl\", \"b\": \"data/tester/convention_recheck.jsonl\", \"field\": \"family\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-26"
+  },
+  "{\"a\": \"data/loop_state/bg_passes.jsonl\", \"b\": \"data/tester/convention_recheck.jsonl\", \"field\": \"instrument\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-26"
+  },
+  "{\"a\": \"data/loop_state/bg_passes.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"family\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_passes.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"instrument\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_passes.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"family\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_passes.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"instrument\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/loop_state/bg_passes.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/loop_state/bg_predictions.jsonl\", \"kind\": \"implies\", \"then\": \"stage_actual\", \"when\": \"scored\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-14"
+  },
+  "{\"a\": \"data/loop_state/bg_progress.jsonl\", \"b\": \"data/loop_state/bg_events.jsonl\", \"field\": \"batch_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-27"
+  },
+  "{\"a\": \"data/loop_state/bg_progress.jsonl\", \"b\": \"data/loop_state/bg_events.jsonl\", \"field\": \"run_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-18"
+  },
+  "{\"a\": \"data/loop_state/bg_progress.jsonl\", \"b\": \"data/loop_state/bg_events.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-27"
+  },
+  "{\"a\": \"data/loop_state/bg_progress.jsonl\", \"b\": \"data/loop_state/bg_failures.jsonl\", \"field\": \"batch_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-27"
+  },
+  "{\"a\": \"data/loop_state/bg_progress.jsonl\", \"b\": \"data/loop_state/bg_failures.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-27"
+  },
+  "{\"a\": \"data/loop_state/bg_progress.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-27"
+  },
+  "{\"a\": \"data/prospecting/bucket_odds_v1.json\", \"field\": \"cell_count\", \"kind\": \"count\", \"of\": \"odds\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/prospecting/fabric_ledger.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-08"
+  },
+  "{\"a\": \"data/prospecting/frontier.json\", \"field\": \"entry_count\", \"kind\": \"count\", \"of\": \"entries\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/prospecting/loop_progress.jsonl\", \"kind\": \"implies\", \"then\": \"tick_rc\", \"when\": \"full_tick\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-09"
+  },
+  "{\"a\": \"data/prospecting/loop_progress.jsonl\", \"kind\": \"implies\", \"then\": \"tick_tail\", \"when\": \"full_tick\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-09"
+  },
+  "{\"a\": \"data/prospecting/presence_records.json\", \"field\": \"record_count\", \"kind\": \"count\", \"of\": \"records\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/prospecting/screen_buckets.json\", \"field\": \"verdict_count\", \"kind\": \"count\", \"of\": \"verdicts\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/prospecting/targeting_table.json\", \"field\": \"row_count\", \"kind\": \"count\", \"of\": \"rows\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/convention_recheck.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"family\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-26"
+  },
+  "{\"a\": \"data/tester/convention_recheck.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"instrument\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-26"
+  },
+  "{\"a\": \"data/tester/convention_recheck.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"family\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-26"
+  },
+  "{\"a\": \"data/tester/convention_recheck.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"instrument\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-26"
+  },
+  "{\"a\": \"data/tester/convention_recheck.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"params\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-26"
+  },
+  "{\"a\": \"data/tester/proxy_fidelity.jsonl\", \"b\": \"data/forward/telemetry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-03"
+  },
+  "{\"a\": \"data/tester/proxy_fidelity.jsonl\", \"b\": \"data/tester/regime_sizing_shadow.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-24"
+  },
+  "{\"a\": \"data/tester/proxy_fidelity.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-03"
+  },
+  "{\"a\": \"data/tester/proxy_fidelity.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-03"
+  },
+  "{\"a\": \"data/tester/proxy_fidelity.jsonl\", \"b\": \"data/tester/t0_parity.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-03"
+  },
+  "{\"a\": \"data/tester/proxy_fidelity.jsonl\", \"b\": \"data/tester/t1_state.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-03"
+  },
+  "{\"a\": \"data/tester/proxy_fidelity.jsonl\", \"b\": \"data/tester/telemetry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-03"
+  },
+  "{\"a\": \"data/tester/proxy_fidelity.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-03"
+  },
+  "{\"a\": \"data/tester/regime_sizing_shadow.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-24"
+  },
+  "{\"a\": \"data/tester/regime_sizing_shadow.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-24"
+  },
+  "{\"a\": \"data/tester/regime_sizing_shadow.jsonl\", \"b\": \"data/tester/t0_parity.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-24"
+  },
+  "{\"a\": \"data/tester/regime_sizing_shadow.jsonl\", \"b\": \"data/tester/t1_state.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-24"
+  },
+  "{\"a\": \"data/tester/regime_sizing_shadow.jsonl\", \"b\": \"data/tester/telemetry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-24"
+  },
+  "{\"a\": \"data/tester/regime_sizing_shadow.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-24"
+  },
+  "{\"a\": \"data/tester/registry.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"family\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/registry.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"instrument\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/registry.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"spec_hash\", \"key\": \"strategy_id\", \"kind\": \"agree\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/registry.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/registry.jsonl\", \"b\": \"data/tester/t0_parity.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/registry.jsonl\", \"b\": \"data/tester/t1_state.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/registry.jsonl\", \"b\": \"data/tester/telemetry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/registry.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/t0_frozen.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/t0_frozen.jsonl\", \"b\": \"data/tester/t0_parity.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/t0_frozen.jsonl\", \"b\": \"data/tester/t1_state.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/t0_frozen.jsonl\", \"b\": \"data/tester/telemetry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/t0_frozen.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-04"
+  },
+  "{\"a\": \"data/tester/t0_parity.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t0_parity.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t0_parity.jsonl\", \"b\": \"data/tester/t1_state.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t0_parity.jsonl\", \"b\": \"data/tester/telemetry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t0_parity.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t1_state.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t1_state.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t1_state.jsonl\", \"b\": \"data/tester/t0_parity.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t1_state.jsonl\", \"b\": \"data/tester/telemetry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t1_state.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t1_state.jsonl\", \"kind\": \"implies\", \"then\": \"hold_px\", \"when\": \"held\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/t1_state.jsonl\", \"kind\": \"implies\", \"then\": \"last_date\", \"when\": \"held\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/telemetry.jsonl\", \"b\": \"data/tester/registry.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/telemetry.jsonl\", \"b\": \"data/tester/t0_frozen.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/telemetry.jsonl\", \"b\": \"data/tester/t0_parity.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/telemetry.jsonl\", \"b\": \"data/tester/t1_state.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/tester/telemetry.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/trials/kc4_pool.jsonl\", \"kind\": \"implies\", \"then\": \"result_summary\", \"when\": \"retrospective\"}": {
+   "basis": "held on the stores as committed 2026-09-17 (b7ff7f9) and again on 2026-10-02",
+   "on": "2026-10-02"
+  },
+  "{\"a\": \"data/trials/kc4_pool.jsonl\", \"kind\": \"implies\", \"then\": \"route\", \"when\": \"retrospective\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-10-23"
+  },
+  "{\"a\": \"data/trials/kc4_pool.jsonl\", \"kind\": \"implies\", \"then\": \"w_form\", \"when\": \"retrospective\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-25"
+  },
+  "{\"a\": \"data/trials/pit_replays.jsonl\", \"b\": \"data/loop_state/bg_events.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-25"
+  },
+  "{\"a\": \"data/trials/pit_replays.jsonl\", \"b\": \"data/loop_state/bg_failures.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-25"
+  },
+  "{\"a\": \"data/trials/pit_replays.jsonl\", \"b\": \"data/loop_state/bg_progress.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-25"
+  },
+  "{\"a\": \"data/trials/pit_replays.jsonl\", \"b\": \"data/trials/kc4_pool.jsonl\", \"field\": \"strategy_id\", \"kind\": \"subset\"}": {
+   "basis": "held on 6 nights running",
+   "on": "2026-11-25"
+  }
+ }
+}

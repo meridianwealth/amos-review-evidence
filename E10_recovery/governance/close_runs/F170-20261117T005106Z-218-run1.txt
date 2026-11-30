@@ -1,0 +1,24 @@
+  phase: verify started 2026-11-20T14:23:24Z
+  phase: T started 2026-11-20T14:24:08Z
+  phase: T rerun at head started 2026-11-20T14:44:42Z
+  phase: T rerun at head finished 2026-11-20T14:58:53Z
+  phase: T finished 2026-11-20T14:58:53Z
+  phase: verify finished 2026-11-20T14:58:53Z
+HANDOFF CHECK F170-SHADOW-PROMOTION-NOT-APPLIED (session A8, HEAD a366f96e): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_cl115_cited_rulings.py::test_the_old_scope_was_blind_to_both_ids_and_that_is_the_gap [red at HEAD and in the live tree] - AssertionError: the health-package scope now sees ['R-ECON-1'] — the premise of this fault has changed and the gap needs re-measuring, not re-asserting; red only in the live tree (green at HEAD, another session's uncommitted lines): ['tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy']
+  ok  A  addendum 1221, 8 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-13
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  phase: red cause started 2026-11-20T14:58:53Z
+  red cause: locating tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy over 974 commit(s) (542 code, 432 vault)
+  red cause: tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy finished in 3590 s, 1 probe(s): ENV
+  red cause: locating tests/test_cl115_cited_rulings.py::test_the_old_scope_was_blind_to_both_ids_and_that_is_the_gap over 981 commit(s) (549 code, 432 vault)
+  red cause: tests/test_cl115_cited_rulings.py::test_the_old_scope_was_blind_to_both_ids_and_that_is_the_gap finished in 1263 s, 19 probe(s): PEER
+  red cause: localisation total 4853 s over 2 red(s), 20 probe(s), 1490 commit selection(s)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["974:green"], "red": "tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy", "repo": null, "seconds": 3589.5, "session": null}
+RED CAUSE {"candidates": [], "cluster": "F246-RULED-BEHAVIOUR-UNPLANTED", "commit": "ead87605010a103b8862a17f90806f374d85d18f", "evidence": "turned red by code commit ead8760501 of A13 (F246-RULED-BEHAVIOUR-UNPLANTED); refined from the selected commit 4edd3ee39b over 4 unselected commits", "kind": "test", "label": "PEER", "probes": ["981:red", "981:unlinked red", "0:green", "490:green", "735:green", "858:green", "919:green", "950:red", "934:green", "942:red", "938:red", "936:green", "937:red", "936:green", "937:red", "refine 2:green", "refine 3:red", "refine 2:green", "refine 3:red"], "red": "tests/test_cl115_cited_rulings.py::test_the_old_scope_was_blind_to_both_ids_and_that_is_the_gap", "repo": "code", "seconds": 1263.1, "session": "A13"}
+  phase: red cause finished 2026-11-20T16:23:04Z
+NOT CLOSED: F170-SHADOW-PROMOTION-NOT-APPLIED stays OPEN to A8 — finish what is listed above

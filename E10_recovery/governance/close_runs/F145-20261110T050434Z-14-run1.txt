@@ -1,0 +1,128 @@
+  gate record: 1 of 67 head gate(s) read from the record for bee88251 (1 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-xj9pfuki\estate_copy ... 12 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export bee88251ab82 -> <HOME>\AppData\Local\Temp\amos-release-inventory-xj9pfuki\releases\r20261110-bee8825 ... 12 s, 2906 files, the folder is the commit
+  gate scripts/mc_ask_plants.py: GREEN rc 0 in 0.7 s
+  gate scripts/mc_cl123_regime_loops.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_cl132_sitting_route.py: GREEN rc 0 in 3.6 s
+  gate scripts/mc_alerts.py: GREEN rc 0 in 7.1 s
+  gate scripts/mc_cl231_series_scope.py: GREEN rc 0 in 3.1 s
+  gate scripts/mc_cl196_ledger_raises.py: GREEN rc 0 in 6.6 s
+  gate scripts/mc_cl251_switch_observers.py: GREEN rc 0 in 1.8 s
+  gate scripts/mc_cl258_fidelity_readers.py: GREEN rc 0 in 3.8 s
+  gate scripts/mc_cl276_venue_fill_cost.py: GREEN rc 0 in 0.6 s
+  gate-slot WAIT scripts/mc_cl242_sitting_reach.py: 60 s waited for one of 4 slots in C:\dev\AdaptiveApex\gate-slots\Adaptive_Apex_OneClick_Prod; slot-0 pid 65844 scripts/mc_f109_adopt_authority.py since 2026-11-10T05:07:12Z; slot-1 pid 35000 scripts/mc_hunt_by_shape.py since 2026-11-10T04:47:54Z; slot-2 pid 49968 scripts/mc_f21_commit_route.py since 2026-11-10T04:34:57Z; slot-3 pid 49968 scripts/mc_f56_done_credit.py since 2026-11-10T04:54:08Z
+  gate scripts/mc_cl244_release_model.py: GREEN rc 0 in 52.0 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 95.5 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 48.6 s
+  gate scripts/mc_cl378_sealed_suite.py: GREEN rc 0 in 19.3 s
+  gate scripts/mc_cl312_citation_site.py: GREEN rc 0 in 159.2 s
+  gate scripts/mc_cl382_ruling_quote.py: GREEN rc 0 in 44.1 s
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 2.8 s
+  gate scripts/mc_cl388_row_move.py: GREEN rc 0 in 19.9 s
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 12.4 s
+  gate scripts/mc_cl406_adopt_negation.py: GREEN rc 0 in 4.6 s
+  gate scripts/mc_cl413_partial_scope.py: GREEN rc 0 in 22.4 s
+  gate scripts/mc_cl452_handoff_key.py: GREEN rc 0 in 2.0 s
+  gate scripts/mc_cl405_receipt_chain_watch.py: GREEN rc 0 in 229.2 s
+  gate scripts/mc_cl491_baseline_reach.py: GREEN rc 0 in 30.6 s
+  gate scripts/mc_cl498_500_record_gaps.py: GREEN rc 0 in 6.7 s
+  gate scripts/mc_cl505_mechanism_reading.py: GREEN rc 0 in 25.5 s
+  gate scripts/mc_cl50_convention_circuit.py: GREEN rc 0 in 0.4 s
+  gate scripts/mc_cl540_daemon_pages.py: GREEN rc 0 in 1.5 s
+  gate scripts/mc_cl554_suite_time.py: RED rc 1 in 0.3 s
+  gate scripts/mc_cl572_close_queue.py: GREEN rc 0 in 3.2 s
+  gate scripts/mc_cl591_cl592_close_cost.py: GREEN rc 0 in 34.2 s
+  gate scripts/mc_cl599_close_results.py: GREEN rc 0 in 3.1 s
+  gate scripts/mc_closure_chain.py: GREEN rc 0 in 1.0 s
+  gate scripts/mc_cluster_status.py: GREEN rc 0 in 2.1 s
+  gate scripts/mc_f109_adopt_authority.py: GREEN rc 0 in 673.2 s
+  gate scripts/mc_commit_route.py: GREEN rc 0 in 243.3 s
+  gate scripts/mc_cl460_label_drift.py: GREEN rc 0 in 579.0 s
+  gate scripts/mc_cl242_sitting_reach.py: GREEN rc 0 in 865.6 s
+  gate scripts/mc_f105_money_path_root.py: GREEN rc 0 in 146.5 s
+  gate scripts/mc_f108_environment_pins.py: GREEN rc 0 in 3.5 s
+  gate scripts/mc_f10_late_inputs.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_f121_agent_law.py: GREEN rc 0 in 74.2 s
+  gate scripts/mc_f129_activity_feed.py: GREEN rc 0 in 13.7 s
+  gate scripts/mc_f21_governance_tooling.py: GREEN rc 0 in 108.7 s
+  gate scripts/mc_f51_register_order_eol.py: GREEN rc 0 in 3.4 s
+  gate scripts/mc_f52_executor_writes.py: GREEN rc 0 in 63.6 s
+  gate scripts/mc_f54_opportunity_stage.py: GREEN rc 0 in 17.6 s
+  gate scripts/mc_f55_order_admission.py: GREEN rc 0 in 38.7 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 8.5 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.1 s
+  gate scripts/mc_f21_commit_route.py: GREEN rc 0 in 837.1 s
+  gate scripts/mc_f91_session_accountability.py: GREEN rc 0 in 230.8 s
+  gate scripts/mc_fault_intake.py: GREEN rc 0 in 43.2 s
+  gate scripts/mc_fix_loop_detector.py: GREEN rc 0 in 1.1 s
+  gate scripts/mc_f46_register_shape.py: GREEN rc 0 in 678.4 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 901.1 s
+  gate scripts/mc_governance_interval.py: GREEN rc 0 in 2.1 s
+  gate scripts/mc_health_visibility.py: GREEN rc 0 in 0.9 s
+  gate scripts/mc_orchestration.py: GREEN rc 0 in 98.8 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.1 s
+  gate scripts/mc_rulings_queue.py: GREEN rc 0 in 2.0 s
+  gate scripts/mc_git_promotion.py: GREEN rc 0 in 403.8 s
+  gate scripts/mc_s28f_tree_binding.py: GREEN rc 0 in 198.6 s
+  gate scripts/mc_s28f_worktree_tool.py: GREEN rc 0 in 397.7 s
+  gate scripts/mc_f56_done_credit.py: GREEN rc 0 in 985.6 s
+  base: 7 of 67 gate(s), those failing at the head
+  gate record: 4 of 7 base gate(s) read from the record for 622f15267c (4 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-he102y5i\estate_copy ... 13 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 622f15267c9d -> <HOME>\AppData\Local\Temp\amos-release-inventory-he102y5i\releases\r20261110-622f152 ... 10 s, 2893 files, the folder is the commit
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.5 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 9.2 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.5 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-m22xi3n9\estate_copy ... 13 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 97a7dd656de4 -> <HOME>\AppData\Local\Temp\amos-release-inventory-m22xi3n9\releases\r20261110-97a7dd6 ... 9 s, 2896 files, the folder is the commit
+  gate scripts/mc_cl554_suite_time.py: GREEN rc 0 in 0.3 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-66qqwjss\estate_copy ... 13 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export fe86f94609a2 -> <HOME>\AppData\Local\Temp\amos-release-inventory-66qqwjss\releases\r20261110-fe86f94 ... 10 s, 2896 files, the folder is the commit
+  gate scripts/mc_cl554_suite_time.py: GREEN rc 0 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-gbguj__8\estate_copy ... 13 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 0c9918458e61 -> <HOME>\AppData\Local\Temp\amos-release-inventory-gbguj__8\releases\r20261110-0c99184 ... 9 s, 2900 files, the folder is the commit
+  gate scripts/mc_cl554_suite_time.py: RED rc 1 in 0.3 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-06jbupjn\estate_copy ... 12 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 6540ec4593b3 -> <HOME>\AppData\Local\Temp\amos-release-inventory-06jbupjn\releases\r20261110-6540ec4 ... 9 s, 2902 files, the folder is the commit
+  gate scripts/mc_cl554_suite_time.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-cn10trcj\estate_copy ... 13 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 6540ec4593b3 -> <HOME>\AppData\Local\Temp\amos-release-inventory-cn10trcj\releases\r20261110-6540ec4 ... 9 s, 2902 files, the folder is the commit
+  gate scripts/mc_cl554_suite_time.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-357ul7kf\estate_copy ... 12 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 9b3d679d5136 -> <HOME>\AppData\Local\Temp\amos-release-inventory-357ul7kf\releases\r20261110-9b3d679 ... 10 s, 2902 files, the folder is the commit
+  gate scripts/mc_cl554_suite_time.py: RED rc 1 in 0.2 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-7x7zo0ue\estate_copy ... 14 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 9b3d679d5136 -> <HOME>\AppData\Local\Temp\amos-release-inventory-7x7zo0ue\releases\r20261110-9b3d679 ... 10 s, 2902 files, the folder is the commit
+  gate scripts/mc_cl554_suite_time.py: RED rc 1 in 0.3 s
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-feirli3_\estate_copy ... 15 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export 153310fe277d -> <HOME>\AppData\Local\Temp\amos-release-inventory-feirli3_\releases\r20261110-153310f ... 11 s, 2902 files, the folder is the commit
+  gate scripts/mc_cl554_suite_time.py: RED rc 1 in 0.3 s
+HANDOFF CHECK F145-ALERT-TESTS-LIVE-PLANTS (session adaptive-apex-oneclick-prod-8a, HEAD bee88251): PASS
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  8 file(s): 146 passed in 54.61s
+  ok  A  addendum 1104, 8 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-09
+  ok  G  60 of 67 selected gate(s) pass at the fold's head; RED before the fold, named: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 95.5 s, rc 1]; scripts/mc_cl394_ruled_negation.py (RED at base and head; CL-585) [head: budget 900 s, ran 2.8 s, rc 1]; scripts/mc_f100_vault_readers.py (TIMEOUT at base and head; CL-462, CL-562) [head: budget 900 s, ran 901.1 s, rc None; base: budget 900 s, ran 900.5 s, rc None]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 8.5 s, rc 1; base: budget 900 s, ran 9.2 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 5.1 s, rc 1; base: budget 900 s, ran 5.5 s, rc 1]; scripts/mc_register_row_shape.py (RED at base and head; CL-509) [head: budget 900 s, ran 1.1 s, rc 1]; NOT the fold's (CL-441), named: scripts/mc_cl554_suite_time.py (RED at the fold's head, GREEN at its base; no fold commit turns it failing against its own parent: fe86f946 GREEN->GREEN, 6540ec45 RED->RED, 9b3d679d RED->RED, 153310fe RED->RED; CL-560, CL-574) [head: budget 900 s, ran 0.3 s, rc 1]; 5 commit(s) set aside for their own close: F10-LOOP-COST-INPUT, F144-BUILDER-OF-CARRY
+CLOSED F145-ALERT-TESTS-LIVE-PLANTS (adaptive-apex-oneclick-prod-8a, 2026-11-10); the nightly re-verifies it

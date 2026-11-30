@@ -1,0 +1,24 @@
+  phase: verify started 2026-11-20T17:35:26Z
+  phase: T started 2026-11-20T17:36:07Z
+  phase: T rerun at head started 2026-11-20T17:54:56Z
+  phase: T rerun at head finished 2026-11-20T17:55:57Z
+  phase: T finished 2026-11-20T17:55:57Z
+  phase: verify finished 2026-11-20T17:55:57Z
+HANDOFF CHECK F117-STAGE-CENSUS-RECEIPTS (session A2, HEAD 8925c925): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  2 failing test(s) of this cluster's selection: tests/test_addendum_citations_are_quote_verified.py::test_every_code_path_the_newest_addendum_names_resolves [red at HEAD and in the live tree] - AssertionError: addendum 1422 cites missing files: ('testing/cited_values.py',); tests/test_f200_append_census.py::test_the_estate_has_no_bare_store_append [red at HEAD and in the live tree] - AssertionError: adaptive_apex/health/ruled_behaviour.py:699 start_due_rerun :: fh = open(log, "a", encoding="utf-8")
+  ok  A  addendum 1191, 9 cited commit(s) at HEAD
+  ok  L  6 line(s), each tagged
+  ok  H  report received 2026-11-13
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  phase: red cause started 2026-11-20T17:55:57Z
+  red cause: locating tests/test_addendum_citations_are_quote_verified.py::test_every_code_path_the_newest_addendum_names_resolves over 1304 commit(s) (787 code, 517 vault)
+  red cause: tests/test_addendum_citations_are_quote_verified.py::test_every_code_path_the_newest_addendum_names_resolves finished in 3083 s, 2 probe(s): UNKNOWN
+  red cause: locating tests/test_f200_append_census.py::test_the_estate_has_no_bare_store_append over 589 commit(s) (72 code, 517 vault)
+  red cause: tests/test_f200_append_census.py::test_the_estate_has_no_bare_store_append finished in 134 s, 3 probe(s): UNKNOWN
+  red cause: localisation total 3217 s over 2 red(s), 5 probe(s), 1906 commit selection(s)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "1304 commits in the window need 15 probes, over the budget of 14", "kind": "test", "label": "UNKNOWN", "probes": ["1304:red", "1304:unlinked red"], "red": "tests/test_addendum_citations_are_quote_verified.py::test_every_code_path_the_newest_addendum_names_resolves", "repo": null, "seconds": 3082.8, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "the probe at the window's start could not run", "kind": "test", "label": "UNKNOWN", "probes": ["589:red", "589:unlinked red", "0:no run"], "red": "tests/test_f200_append_census.py::test_the_estate_has_no_bare_store_append", "repo": null, "seconds": 134.2, "session": null}
+  phase: red cause finished 2026-11-20T18:54:38Z
+NOT CLOSED: F117-STAGE-CENSUS-RECEIPTS stays OPEN to A2 — finish what is listed above

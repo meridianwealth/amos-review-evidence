@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_volume_spike_exposure.py::test_no_in_tree_caller_normalises_the_position_before_handing_it_back` reads red since code commit 65cad264a2 by A4 (F180-G3-WRITER-OUTSIDE-SHAPE)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F114-STATED-GAPS-SHAPE close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit 65cad264a2 of A4 (F180-G3-WRITER-OUTSIDE-SHAPE); refined from the selected commit feb4119f93 over 32 unselected commits; probes 149:red, 149:unlinked red, 0:green, 74:green, 111:green, 130:red, 120:red, 115:green, 117:green, 118:red, 117:green, 118:red, refine 16:green, refine 24:green, refine 28:green, refine 30:red, refine 29:red, refine 28:green, refine 29:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F180-G3-WRITER-OUTSIDE-SHAPE"
+}

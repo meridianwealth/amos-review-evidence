@@ -1,0 +1,62 @@
+{
+ "alive.deadlines": {
+  "carried_from": null,
+  "consecutive_false_alarms": 0,
+  "false_alarms": 4,
+  "mutation_recall": 1.0,
+  "quarantine_note": "2026-11-19: 2 consecutive false alarms (H10); repair and re-measure mutation recall before any rung above QUARANTINED",
+  "rung": "QUARANTINED",
+  "runs": 77,
+  "suite": "alive.deadlines"
+ },
+ "architecture.append_only": {
+  "carried_from": "ARCHITECTURE's own record before 2026-11-21: 70 run days from 2026-09-07, 2 false alarms by checker (R-CL114-1 option E)",
+  "consecutive_false_alarms": 0,
+  "false_alarms": 2,
+  "mutation_recall": 1.0,
+  "quarantine_note": null,
+  "rung": "AMBER_ONLY",
+  "runs": 79,
+  "suite": "architecture.append_only"
+ },
+ "correct.mutation_drill": {
+  "carried_from": null,
+  "consecutive_false_alarms": 0,
+  "false_alarms": 5,
+  "mutation_recall": 1.0,
+  "quarantine_note": "2026-10-23: 2 consecutive false alarms (H10); repair and re-measure mutation recall before any rung above QUARANTINED",
+  "rung": "QUARANTINED",
+  "runs": 77,
+  "suite": "correct.mutation_drill"
+ },
+ "double_loop.reask": {
+  "carried_from": "DOUBLE_LOOP's own record before 2026-11-21: 62 run days from 2026-09-07, 3 false alarms by checker (R-CL114-1 option E)",
+  "consecutive_false_alarms": 0,
+  "false_alarms": 3,
+  "mutation_recall": 1.0,
+  "quarantine_note": "2026-11-01: 2 consecutive false alarms (H10); repair and re-measure mutation recall before any rung above QUARANTINED",
+  "rung": "QUARANTINED",
+  "runs": 71,
+  "suite": "double_loop.reask"
+ },
+ "grounded.deterministic": {
+  "carried_from": null,
+  "consecutive_false_alarms": 0,
+  "false_alarms": 4,
+  "mutation_recall": 1.0,
+  "quarantine_note": null,
+  "rung": "AMBER_ONLY",
+  "runs": 77,
+  "suite": "grounded.deterministic"
+ },
+ "productive.charts": {
+  "carried_from": null,
+  "consecutive_false_alarms": 0,
+  "false_alarms": 31,
+  "mutation_recall": 1.0,
+  "quarantine_note": "2026-11-26: 2 consecutive false alarms (H10); repair and re-measure mutation recall before any rung above QUARANTINED",
+  "rung": "QUARANTINED",
+  "runs": 77,
+  "suite": "productive.charts"
+ }
+}

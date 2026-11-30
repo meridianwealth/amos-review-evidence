@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_cl134_salted_hash_seeds.py::test_the_real_tree_has_no_unexplained_hash_call_and_no_stale_allowance` reads red since code commit 9828677461 by A5 (F182-LIVE-DISK-UNWATCHED)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F117-STAGE-CENSUS-RECEIPTS close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit 9828677461 of A5 (F182-LIVE-DISK-UNWATCHED); refined from the selected commit 2562ac3b8e over 54 unselected commits; probes 144:red, 144:unlinked red, 0:green, 72:red, 36:green, 54:green, 63:red, 58:green, 60:green, 61:red, 60:green, 61:red, refine 27:green, refine 40:red, refine 33:red, refine 30:red, refine 28:red, refine 27:green, refine 28:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F182-LIVE-DISK-UNWATCHED"
+}

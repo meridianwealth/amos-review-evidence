@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_register_order_is_derived.py::test_a_row_comes_AFTER_every_live_row_it_declares_as_a_blocker` reads red since vault commit f3d4271182 by A2 (F16-PAPER-AND-FORWARD-EVIDENCE)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F45-CITATION-ARTIFACTS-PATH close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by vault commit f3d4271182 of A2 (F16-PAPER-AND-FORWARD-EVIDENCE); probes 832:red, 832:unlinked red, 0:green, 416:green, 624:red, 520:green, 572:red, 546:green, 559:green, 565:red, 562:red, 560:green, 561:green, 561:green, 562:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F16-PAPER-AND-FORWARD-EVIDENCE"
+}

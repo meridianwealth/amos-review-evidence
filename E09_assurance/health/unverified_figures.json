@@ -1,0 +1,50 @@
+{
+ "by_state": {
+  "TESTED": [
+   "BH-ISUS-001",
+   "S-BG-0238",
+   "S-BG-0239",
+   "S-BG-11265",
+   "S-BG-12567",
+   "S-BG-7669"
+  ],
+  "THIN": [
+   "S-BG-10924",
+   "S-BG-14325",
+   "S-BG-7685",
+   "S-BG-8878"
+  ],
+  "UNCOUNTED": [
+   "S-BG-10385",
+   "S-BG-7900",
+   "S-BG-7903"
+  ],
+  "UNFALSIFIABLE": [],
+  "UNVERIFIED": [
+   "S-BG-10696",
+   "S-BG-15164"
+  ]
+ },
+ "metrics_measured_on": "2026-10-17",
+ "outcome": "GREEN",
+ "published": 15,
+ "reasons": {
+  "BH-ISUS-001": "TESTED: 56 informative forward observations, at or above the ruled 30",
+  "S-BG-0238": "TESTED: 31 informative forward observations, at or above the ruled 30",
+  "S-BG-0239": "TESTED: 55 informative forward observations, at or above the ruled 30",
+  "S-BG-10385": "UNCOUNTED: a T2 row exists (DEMOTED) and carries no evidence block \u2014 the forward record was never counted: forward judge: T0 since 2026-11-20 (LESSON-T1|S-BG-10385|2026-11-19); see data/tester/stage_events.jsonl",
+  "S-BG-10696": "UNVERIFIED: 0 informative forward observations: the replay figures have been tested by nothing",
+  "S-BG-10924": "THIN: 24 of the ruled 30 informative forward observations \u2014 falsifiable, thinly tested",
+  "S-BG-11265": "TESTED: 32 informative forward observations, at or above the ruled 30",
+  "S-BG-12567": "TESTED: 48 informative forward observations, at or above the ruled 30",
+  "S-BG-14325": "THIN: 24 of the ruled 30 informative forward observations \u2014 falsifiable, thinly tested",
+  "S-BG-15164": "UNVERIFIED: 0 informative forward observations: the replay figures have been tested by nothing",
+  "S-BG-7669": "TESTED: 37 informative forward observations, at or above the ruled 30",
+  "S-BG-7685": "THIN: 9 of the ruled 30 informative forward observations \u2014 falsifiable, thinly tested",
+  "S-BG-7900": "UNCOUNTED: a T2 row exists (VOID) and carries no evidence block \u2014 the forward record was never counted: S-BG-7900: VOID by ruling (config/void_evidence.yaml; ledger addendum 665 section 1)",
+  "S-BG-7903": "UNCOUNTED: a T2 row exists (VOID) and carries no evidence block \u2014 the forward record was never counted: S-BG-7903: VOID by ruling (config/void_evidence.yaml; ledger addendum 665 section 1)",
+  "S-BG-8878": "THIN: 26 of the ruled 30 informative forward observations \u2014 falsifiable, thinly tested"
+ },
+ "run_on": "2026-11-29",
+ "t2_present": true
+}

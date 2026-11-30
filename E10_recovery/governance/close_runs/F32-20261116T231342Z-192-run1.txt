@@ -1,0 +1,11 @@
+HANDOFF CHECK F32-REGIME-LOOPS-NOT-RUNNING (session A4, HEAD f301232f): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_f49_windowed_rho.py::test_the_gate_artifact_is_green_with_every_plant_red [red at HEAD and in the live tree] - AssertionError: assert ('RED' == 'GREEN'
+  ok  A  addendum 1265, 5 cited commit(s) at HEAD
+  ok  L  1 line(s), each tagged
+  ok  H  report received 2026-11-16
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_f49_windowed_rho.py::test_the_gate_artifact_is_green_with_every_plant_red over 98 commit(s) (9 code, 89 vault)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "red in the close's linked tree and green in an unlinked clean tree at the same commits: the layout (data/ and artifacts/ joined onto the live stores) causes it, not a commit", "kind": "test", "label": "ENV", "probes": ["98:red", "98:unlinked green"], "red": "tests/test_f49_windowed_rho.py::test_the_gate_artifact_is_green_with_every_plant_red", "repo": null, "session": null}
+NOT CLOSED: F32-REGIME-LOOPS-NOT-RUNNING stays OPEN to A4 — finish what is listed above

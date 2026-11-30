@@ -1,0 +1,637 @@
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\pkgutil.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\collections\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\keyword.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\operator.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\reprlib.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\functools.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\weakref.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_weakrefset.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\loop_alerts.py	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\loop_alerts.py	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\loop_alerts.py	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\__future__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\argparse.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\enum.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\_compiler.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\_parser.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\_constants.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\_casefix.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\copyreg.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\gettext.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\datetime.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\html\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\html	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\html\__pycache__\entities.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__pycache__\decoder.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__pycache__\scanner.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__pycache__\encoder.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\traceback.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\textwrap.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\warnings.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_py_warnings.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\codeop.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\tokenize.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\token.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_colorize.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\dataclasses.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\copy.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\inspect.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\annotationlib.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\ast.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\dis.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\opcode.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_opcode_metadata.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\contextlib.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\glob.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\fnmatch.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__pycache__\_os.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\__init__.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__init__.py	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__	
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\__init__.cpython-314.pyc.1658969703248	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\__init__.cpython-314.pyc.1658969703248	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\__init__.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\__init__.cpython-314.pyc	rename-target
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\ask.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask.cpython-314.pyc.1658968928400	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask.cpython-314.pyc.1658968928400	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask.cpython-314.pyc	rename-target
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\subprocess.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\locale.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\signal.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\threading.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\typing.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\authority.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\gate_evidence.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\vault_path.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\shutil.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\bz2.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\_common\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\_common	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\_common\__pycache__\_streams.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\lzma.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\zstd\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\zstd	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\zstd\__pycache__\_zstdfile.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\tempfile.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\random.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\bisect.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\git_env.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\git_env_planted_setters.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask_plants.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\ask_plants.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask_plants.cpython-314.pyc.1658970714192	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask_plants.cpython-314.pyc.1658970714192	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask_plants.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\ask_plants.cpython-314.pyc	rename-target
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\hashlib.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\content.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\content.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\content.cpython-314.pyc.1658971407680	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\content.cpython-314.pyc.1658971407680	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\content.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\content.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\outbox.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\outbox.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\outbox.cpython-314.pyc.1658971408544	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\outbox.cpython-314.pyc.1658971408544	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\outbox.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\outbox.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\queue.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\queue.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\queue.cpython-314.pyc.1658971407968	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\queue.cpython-314.pyc.1658971407968	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\queue.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\queue.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rules.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\rules.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rules.cpython-314.pyc.1658971408112	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rules.cpython-314.pyc.1658971408112	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rules.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rules.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\telegram.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\telegram.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\telegram.cpython-314.pyc.1658971916368	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\telegram.cpython-314.pyc.1658971916368	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\telegram.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\telegram.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\live_root.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\RELEASE.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\__pycache__\secret_env.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.env	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.env	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.env	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\__pycache__\__init__.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\__pycache__\daemon_manager.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\daemon_manager.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\__pycache__\daemon_manager.cpython-314.pyc.1658971945792	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\__pycache__\daemon_manager.cpython-314.pyc.1658971945792	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\__pycache__\daemon_manager.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\scripts\__pycache__\daemon_manager.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\tester.pid.json	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\socket.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil\__pycache__\_common.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil\__pycache__\_ntuples.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil\__pycache__\_pswindows.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\creation.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\fabric.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\cost_sensitivity.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\venue_fees.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\executor.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\regime.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\cross_asset.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\fill_capture.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\kappa_collector.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\major_cost.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\probe_weekly.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\daemon\shared_watch.pid.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\kill_switch.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\kill_switch.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\kill_switch.cpython-314.pyc.1659013414960	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\kill_switch.cpython-314.pyc.1659013414960	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\kill_switch.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\kill_switch.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\account_lock.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\account_lock.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\account_lock.cpython-314.pyc.1659013415600	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\account_lock.cpython-314.pyc.1659013415600	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\account_lock.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\account_lock.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\kill_switch.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\live_state.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\work_orders.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\loop_progress.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\reporting\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\reporting	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\reporting\__pycache__\owner_tasks.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\reporting\__pycache__\crew_projection.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\health\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\health	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\health\__pycache__\ledger.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\health\__pycache__\question_bank.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\closure_chain.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\work_orders.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\t2_status.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\venue_fee_measure.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\base64.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\struct.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\hmac.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\statistics.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\numbers.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\fractions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\decimal.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\parse.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\ipaddress.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\cost_registry.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\fee_ladder.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\venue_fee_factory.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\venue_fee_adapter_base.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\venue_fee_notional.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\venue_fee_notional_min.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\venue_fee_per_share.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\venue_fee_measurements.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\ibkr_cost_previews.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\ibkr_quote_spreads.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\account_fee_state.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\health\venue_fee_measurements.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\account_conversion.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\data\health\venue_fee_measurements.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\cell_cost.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\cell_cost.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\cell_cost.cpython-314.pyc.1659047981936	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\cell_cost.cpython-314.pyc.1659047981936	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\cell_cost.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\cell_cost.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\kappa_estimate.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\execution\__pycache__\per_instrument_cost.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\prospecting\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\prospecting	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\prospecting\__pycache__\cost_coverage.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\prospecting\cost_coverage.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\prospecting\__pycache__\cost_coverage.cpython-314.pyc.1659009500944	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\prospecting\__pycache__\cost_coverage.cpython-314.pyc.1659009500944	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\prospecting\__pycache__\cost_coverage.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\prospecting\__pycache__\cost_coverage.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\t2_status.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\testing\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\testing	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\testing\__pycache__\cost_dial.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\t2_status.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\testing\__pycache__\containment.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\__pycache__\config.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\config.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\__pycache__\config.cpython-314.pyc.1659009191056	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\__pycache__\config.cpython-314.pyc.1659009191056	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\__pycache__\config.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\__pycache__\config.cpython-314.pyc	rename-target
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\error.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\tokens.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\events.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\nodes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\loader.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\reader.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\scanner.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\parser.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\composer.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\constructor.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\resolver.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\dumper.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\emitter.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\serializer.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\representer.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\cyaml.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\config_resolution.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\base.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\exceptions.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\registry.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\verification_gate.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\freshness.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\freshness.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\freshness.cpython-314.pyc.1659010364272	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\freshness.cpython-314.pyc.1659010364272	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\freshness.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\data_vendors\__pycache__\freshness.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\session_calendar.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zoneinfo\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zoneinfo	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zoneinfo\__pycache__\_tzpath.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\sysconfig\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zoneinfo\__pycache__\_common.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\config\system.yaml	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\__pycache__\cp1252.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\fundamentals	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\fx_candles	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\minutes	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\presample	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\splits	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\vintages	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\vintages	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\splits	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\presample	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\minutes	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\fx_candles	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\fundamentals	
+LIST	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\cache\binance_ohlcv	
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\durable_replace.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes\__pycache__\_endian.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes\__pycache__\wintypes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes\__pycache__\_layout.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\_common.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\abc.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\_functional.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Asia\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\_adapters.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\__pycache__\readers.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\readers.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\_path\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\_path	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\_path\__pycache__\glob.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\_itertools.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Asia\Hong_Kong	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\America\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\America\New_York	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\America\Toronto	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Europe\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Europe\London	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Australia\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Australia\Sydney	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\citation_check.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\citation_check.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\citation_check.cpython-314.pyc.1659011024976	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\citation_check.cpython-314.pyc.1659011024976	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\citation_check.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\citation_check.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\MILESTONE_LEDGER.md	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rulings.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\rulings.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rulings.cpython-314.pyc.1659010297280	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rulings.cpython-314.pyc.1659010297280	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rulings.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\rulings.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\executor_record.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\locked_append.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\register_shape.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\register_shape.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\register_shape.cpython-314.pyc.1659011032496	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\register_shape.cpython-314.pyc.1659011032496	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\register_shape.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\register_shape.cpython-314.pyc	rename-target
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\gzip.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\id_registry.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\id_registry.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\id_registry.cpython-314.pyc.1659011034096	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\id_registry.cpython-314.pyc.1659011034096	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\id_registry.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\id_registry.cpython-314.pyc	rename-target
+READ	<HOME>\Documents\AMOS-vault\05-build\cost-and-paper-build-order.md	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\__pycache__\utf_16_le.cpython-314.pyc	r
+READ	<HOME>\Documents\AMOS-vault\05-build\m14-stage1-items.md	r
+READ	<HOME>\Documents\AMOS-vault\05-build\open-items.md	r
+READ	<HOME>\Documents\AMOS-vault\05-build\retired-items.md	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\shared_watch.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\shared_watch.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\shared_watch.cpython-314.pyc.1659017021840	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\shared_watch.cpython-314.pyc.1659017021840	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\shared_watch.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\shared_watch.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\shared_watch\events.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\assignments_health.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\reporting\__pycache__\receipts.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\live_tree.cpython-314.pyc	r
+SUBPROCESS	C:\dev\AdaptiveApex\releases\r20261111-b88fad4	git -C C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod rev-parse --git-common-dir
+SUBPROCESS	C:\dev\AdaptiveApex\releases\r20261111-b88fad4	git -C C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod rev-parse --show-toplevel
+SUBPROCESS	C:\dev\AdaptiveApex\releases\r20261111-b88fad4	git -C C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod rev-parse --git-common-dir
+SUBPROCESS	C:\dev\AdaptiveApex\releases\r20261111-b88fad4	git -C C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod rev-parse --show-toplevel
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\receipts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\receipts\chain.jsonl.rwlock	a+
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\receipts\chain.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.git\amos-live-stores\1e8b05291ab5\receipts\chain.mirror.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\family_convention.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\config\family_conventions.yaml	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\close_queue.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\close_queue.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\close_queue.cpython-314.pyc.1659047158416	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\close_queue.cpython-314.pyc.1659047158416	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\close_queue.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\close_queue.cpython-314.pyc	rename-target
+READ	<HOME>\Documents\AMOS-vault\05-build\cost-and-paper-build-order.md	r
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\register_snapshots\cost-and-paper-build-order	
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\register_snapshots\cost-and-paper-build-order\index.jsonl	r
+READ	<HOME>\Documents\AMOS-vault\05-build\m14-stage1-items.md	r
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\register_snapshots\m14-stage1-items	
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\register_snapshots\m14-stage1-items\index.jsonl	r
+READ	<HOME>\Documents\AMOS-vault\05-build\open-items.md	r
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\register_snapshots\open-items	
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\register_snapshots\open-items\index.jsonl	r
+READ	<HOME>\Documents\AMOS-vault\05-build\retired-items.md	r
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\register_snapshots\retired-items	
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\register_snapshots\retired-items\index.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\wording.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\wording.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\wording.cpython-314.pyc.1659009059408	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\wording.cpython-314.pyc.1659009059408	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\wording.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\wording.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\RELEASE.json	r
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\logging\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\string\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\exceptions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\errors.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http\__pycache__\client.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\parser.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\feedparser.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\_policybase.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\header.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\quoprimime.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\base64mime.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\charset.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\encoders.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\quopri.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\utils.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\_parseaddr.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\message.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\_encoded_words.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\iterators.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\ssl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\_base_connection.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\connection.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\timeout.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\request.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\util.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\response.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\retry.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\ssl_.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\url.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\ssltransport.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\wait.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\_collections.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\_version.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\connectionpool.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\queue.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\heapq.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\_request_methods.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\filepost.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\fields.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\mimetypes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\response.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\connection.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\http2\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\_meta.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\_collections.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\_functools.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\_itertools.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\__pycache__\abc.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\http2	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\http2\__pycache__\probe.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\ssl_match_hostname.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\proxy.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\poolmanager.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\exceptions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\compat.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\api.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\cd.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\constant.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\utils.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\models.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\legacy.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\version.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http\__pycache__\cookiejar.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\request.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\error.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\response.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\calendar.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http\__pycache__\cookies.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\packages.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\core.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\idnadata.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\intranges.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\package_data.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\utils.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\certs.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\certifi\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\certifi	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\certifi\__pycache__\core.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\__version__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\_internal_utils.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\cookies.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\structures.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\api.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\sessions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\adapters.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\auth.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\models.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\__pycache__\idna.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\stringprep.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\hooks.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\status_codes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\contrib\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\contrib	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\contrib\__pycache__\socks.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\netrc.cpython-314.pyc	r
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\activity.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\activity.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\activity.cpython-314.pyc.1659021798064	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\activity.cpython-314.pyc.1659021798064	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\activity.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\alerts\__pycache__\activity.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\governance\releases.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\live_state.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\order_event_log.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\order_event_log.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\order_event_log.cpython-314.pyc.1659021801264	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\order_event_log.cpython-314.pyc.1659021801264	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\order_event_log.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\runtime\__pycache__\order_event_log.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\health\__pycache__\creation_funnel.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_passes.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_failures.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_passes.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_failures.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_passes.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_failures.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_progress.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\judgement_record.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\judgement_record.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\judgement_record.cpython-314.pyc.1659021802384	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\judgement_record.cpython-314.pyc.1659021802384	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\judgement_record.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\judgement_record.cpython-314.pyc	rename-target
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\loop_record.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\research\__pycache__\trial_registry.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\trials\kc4_pool.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_passes.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_failures.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_events.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_hunt_allocation.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_progress.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\reporting\__pycache__\crew_activity.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\prospecting\targeting_table.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\harness_ledger.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\full_assurance_report.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\prospecting\fabric_ledger.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\prospecting\loop_progress.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\prospecting\targeting_table.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_failures.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_passes.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\loop_progress.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\t2_status.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\work_orders.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\daemon_starts.log	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\authority_ladder.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_hunt_allocation.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\prospecting\__pycache__\phase_calendar.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_data_gap_state.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\testing\__pycache__\forward_registry.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\testing\__pycache__\forward_holds.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\registry.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\config\void_evidence.yaml	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\t0_parity.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\t1_state.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\t2_status.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\testing\__pycache__\forward_exposure.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\tester\telemetry.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\reporting\__pycache__\failure_learning.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_hunt_allocation.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\prospecting\fabric_ledger.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\prospecting\frontier.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_failures.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\loop_state\bg_data_gate.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\forward\lessons.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\testing\__pycache__\lesson_resolution.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\forward\lesson_resolutions.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\findings.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\health\work_orders.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\health\__pycache__\learning_health.cpython-314.pyc	r
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	a
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\sitting.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\updates_offset.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\heartbeat.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\outbox.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\ask_plants.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\asks.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\ask_rung.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\live_stores.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\live_stores.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\live_stores.cpython-314.pyc.1658998401552	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\live_stores.cpython-314.pyc.1658998401552	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\live_stores.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\live_stores.cpython-314.pyc	rename-target
+SUBPROCESS	C:\dev\AdaptiveApex\releases\r20261111-b88fad4	git -C C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod rev-parse --git-common-dir
+SUBPROCESS	C:\dev\AdaptiveApex\releases\r20261111-b88fad4	git -C C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod rev-parse --show-toplevel
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\store_floor.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\store_floor.py	r
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\store_floor.cpython-314.pyc.1658998398992	1409
+RENAME	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\store_floor.cpython-314.pyc.1658998398992	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\store_floor.cpython-314.pyc
+WRITE	C:\dev\AdaptiveApex\releases\r20261111-b88fad4\adaptive_apex\governance\__pycache__\store_floor.cpython-314.pyc	rename-target
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.git\amos-live-stores\1e8b05291ab5	
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.git\amos-live-stores\1e8b05291ab5	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.git\amos-live-stores\1e8b05291ab5\floors.json.rwlock	a+
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.git\amos-live-stores\1e8b05291ab5\floors.json	r
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.git\amos-live-stores\1e8b05291ab5	
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.git\amos-live-stores\1e8b05291ab5	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.git\amos-live-stores\1e8b05291ab5\floors.json.rwlock	a+
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\.git\amos-live-stores\1e8b05291ab5\floors.json	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\asks.jsonl	r
+READ	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\ask_plants.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts	
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\heartbeat.json.tmp	w
+RENAME	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\heartbeat.json.tmp	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\heartbeat.json
+WRITE	C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod\data\alerts\heartbeat.json	rename-target

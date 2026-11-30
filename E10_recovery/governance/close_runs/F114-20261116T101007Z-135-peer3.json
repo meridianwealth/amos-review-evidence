@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_cl544_nul_tail_readers.py::test_no_standing_loop_reads_a_row_store_unguarded` reads red since code commit 7b5b097998 by A8 (F183-SHADOW-COMPARATOR-DEPLETION)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F114-STATED-GAPS-SHAPE close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit 7b5b097998 of A8 (F183-SHADOW-COMPARATOR-DEPLETION); probes 154:red, 154:unlinked red, 0:green, 77:green, 115:green, 134:red, 124:red, 119:green, 121:red, 120:green, 120:green, 121:red, refine 15:green, refine 23:green, refine 27:green, refine 29:green, refine 30:green, refine 30:green, refine 31:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F183-SHADOW-COMPARATOR-DEPLETION"
+}

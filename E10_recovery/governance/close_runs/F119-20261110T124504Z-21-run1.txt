@@ -1,0 +1,13 @@
+HANDOFF CHECK F119-S28-RELEASE-FLOW (session adaptive-apex-oneclick-prod-8a, HEAD 62368fc0): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_decline_staleness.py::test_the_declines_have_been_verified_against_the_current_surface [red at HEAD and in the live tree]; red only in the live tree (green at HEAD, another session's uncommitted lines): ['tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy']
+  ok  A  addendum 1118, 2 cited commit(s) at HEAD
+  ok  L  5 line(s), each tagged
+  ok  H  report received 2026-11-10
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy over 45 commit(s) (25 code, 20 vault)
+  red cause: locating tests/test_decline_staleness.py::test_the_declines_have_been_verified_against_the_current_surface over 20 commit(s) (0 code, 20 vault)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["45:green"], "red": "tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy", "repo": null, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["20:green"], "red": "tests/test_decline_staleness.py::test_the_declines_have_been_verified_against_the_current_surface", "repo": null, "session": null}
+NOT CLOSED: F119-S28-RELEASE-FLOW stays OPEN to adaptive-apex-oneclick-prod-8a — finish what is listed above

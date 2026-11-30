@@ -1,0 +1,1 @@
+{"pid": 41724, "script": "scripts/loop_alerts.py", "log": "data/alerts/alerts_run.log", "started_at": 1795148301, "create_time": 1795148301.4669335, "git_commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc", "source_fp": "29c17082fd3dfe43", "release": "r20261118-9af1181", "root": "C:\\dev\\AdaptiveApex\\releases\\r20261118-9af1181"}

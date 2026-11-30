@@ -1,0 +1,1 @@
+{"pid": 25480, "script": "scripts/measure_per_instrument_cost.py", "log": "data/health/major_cost_run.log", "started_at": 1795148323, "create_time": 1795148323.5537677, "git_commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc", "source_fp": "2ab73b98c3b292b0", "release": "r20261118-9af1181", "root": "C:\\dev\\AdaptiveApex\\releases\\r20261118-9af1181"}

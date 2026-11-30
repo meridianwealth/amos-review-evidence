@@ -1,0 +1,1 @@
+{"pid": 44172, "script": "scripts/weekly_probe.py", "log": "data/tester/probe_weekly_run.log", "started_at": 1795148325, "create_time": 1795148325.4405913, "git_commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc", "source_fp": "b5ca043a894f1b83", "release": "r20261118-9af1181", "root": "C:\\dev\\AdaptiveApex\\releases\\r20261118-9af1181"}

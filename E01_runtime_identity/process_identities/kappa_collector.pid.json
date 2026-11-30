@@ -1,0 +1,1 @@
+{"pid": 23444, "script": "scripts/measure_kraken_kappa.py", "log": "data/health/kraken_kappa_run.log", "started_at": 1795148321, "create_time": 1795148321.564437, "git_commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc", "source_fp": "6375073a66bd96d4", "release": "r20261118-9af1181", "root": "C:\\dev\\AdaptiveApex\\releases\\r20261118-9af1181"}

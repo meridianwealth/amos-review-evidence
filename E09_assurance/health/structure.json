@@ -1,0 +1,205 @@
+{
+ "functions": 18519,
+ "joined": [
+  "adaptive_apex/execution/cost_registry.py::build_default_registry",
+  "adaptive_apex/health/fix_loop.py::checker_step",
+  "adaptive_apex/health/learning_health.py::analyze_creation_learning",
+  "adaptive_apex/prospecting/cost_coverage.py::cost_block",
+  "adaptive_apex/research/robustness_gate.py::assemble",
+  "scripts/loop_alerts.py::cycle",
+  "scripts/loop_background.py::prepare_instrument",
+  "scripts/loop_background.py::run_cell_pipeline",
+  "scripts/mc_cl41_required_depth.py::main",
+  "scripts/mc_cl65_sesoi_v2.py::main",
+  "scripts/mc_f102_averaged_trading.py::_invariants",
+  "scripts/mc_joint_signal_replay.py::main",
+  "scripts/mc_joint_signal_replay_v2.py::main",
+  "scripts/mc_loop_stage_noop.py::drive",
+  "scripts/mc_portfolio_risk_thresholds.py::main",
+  "scripts/mc_wave_claims.py::simulate",
+  "scripts/t1_paper_run.py::main",
+  "scripts/t2_live_run.py::main",
+  "tools/assignments.py::main",
+  "tools/fold_claim.py::main",
+  "tools/fold_clusters.py::main"
+ ],
+ "length_threshold": 200,
+ "locals_threshold": 40,
+ "longest": [
+  [
+   1141,
+   "adaptive_apex/runtime/pipeline.py::process_market_event"
+  ],
+  [
+   991,
+   "adaptive_apex/health/full_assurance.py::run_full_assurance"
+  ],
+  [
+   947,
+   "scripts/loop_background.py::judge_survivor"
+  ],
+  [
+   814,
+   "scripts/loop_background.py::run_cell_pipeline"
+  ],
+  [
+   694,
+   "scripts/run_health_checker.py::main"
+  ]
+ ],
+ "over": {
+  "adaptive_apex/execution/cost_registry.py::build_default_registry": {
+   "length": 217,
+   "locals": 9
+  },
+  "adaptive_apex/health/closure_chain.py::advance_all": {
+   "length": 285,
+   "locals": 56
+  },
+  "adaptive_apex/health/fix_loop.py::checker_step": {
+   "length": 204,
+   "locals": 54
+  },
+  "adaptive_apex/health/full_assurance.py::run_full_assurance": {
+   "length": 991,
+   "locals": 113
+  },
+  "adaptive_apex/health/learning_health.py::analyze_creation_learning": {
+   "length": 225,
+   "locals": 49
+  },
+  "adaptive_apex/health/loop_stages.py::grade": {
+   "length": 216,
+   "locals": 64
+  },
+  "adaptive_apex/prospecting/cost_coverage.py::cost_block": {
+   "length": 238,
+   "locals": 11
+  },
+  "adaptive_apex/research/robustness_gate.py::assemble": {
+   "length": 259,
+   "locals": 13
+  },
+  "adaptive_apex/runtime/live_bot.py::process_symbol": {
+   "length": 425,
+   "locals": 23
+  },
+  "adaptive_apex/runtime/pipeline.py::__init__": {
+   "length": 374,
+   "locals": 8
+  },
+  "adaptive_apex/runtime/pipeline.py::process_market_event": {
+   "length": 1141,
+   "locals": 67
+  },
+  "adaptive_apex/scenarios/apex_harness.py::_pipeline_eval": {
+   "length": 236,
+   "locals": 6
+  },
+  "scripts/break_paper_defects_3_to_13.py::main": {
+   "length": 228,
+   "locals": 44
+  },
+  "scripts/calibration_run.py::main": {
+   "length": 211,
+   "locals": 63
+  },
+  "scripts/emit_register_rows.py::build_candidates": {
+   "length": 230,
+   "locals": 28
+  },
+  "scripts/loop_alerts.py::cycle": {
+   "length": 205,
+   "locals": 45
+  },
+  "scripts/loop_background.py::judge_survivor": {
+   "length": 947,
+   "locals": 163
+  },
+  "scripts/loop_background.py::main": {
+   "length": 574,
+   "locals": 90
+  },
+  "scripts/loop_background.py::prepare_instrument": {
+   "length": 519,
+   "locals": 43
+  },
+  "scripts/loop_background.py::run_cell_pipeline": {
+   "length": 814,
+   "locals": 105
+  },
+  "scripts/mc_cl41_required_depth.py::main": {
+   "length": 518,
+   "locals": 166
+  },
+  "scripts/mc_cl65_sesoi_v2.py::main": {
+   "length": 503,
+   "locals": 139
+  },
+  "scripts/mc_cost_by_instrument_and_size.py::main": {
+   "length": 230,
+   "locals": 44
+  },
+  "scripts/mc_f102_averaged_trading.py::_invariants": {
+   "length": 229,
+   "locals": 123
+  },
+  "scripts/mc_joint_signal_replay.py::main": {
+   "length": 459,
+   "locals": 180
+  },
+  "scripts/mc_joint_signal_replay_v2.py::main": {
+   "length": 464,
+   "locals": 180
+  },
+  "scripts/mc_loop_stage_noop.py::drive": {
+   "length": 263,
+   "locals": 39
+  },
+  "scripts/mc_portfolio_risk_thresholds.py::main": {
+   "length": 217,
+   "locals": 89
+  },
+  "scripts/mc_roll_identification.py::main": {
+   "length": 206,
+   "locals": 44
+  },
+  "scripts/mc_wave_claims.py::simulate": {
+   "length": 334,
+   "locals": 77
+  },
+  "scripts/run_health_checker.py::main": {
+   "length": 694,
+   "locals": 57
+  },
+  "scripts/run_prospecting.py::main": {
+   "length": 447,
+   "locals": 89
+  },
+  "scripts/run_specifications.py::main": {
+   "length": 220,
+   "locals": 67
+  },
+  "scripts/t1_paper_run.py::main": {
+   "length": 293,
+   "locals": 66
+  },
+  "scripts/t2_live_run.py::main": {
+   "length": 397,
+   "locals": 84
+  },
+  "tools/assignments.py::main": {
+   "length": 234,
+   "locals": 46
+  },
+  "tools/fold_claim.py::main": {
+   "length": 292,
+   "locals": 53
+  },
+  "tools/fold_clusters.py::main": {
+   "length": 558,
+   "locals": 62
+  }
+ },
+ "run_on": "2026-11-29"
+}

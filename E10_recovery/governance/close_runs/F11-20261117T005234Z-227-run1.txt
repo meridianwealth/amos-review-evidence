@@ -1,0 +1,15 @@
+  phase: verify started 2026-11-22T05:45:16Z
+  phase: T started 2026-11-22T05:45:30Z
+  phase: T finished 2026-11-22T05:54:39Z
+  phase: verify finished 2026-11-22T05:54:39Z
+HANDOFF CHECK F11-REGIME-MODULES-UNREACHED (session A5, HEAD be4a4175): FAIL
+  BAD R  open row(s) ['CL-04', 'CL-52', 'CL-782']
+  BAD B  the board does not read the cluster DONE
+  ok  T  57 file(s): 870 passed in 537.37s (0:08:57)
+  ok  A  addendum 1243, 4 cited commit(s) at HEAD
+  ok  L  1 line(s), each tagged
+  ok  H  report received 2026-11-16
+  BAD G  NOT RUN: R, B already failed, so the close cannot pass; G runs when every other check passes
+  phase: red cause started 2026-11-22T05:54:39Z
+  phase: red cause finished 2026-11-22T05:54:39Z
+NOT CLOSED: F11-REGIME-MODULES-UNREACHED stays OPEN to A5 — finish what is listed above

@@ -1,0 +1,1659 @@
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\scripts	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\pkgutil.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\collections\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\keyword.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\operator.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\reprlib.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\functools.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\weakref.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_weakrefset.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\scripts\loop_background.py	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\scripts\loop_background.py	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\scripts\loop_background.py	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\__future__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\argparse.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\enum.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\_compiler.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\_parser.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\_constants.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\re\__pycache__\_casefix.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\copyreg.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\gettext.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__pycache__\decoder.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__pycache__\scanner.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__pycache__\encoder.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\glob.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\contextlib.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\fnmatch.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__pycache__\_os.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\typing.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\error.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\tokens.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\events.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\nodes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\loader.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\reader.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\scanner.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\parser.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\composer.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\constructor.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\datetime.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\base64.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\struct.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\resolver.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\dumper.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\emitter.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\serializer.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\representer.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\yaml\__pycache__\cyaml.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\scripts\__pycache__\__init__.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\scripts\__pycache__\run_specifications.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\csv.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\hashlib.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\subprocess.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\locale.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\signal.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\threading.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\warnings.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_py_warnings.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\dataclasses.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\copy.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\inspect.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\annotationlib.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\ast.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\dis.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\opcode.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_opcode_metadata.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\tokenize.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\token.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\runtime\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\runtime	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\runtime\__pycache__\regime_estimator.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\bisect.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\contracts\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\contracts	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\contracts\__pycache__\regime.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\runtime\__pycache__\parameter_store.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\cross_asset_validation.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\compliance\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\compliance	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\compliance\__pycache__\universe.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\compliance\__pycache__\sharia.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\compliance\__pycache__\eligibility_registry.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\compliance\__pycache__\purification.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\compliance\__pycache__\shortlist.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\stats\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\stats	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\stats\__pycache__\alignment.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\measurement_runner.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\deflated_sharpe.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\edge_decay.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\implementation_shortfall.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\pbo.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\regime_performance.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\return_shape.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\walk_forward.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\post_test_record.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\backtest_costs.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\execution\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\execution	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\execution\__pycache__\cost_registry.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\execution\__pycache__\fee_ladder.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\execution\__pycache__\venue_fee_factory.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\execution\__pycache__\venue_fee_adapter_base.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\execution\__pycache__\venue_fee_notional.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\execution\__pycache__\venue_fee_notional_min.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\execution\__pycache__\venue_fee_per_share.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\conviction_calibration.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\evidence_collector.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\hansen_spa.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\random.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\statistics.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\numbers.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\fractions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\decimal.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\strategy_testing\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\strategy_testing	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\strategy_testing\__pycache__\kill_criteria.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\robustness_gate.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\scripts\__pycache__\build_conviction_register.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\strategy_library.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\holdout.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\contracts\__pycache__\observation.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\stepping_view.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\rule_library.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\base.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\exceptions.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\registry.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\verification_gate.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\market_data.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\bar_completeness.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zoneinfo\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zoneinfo	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zoneinfo\__pycache__\_tzpath.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\sysconfig\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zoneinfo\__pycache__\_common.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\routing.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\runtime\__pycache__\session_calendar.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\governance\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\governance	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\governance\__pycache__\authority.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\governance\__pycache__\gate_evidence.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\governance\__pycache__\locked_append.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\governance\__pycache__\jsonl_rows.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\series\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\series	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\series\__pycache__\trusted_series.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\series\__pycache__\provenance.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\contracts\__pycache__\resolution.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\known_knowns.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\creation_score.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\drawdown_limit.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\edge_screen.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\shape_family_map.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\tier_budget.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\trial_registry.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\judge.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\tail_correlation.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\selection_overfit.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\monte_carlo.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\holdout_discipline.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\held_book.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\series\__pycache__\adjusted_source.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\series\__pycache__\cache_provenance.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\testing\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\testing	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\testing\__pycache__\asset_access.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\contracts\__pycache__\declared_gaps.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\testing\__pycache__\t0_parity.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\tempfile.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\shutil.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\bz2.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\_common\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\_common	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\_common\__pycache__\_streams.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\lzma.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\zstd\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\zstd	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\compression\zstd\__pycache__\_zstdfile.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\creation_feedback.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\data_gate.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\edge_map.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\family_fade.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\forward_feedback.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\runtime\__pycache__\candidate_values.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\simplicity_gate.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\version.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\_expired_attrs_2_0.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\_globals.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_utils\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_utils	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_utils\__pycache__\_convertions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\_distributor_init.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\__config__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\multiarray.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\exceptions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_exceptions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\printoptions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\contextvars.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\dtypes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\overrides.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_utils\__pycache__\_inspect.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\umath.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\numerictypes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_dtype.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_string_helpers.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_type_aliases.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\einsumfunc.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\numeric.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\shape_base.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\fromnumeric.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_methods.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\pickle.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_compat_pickle.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_ufunc_config.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_asarray.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\arrayprint.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\function_base.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\getlimits.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\memmap.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\records.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_add_newdocs.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\textwrap.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_add_newdocs_scalars.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_dtype_ctypes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\__pycache__\_internal.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes\__pycache__\_endian.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\_pytesttester.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_arraypad_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_index_tricks_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\matrixlib\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\matrixlib	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\matrixlib\__pycache__\defmatrix.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\linalg\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\linalg	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\linalg\__pycache__\_linalg.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\_array_like.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\_nbit_base.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\_nested_sequence.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\_shape.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\_char_codes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\_dtype_like.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\_nbit.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\_scalars.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_typing\__pycache__\_ufunc.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_twodim_base_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_stride_tricks_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\array_utils.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_array_utils_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_function_base_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_histograms_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_arraysetops_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_arrayterator_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_nanfunctions_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_npyio_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\format.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_format_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_utils_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\platform.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_datasource.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_iotools.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_polynomial_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_type_check_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_ufunclike_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_shape_base_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_version.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\introspect.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\mixins.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\npyio.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\scimath.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\_scimath_impl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\__pycache__\stride_tricks.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\__pycache__\_array_api_info.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\sharpe_difference.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\spawn_priors.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\testing\__pycache__\g3_resolution.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\runtime\__pycache__\prediction_ledger.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\hunt_allocation.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting\__pycache__\attention_index.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting\__pycache__\family_coverage.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting\__pycache__\focus_allocator.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting\__pycache__\budget_governor.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting\__pycache__\fabric_ledger.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting\__pycache__\frontier.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\cell_prediction.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\creation_gate.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\data_defects.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\data_gaps.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\remedy_routes.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\gate_authority.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\required_depth.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\screening_stage.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\loop_record.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\traceback.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\codeop.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_colorize.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\performance_profile.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\creation_route.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\parameter_plateau.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\pilot_test.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\spawn.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\regime_lag.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\trial_clustering.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\family_convention.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\spec_ensemble.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\station_doors.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\pit_replay.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\research\__pycache__\holdout_reservation.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\testing\__pycache__\t1_paper.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\testing\__pycache__\telemetry_store.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\testing\__pycache__\per_bar_writes.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\health\__pycache__\__init__.cpython-314.pyc	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\health	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\health\__pycache__\runtime_reach.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\socket.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil\__pycache__\_common.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil\__pycache__\_ntuples.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\psutil\__pycache__\_pswindows.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\governance\__pycache__\live_root.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\RELEASE.json	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\scripts\loop_background.py	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\loop_state\bg_events.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\loop_state	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\loop_state	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\loop_state\bg_events.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\loop_state\bg_events.jsonl	a
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\loop_state\bg_events.jsonl	a
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\config\instrument_universe.yaml	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting\__pycache__\universe_files.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\prospecting\__pycache__\creation_universe_sync.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\prospecting\instrument_universe_synced.yaml	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\prospecting\instrument_universe_discovered.yaml	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\loop_state\bg_progress.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\trials\kc4_pool.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\aux_feeds.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\fetch_memory.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\utils.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\parse.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\ipaddress.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\_parseaddr.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\response_taxonomy.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\aux\attempts.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\aux\onchain_series.csv	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\aux\attempts.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\aux\breadth_series.csv	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\aux\attempts.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\aux\leader_prices.csv	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\aux\attempts.jsonl	r
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\runtime\__pycache__\durable_replace.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes\__pycache__\wintypes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\ctypes\__pycache__\_layout.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\eodhd_adapter.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\data_vendors\__pycache__\http_client.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\logging\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\string\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\exceptions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\errors.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http\__pycache__\client.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\parser.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\feedparser.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\_policybase.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\header.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\quoprimime.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\base64mime.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\charset.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\encoders.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\quopri.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\message.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\_encoded_words.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\email\__pycache__\iterators.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\ssl.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\_base_connection.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\connection.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\timeout.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\request.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\util.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\response.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\retry.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\ssl_.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\hmac.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\url.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\ssltransport.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\wait.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\_collections.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\_version.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\connectionpool.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\queue.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\heapq.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\_request_methods.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\filepost.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\fields.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\mimetypes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\response.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\connection.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\http2\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\_path\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\_path	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\zipfile\_path\__pycache__\glob.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\_meta.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\_collections.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\_functools.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\metadata\__pycache__\_itertools.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\__pycache__\abc.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\http2	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\http2\__pycache__\probe.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\ssl_match_hostname.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\__pycache__\proxy.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\__pycache__\poolmanager.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\exceptions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\compat.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\api.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\cd.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\constant.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\utils.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\models.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\legacy.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\charset_normalizer\__pycache__\version.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http\__pycache__\cookiejar.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\request.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\error.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\__pycache__\response.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\calendar.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\http\__pycache__\cookies.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\packages.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\core.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\idnadata.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\intranges.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\idna\__pycache__\package_data.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\utils.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\certs.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\certifi\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\certifi	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\certifi\__pycache__\core.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\_common.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\abc.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\_functional.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\__version__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\_internal_utils.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\cookies.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\structures.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\_adapters.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\__pycache__\readers.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\readers.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\resources\__pycache__\_itertools.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\api.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\sessions.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\adapters.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\auth.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\models.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\__pycache__\idna.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\stringprep.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\hooks.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\__pycache__\status_codes.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\contrib\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\contrib	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\contrib\__pycache__\socks.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\netrc.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\__pycache__\_strptime.cpython-314.pyc	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\adaptive_apex\series\__pycache__\fingerprint.cpython-314.pyc	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000270_KO_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000270_KO_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000270_KO_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000270_KO_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000270_KO_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\000270_KO_ohlcv.jsonl	r
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\config\vintage_residue.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\000270_KO_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\000270_KO_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000660_KO_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000660_KO_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000660_KO_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000660_KO_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\000660_KO_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\000660_KO_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\000660_KO_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\000660_KO_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\009540_KO_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\009540_KO_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\009540_KO_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\009540_KO_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\009540_KO_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\009540_KO_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\009540_KO_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\009540_KO_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\012330_KO_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\012330_KO_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\012330_KO_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\012330_KO_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\012330_KO_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\012330_KO_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\012330_KO_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\012330_KO_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\068270_KO_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\068270_KO_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\068270_KO_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\068270_KO_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\068270_KO_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\068270_KO_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\068270_KO_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\068270_KO_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\__pycache__\__init__.cpython-314.pyc	r
+LIST	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Asia\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Asia\Hong_Kong	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\1177_HK_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\1177_HK_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\1177_HK_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\1177_HK_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\1177_HK_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\1177_HK_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\1177_HK_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\1177_HK_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\267260_KO_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\267260_KO_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\267260_KO_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\267260_KO_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\267260_KO_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\267260_KO_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\267260_KO_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\267260_KO_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3606_HK_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3606_HK_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3606_HK_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3606_HK_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3606_HK_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\3606_HK_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\3606_HK_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\3606_HK_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3993_HK_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3993_HK_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3993_HK_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3993_HK_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\3993_HK_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\3993_HK_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\3993_HK_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\3993_HK_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\America\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\America\New_York	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AAPL_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AAPL_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AAPL_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AAPL_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AAPL_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AAPL_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AAPL_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AAPL_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABBV_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABBV_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABBV_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABBV_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABBV_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ABBV_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ABBV_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ABBV_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABT_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABT_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABT_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABT_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ABT_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ABT_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ABT_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ABT_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ACN_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ACN_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ACN_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ACN_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ACN_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ACN_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ACN_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ACN_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADA-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADA-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADA-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADA-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADA-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADA-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADA-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADA-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADBE_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADBE_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADBE_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADBE_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADBE_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADBE_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADBE_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADBE_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADDYY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADDYY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADDYY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADDYY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADDYY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADDYY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADDYY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADDYY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADI_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADI_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADI_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADI_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADI_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADI_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADI_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADI_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADM_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADM_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADM_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADM_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADM_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADM_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADM_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADM_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADSK_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADSK_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADSK_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADSK_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ADSK_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADSK_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADSK_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ADSK_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\America\Toronto	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AEM_TO_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AEM_TO_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AEM_TO_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AEM_TO_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AEM_TO_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AEM_TO_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AEM_TO_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AEM_TO_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AIQUY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AIQUY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AIQUY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AIQUY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AIQUY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AIQUY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AIQUY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AIQUY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKAM_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKAM_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKAM_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKAM_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKAM_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AKAM_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AKAM_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AKAM_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKT-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKT-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKT-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKT-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AKT-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AKT-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AKT-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AKT-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALB_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALB_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALB_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALB_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALB_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ALB_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ALB_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ALB_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGN_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGN_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGN_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGN_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGN_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ALGN_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ALGN_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ALGN_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGO-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGO-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGO-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGO-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ALGO-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ALGO-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ALGO-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ALGO-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMADY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMADY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMADY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMADY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMADY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMADY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMADY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMADY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMAT_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMAT_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMAT_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMAT_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMAT_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMAT_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMAT_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMAT_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMD_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMD_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMD_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMD_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMD_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMD_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMD_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMD_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMGN_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMGN_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMGN_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMGN_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AMGN_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMGN_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMGN_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AMGN_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANET_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANET_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANET_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANET_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANET_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ANET_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ANET_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ANET_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANPDY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANPDY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANPDY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANPDY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ANPDY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ANPDY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ANPDY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ANPDY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AOS_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AOS_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AOS_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AOS_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AOS_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AOS_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AOS_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AOS_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APD_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APD_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APD_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APD_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APD_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\APD_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\APD_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\APD_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APT-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APT-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APT-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APT-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\APT-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\APT-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\APT-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\APT-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AR-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AR-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AR-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AR-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AR-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AR-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AR-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AR-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ARB-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ARB-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ARB-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ARB-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ARB-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ARB-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ARB-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ARB-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASAZY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASAZY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASAZY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASAZY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASAZY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASAZY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASAZY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASAZY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASCCY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASCCY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASCCY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASCCY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASCCY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASCCY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASCCY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASCCY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_AS_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_AS_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_AS_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_AS_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_AS_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASML_AS_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASML_AS_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASML_AS_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASML_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASML_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASML_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASML_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASR_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASR_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASR_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASR_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ASR_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASR_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASR_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ASR_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATEYY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATEYY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATEYY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATEYY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATEYY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ATEYY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ATEYY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ATEYY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATLCY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATLCY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATLCY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATLCY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATLCY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ATLCY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ATLCY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ATLCY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATOM-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATOM-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATOM-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATOM-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\ATOM-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ATOM-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ATOM-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\ATOM-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVAX-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVAX-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVAX-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVAX-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVAX-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AVAX-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AVAX-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AVAX-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVGO_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVGO_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVGO_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVGO_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVGO_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AVGO_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AVGO_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AVGO_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AVY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AVY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AVY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AVY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZN_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZN_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZN_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZN_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZN_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AZN_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AZN_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AZN_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZO_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZO_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZO_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZO_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\AZO_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AZO_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AZO_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\AZO_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\A_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\A_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\A_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\A_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\A_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\A_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\A_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\A_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BABA_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BABA_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BABA_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BABA_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BABA_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BABA_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BABA_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BABA_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BAC_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BAC_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BAC_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BAC_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BAC_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BAC_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BAC_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BAC_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BA_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BA_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BA_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BA_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BA_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BA_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BA_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BA_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BCH-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BCH-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BCH-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BCH-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BCH-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BCH-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BCH-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BCH-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BDX_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BDX_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BDX_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BDX_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BDX_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BDX_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BDX_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BDX_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BHP_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BHP_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BHP_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BHP_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BHP_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BHP_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BHP_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BHP_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BIIB_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BIIB_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BIIB_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BIIB_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BIIB_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BIIB_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BIIB_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BIIB_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Australia\__pycache__\__init__.cpython-314.pyc	r
+READ	<HOME>\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\tzdata\zoneinfo\Australia\Sydney	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSL_AU_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSL_AU_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSL_AU_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSL_AU_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSL_AU_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BSL_AU_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BSL_AU_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BSL_AU_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSX_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSX_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSX_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSX_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BSX_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BSX_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BSX_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BSX_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BUD_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BUD_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BUD_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BUD_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BUD_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BUD_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BUD_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BUD_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BXBLY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BXBLY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BXBLY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BXBLY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\BXBLY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BXBLY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BXBLY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\BXBLY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAH_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAH_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAH_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAH_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAH_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAH_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAH_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAH_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAJPY_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAJPY_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAJPY_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAJPY_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAJPY_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAJPY_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAJPY_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAJPY_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAR_AU_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAR_AU_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAR_AU_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAR_AU_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAR_AU_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAR_AU_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAR_AU_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAR_AU_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAT_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAT_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAT_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAT_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CAT_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAT_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAT_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CAT_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CCO_TO_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CCO_TO_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CCO_TO_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CCO_TO_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CCO_TO_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CCO_TO_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CCO_TO_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CCO_TO_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDNS_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDNS_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDNS_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDNS_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDNS_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CDNS_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CDNS_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CDNS_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDW_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDW_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDW_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDW_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CDW_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CDW_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CDW_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CDW_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CEF_US_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CEF_US_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CEF_US_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CEF_US_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CEF_US_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CEF_US_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CEF_US_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CEF_US_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CELO-USD_CC_ohlcv.csv.rwlock	a+
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CELO-USD_CC_ohlcv.provenance.json.pending	
+REMOVE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CELO-USD_CC_ohlcv.csv.pending	
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CELO-USD_CC_ohlcv.csv.pending.65516.tmp	w
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\CELO-USD_CC_ohlcv.provenance.json.pending.65516.tmp	w
+READ	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CELO-USD_CC_ohlcv.jsonl	r
+MKDIR	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages	
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CELO-USD_CC_ohlcv.jsonl.lock	a+
+WRITE	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\vintages\CELO-USD_CC_ohlcv.jsonl	a
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\binance_ohlcv	
+LIST	C:\dev\AdaptiveApex\releases\r20261119-784e31a\data\cache\splits	

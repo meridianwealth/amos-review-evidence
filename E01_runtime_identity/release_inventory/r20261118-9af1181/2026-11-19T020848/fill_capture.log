@@ -1,0 +1,4 @@
+venue telemetry capture (read-only) 2026-11-19T02:23:32Z
+  ibkr: UNREACHABLE — ConnectionError (is the local gateway running?)
+  kraken: OK — 4 fill(s) read, 0 newly held, 0 attributed -> telemetry (from 1788375325.79254)
+  NOTE: every fill is unattributed — nothing the loop has spawned has traded yet, so holding them all is the correct outcome, not a failure.

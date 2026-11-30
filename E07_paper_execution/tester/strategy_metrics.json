@@ -1,0 +1,611 @@
+{
+ "measured_on": "2026-10-17",
+ "basis": "replay via registered family rules (t0_parity._rule_signals) over the full cached daily series; long-only; declared class side costs charged per leg; definitions in scripts/measure_strategy_metrics.py (R1)",
+ "metrics": {
+  "S-BG-0238": {
+   "net": 165334.77,
+   "cagr": 22.48,
+   "pf": 2.33,
+   "retdd": 2218.0,
+   "maxdd": -74.54,
+   "trades": 187,
+   "win": 45.5,
+   "stab": 0.644,
+   "cc": 0.615,
+   "n_bars": 9212,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 9266 bars, 54 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.995,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-0239": {
+   "net": 55328.59,
+   "cagr": 18.87,
+   "pf": 3.91,
+   "retdd": 765.99,
+   "maxdd": -72.23,
+   "trades": 109,
+   "win": 18.3,
+   "stab": 0.653,
+   "cc": 0.694,
+   "n_bars": 9212,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 9266 bars, 54 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.949,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "BH-ISUS-001": {
+   "net": 3070.9,
+   "cagr": 10.92,
+   "pf": 0.0,
+   "retdd": 55.64,
+   "maxdd": -55.19,
+   "trades": 0,
+   "win": 0.0,
+   "stab": 0.844,
+   "cc": 1.0,
+   "n_bars": 8405,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 8487 bars, 82 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.0,
+   "fit_basis": "never judged by the creation judge (benchmark twin) \u2014 0.0 stated, not scored"
+  },
+  "S-BG-7669": {
+   "net": 58.63,
+   "cagr": 1.6,
+   "pf": 2.03,
+   "retdd": 6.17,
+   "maxdd": -9.5,
+   "trades": 145,
+   "win": 69.7,
+   "stab": 0.935,
+   "cc": 0.571,
+   "n_bars": 7320,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 7355 bars, 35 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.934,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-7685": {
+   "net": 298.05,
+   "cagr": 5.68,
+   "pf": 3.8,
+   "retdd": 29.93,
+   "maxdd": -9.96,
+   "trades": 135,
+   "win": 77.0,
+   "stab": 0.975,
+   "cc": 0.479,
+   "n_bars": 6306,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 6337 bars, 31 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.934,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-7900": {
+   "net": -40.94,
+   "cagr": -1.37,
+   "pf": 22.97,
+   "retdd": -0.41,
+   "maxdd": -99.9,
+   "trades": 77,
+   "win": 74.0,
+   "stab": 0.818,
+   "cc": 0.001,
+   "n_bars": 9594,
+   "net_reliable": false,
+   "net_basis": "UNRELIABLE \u2014 NO PLAUSIBILITY JUDGEMENT IS POSSIBLE \u2014 the MAD of the log returns is exactly 0 (90.6% of returns are exactly zero and only 3.3% of 9594 bars carry a distinct price), so the 8\u00b7MAD band is zero-width and 'implausible' would mean 'moved at all'. This series is STALE, not mis-scaled and not glitchy. Net not trustworthy.",
+   "fit": 1.0,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-7903": {
+   "net": 64978952.98,
+   "cagr": 42.13,
+   "pf": 99.0,
+   "retdd": 1633924.02,
+   "maxdd": -39.77,
+   "trades": 174,
+   "win": 37.4,
+   "stab": 0.383,
+   "cc": 1.0,
+   "n_bars": 9594,
+   "net_reliable": false,
+   "net_basis": "UNRELIABLE \u2014 NO PLAUSIBILITY JUDGEMENT IS POSSIBLE \u2014 the MAD of the log returns is exactly 0 (90.6% of returns are exactly zero and only 3.3% of 9594 bars carry a distinct price), so the 8\u00b7MAD band is zero-width and 'implausible' would mean 'moved at all'. This series is STALE, not mis-scaled and not glitchy. Net not trustworthy.",
+   "fit": 0.999,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-8878": {
+   "net": 3160.86,
+   "cagr": 12.03,
+   "pf": 4.18,
+   "retdd": 71.18,
+   "maxdd": -44.41,
+   "trades": 93,
+   "win": 20.4,
+   "stab": 0.88,
+   "cc": 0.529,
+   "n_bars": 7731,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 7841 bars, 110 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.975,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-10385": {
+   "net": 21572.27,
+   "cagr": 19.64,
+   "pf": 2.85,
+   "retdd": 414.57,
+   "maxdd": -52.04,
+   "trades": 151,
+   "win": 43.7,
+   "stab": 0.586,
+   "cc": 0.629,
+   "n_bars": 7557,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 7600 bars, 43 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.993,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-10696": {
+   "net": 1015.07,
+   "cagr": 10.11,
+   "pf": 6.34,
+   "retdd": 64.2,
+   "maxdd": -15.81,
+   "trades": 109,
+   "win": 84.4,
+   "stab": 0.983,
+   "cc": 0.431,
+   "n_bars": 6310,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 6353 bars, 43 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.931,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-10924": {
+   "net": 9420.26,
+   "cagr": 20.03,
+   "pf": 2.0,
+   "retdd": 149.88,
+   "maxdd": -62.85,
+   "trades": 235,
+   "win": 44.7,
+   "stab": 0.724,
+   "cc": 0.676,
+   "n_bars": 6289,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 6311 bars, 22 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.966,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-11265": {
+   "net": 8611.77,
+   "cagr": 16.85,
+   "pf": 6.33,
+   "retdd": 326.31,
+   "maxdd": -26.39,
+   "trades": 86,
+   "win": 83.7,
+   "stab": 0.917,
+   "cc": 0.599,
+   "n_bars": 7229,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 7296 bars, 67 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.966,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-12567": {
+   "net": 16198.31,
+   "cagr": 14.95,
+   "pf": 17.09,
+   "retdd": 418.49,
+   "maxdd": -38.71,
+   "trades": 19,
+   "win": 73.7,
+   "stab": 0.824,
+   "cc": 0.75,
+   "n_bars": 9215,
+   "net_reliable": false,
+   "net_basis": "UNRELIABLE \u2014 214 of 9429 bars beyond 8\u00b7MAD (2.3%, bar 2%). Net not trustworthy.",
+   "fit": 0.942,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-14325": {
+   "net": 4690.68,
+   "cagr": 11.21,
+   "pf": 1.83,
+   "retdd": 79.57,
+   "maxdd": -58.95,
+   "trades": 345,
+   "win": 65.5,
+   "stab": 0.838,
+   "cc": 0.66,
+   "n_bars": 9178,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 9266 bars, 88 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.997,
+   "fit_basis": "judge g2_creation_score"
+  },
+  "S-BG-15164": {
+   "net": 952.87,
+   "cagr": 8.3,
+   "pf": 2.48,
+   "retdd": 18.47,
+   "maxdd": -51.6,
+   "trades": 151,
+   "win": 76.8,
+   "stab": 0.906,
+   "cc": 0.548,
+   "n_bars": 7438,
+   "net_reliable": true,
+   "net_basis": "adjusted-close replay, 7525 bars, 87 row(s) dropped beyond 8\u00b7MAD (the ROW is dropped; the price path is preserved \u2014 R-A1 MAD guard)",
+   "fit": 0.926,
+   "fit_basis": "judge g2_creation_score"
+  }
+ },
+ "series_sources": {
+  "S-BG-0238": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: AMD_US_daily.csv through 2026-10-16; superseded AMD_US_ohlcv.csv through 2026-09-01",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "AMD_US_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 9266,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "AMD.US"
+   },
+   "superseded": [
+    {
+     "suffix": "_ohlcv.csv",
+     "file": "AMD_US_ohlcv.csv",
+     "column": "adjusted_close",
+     "adjusted": true,
+     "adjusted_basis": "adjusted_close column (vendor ohlcv+adj)",
+     "bars": 9234,
+     "data_through": "2026-09-01",
+     "fetched_on": "2026-09-02",
+     "symbol": "AMD.US"
+    }
+   ],
+   "ineligible": []
+  },
+  "S-BG-0239": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: AMD_US_daily.csv through 2026-10-16; superseded AMD_US_ohlcv.csv through 2026-09-01",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "AMD_US_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 9266,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "AMD.US"
+   },
+   "superseded": [
+    {
+     "suffix": "_ohlcv.csv",
+     "file": "AMD_US_ohlcv.csv",
+     "column": "adjusted_close",
+     "adjusted": true,
+     "adjusted_basis": "adjusted_close column (vendor ohlcv+adj)",
+     "bars": 9234,
+     "data_through": "2026-09-01",
+     "fetched_on": "2026-09-02",
+     "symbol": "AMD.US"
+    }
+   ],
+   "ineligible": []
+  },
+  "BH-ISUS-001": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: SPY_US_daily.csv through 2026-10-16",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "SPY_US_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 8487,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "SPY.US"
+   },
+   "superseded": [],
+   "ineligible": []
+  },
+  "S-BG-7669": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: CHFSGD_FOREX_daily.csv through 2026-10-16; superseded CHFSGD_FOREX_ohlcv.csv through 2026-09-11",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "CHFSGD_FOREX_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 7355,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "CHFSGD.FOREX"
+   },
+   "superseded": [
+    {
+     "suffix": "_ohlcv.csv",
+     "file": "CHFSGD_FOREX_ohlcv.csv",
+     "column": "adjusted_close",
+     "adjusted": true,
+     "adjusted_basis": "adjusted_close column (vendor ohlcv+adj)",
+     "bars": 7324,
+     "data_through": "2026-09-11",
+     "fetched_on": "2026-09-11",
+     "symbol": "CHFSGD.FOREX"
+    }
+   ],
+   "ineligible": []
+  },
+  "S-BG-7685": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: CHFZAR_FOREX_daily.csv through 2026-10-16; superseded CHFZAR_FOREX_ohlcv.csv through 2026-09-11",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "CHFZAR_FOREX_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 6337,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "CHFZAR.FOREX"
+   },
+   "superseded": [
+    {
+     "suffix": "_ohlcv.csv",
+     "file": "CHFZAR_FOREX_ohlcv.csv",
+     "column": "adjusted_close",
+     "adjusted": true,
+     "adjusted_basis": "adjusted_close column (vendor ohlcv+adj)",
+     "bars": 6306,
+     "data_through": "2026-09-11",
+     "fetched_on": "2026-09-11",
+     "symbol": "CHFZAR.FOREX"
+    }
+   ],
+   "ineligible": []
+  },
+  "S-BG-7900": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: MXNZAR_FOREX_daily.csv through 2026-10-16; superseded MXNZAR_FOREX_ohlcv.csv through 2026-09-11",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "MXNZAR_FOREX_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 9594,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "MXNZAR.FOREX"
+   },
+   "superseded": [
+    {
+     "suffix": "_ohlcv.csv",
+     "file": "MXNZAR_FOREX_ohlcv.csv",
+     "column": "adjusted_close",
+     "adjusted": true,
+     "adjusted_basis": "adjusted_close column (vendor ohlcv+adj)",
+     "bars": 9561,
+     "data_through": "2026-09-11",
+     "fetched_on": "2026-09-11",
+     "symbol": "MXNZAR.FOREX"
+    }
+   ],
+   "ineligible": []
+  },
+  "S-BG-7903": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: MXNZAR_FOREX_daily.csv through 2026-10-16; superseded MXNZAR_FOREX_ohlcv.csv through 2026-09-11",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "MXNZAR_FOREX_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 9594,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "MXNZAR.FOREX"
+   },
+   "superseded": [
+    {
+     "suffix": "_ohlcv.csv",
+     "file": "MXNZAR_FOREX_ohlcv.csv",
+     "column": "adjusted_close",
+     "adjusted": true,
+     "adjusted_basis": "adjusted_close column (vendor ohlcv+adj)",
+     "bars": 9561,
+     "data_through": "2026-09-11",
+     "fetched_on": "2026-09-11",
+     "symbol": "MXNZAR.FOREX"
+    }
+   ],
+   "ineligible": []
+  },
+  "S-BG-8878": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: ABBN_SW_daily.csv through 2026-10-16",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "ABBN_SW_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 7841,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "ABBN.SW"
+   },
+   "superseded": [],
+   "ineligible": []
+  },
+  "S-BG-10385": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: 009150_KO_daily.csv through 2026-10-16",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "009150_KO_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 7600,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "009150.KO"
+   },
+   "superseded": [],
+   "ineligible": []
+  },
+  "S-BG-10696": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: AIQUY_US_daily.csv through 2026-10-16; superseded AIQUY_US_ohlcv.csv through 2026-09-21",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "AIQUY_US_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 6353,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "AIQUY.US"
+   },
+   "superseded": [
+    {
+     "suffix": "_ohlcv.csv",
+     "file": "AIQUY_US_ohlcv.csv",
+     "column": "adjusted_close",
+     "adjusted": true,
+     "adjusted_basis": "adjusted_close column (vendor ohlcv+adj)",
+     "bars": 6334,
+     "data_through": "2026-09-21",
+     "fetched_on": "2026-09-22",
+     "symbol": "AIQUY.US"
+    }
+   ],
+   "ineligible": []
+  },
+  "S-BG-10924": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: ATEYY_US_daily.csv through 2026-10-16; superseded ATEYY_US_ohlcv.csv through 2026-09-21",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "ATEYY_US_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 6311,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "ATEYY.US"
+   },
+   "superseded": [
+    {
+     "suffix": "_ohlcv.csv",
+     "file": "ATEYY_US_ohlcv.csv",
+     "column": "adjusted_close",
+     "adjusted": true,
+     "adjusted_basis": "adjusted_close column (vendor ohlcv+adj)",
+     "bars": 6292,
+     "data_through": "2026-09-21",
+     "fetched_on": "2026-09-22",
+     "symbol": "ATEYY.US"
+    }
+   ],
+   "ineligible": []
+  },
+  "S-BG-11265": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: CHRW_US_daily.csv through 2026-10-16; superseded CHRW_US_ohlcv.csv through 2026-09-21",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "CHRW_US_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 7296,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "CHRW.US"
+   },
+   "superseded": [
+    {
+     "suffix": "_ohlcv.csv",
+     "file": "CHRW_US_ohlcv.csv",
+     "column": "adjusted_close",
+     "adjusted": true,
+     "adjusted_basis": "adjusted_close column (vendor ohlcv+adj)",
+     "bars": 7277,
+     "data_through": "2026-09-21",
+     "fetched_on": "2026-09-22",
+     "symbol": "CHRW.US"
+    }
+   ],
+   "ineligible": []
+  },
+  "S-BG-12567": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: DPLM_LSE_daily.csv through 2026-10-16",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "DPLM_LSE_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 9429,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "DPLM.LSE"
+   },
+   "superseded": [],
+   "ineligible": []
+  },
+  "S-BG-14325": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: MCK_US_daily.csv through 2026-10-16",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "MCK_US_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 9266,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "MCK.US"
+   },
+   "superseded": [],
+   "ineligible": []
+  },
+  "S-BG-15164": {
+   "state": "ADJUSTED_NEWEST",
+   "reason": "newest adjusted source: PSO_US_daily.csv through 2026-10-16",
+   "chosen": {
+    "suffix": "_daily.csv",
+    "file": "PSO_US_daily.csv",
+    "column": "value",
+    "adjusted": true,
+    "adjusted_basis": "sidecar field=adjusted_close (vendor adjusted close)",
+    "bars": 7525,
+    "data_through": "2026-10-16",
+    "fetched_on": "2026-10-17",
+    "symbol": "PSO.US"
+   },
+   "superseded": [],
+   "ineligible": []
+  }
+ }
+}

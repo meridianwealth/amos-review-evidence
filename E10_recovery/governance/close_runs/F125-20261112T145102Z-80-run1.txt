@@ -1,0 +1,9 @@
+HANDOFF CHECK F125-FORWARD-AUX-REPLAY (session A3, HEAD 54627638): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  416 file(s): RUN DIED: pytest exited 1 with no summary; last test finished tests/test_done_index.py::test_every_built_claim_names_the_commit_that_satisfied_it (PASSED) on one worker of a parallel run; stderr empty; then serially: 1 deselected in 0.32s (none ran here: lane hermetic deselected all 1 collected test(s) by name (tests/live_state_tests.json); they run in the other lane)
+  ok  A  addendum 1173, 4 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-12
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+NOT CLOSED: F125-FORWARD-AUX-REPLAY stays OPEN to A3 — finish what is listed above

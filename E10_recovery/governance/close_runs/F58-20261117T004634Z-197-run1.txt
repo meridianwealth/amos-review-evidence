@@ -1,0 +1,13 @@
+HANDOFF CHECK F58-TRACKED-LIVE-STORES (session A4, HEAD f301232f): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  2 failing test(s) of this cluster's selection: tests/test_protocol_lens.py::test_k17_is_a_class_twinned_and_the_nine_reference_rows_moved_to_it [red at HEAD and in the live tree] - AssertionError: assert ['CL-14', 'CL... 'CL-44', ...] == ['CL-14', 'CL... 'CL-44', ...]; tests/test_register_schema_conformance.py::test_the_status_column_is_a_claim_from_a_declared_vocabulary [red at HEAD and in the live tree] - AssertionError: [('M14-EVID', '~~OPEN~~ DONE 2026-11-17 (F202 / CL-771,'), ('HC-BOUNDARY-EXEMPT', '~~OPEN-NOT-BLOCKING~~ DONE 2026-11-17 (C'), ('CR-EVIDENCE-IN-TREE', 'PARTLY BUILT 2026-10-08 (addendum 640). '), ('CR-REGIME-PROPOSALS', '...; excuse REFUSED - tests/test_protocol_lens.py::test_k17_is_a_class_twinned_and_the_nine_reference_rows_moved_to_it: CL-834 NOT_EXACT
+  ok  A  addendum 1176, 7 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-12
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_protocol_lens.py::test_k17_is_a_class_twinned_and_the_nine_reference_rows_moved_to_it over 598 commit(s) (355 code, 243 vault)
+  red cause: locating tests/test_register_schema_conformance.py::test_the_status_column_is_a_claim_from_a_declared_vocabulary over 346 commit(s) (103 code, 243 vault)
+RED CAUSE {"candidates": [], "cluster": "F182-LIVE-DISK-UNWATCHED", "commit": "cb56c561d129030b8b4f66d5340e5dfba10d589c", "evidence": "turned red by code commit cb56c561d1 of A3 (F182-LIVE-DISK-UNWATCHED)", "kind": "test", "label": "PEER", "probes": ["598:red", "598:unlinked red", "0:green", "299:red", "149:green", "224:green", "261:green", "280:green", "289:green", "294:green", "296:green", "297:green", "298:red", "297:green", "298:red", "refine 1:green", "refine 1:green", "refine 2:red"], "red": "tests/test_protocol_lens.py::test_k17_is_a_class_twinned_and_the_nine_reference_rows_moved_to_it", "repo": "code", "session": "A3"}
+RED CAUSE {"candidates": [], "cluster": "F202-NON-CL-OPEN-ROWS", "commit": "d7976af5362becaeaf67a5ac4c5533057e7b3cfa", "evidence": "turned red by vault commit d7976af536 of A1 (F202-NON-CL-OPEN-ROWS)", "kind": "test", "label": "PEER", "probes": ["346:red", "346:unlinked red", "0:green", "173:green", "259:green", "302:green", "324:red", "313:green", "318:red", "315:green", "316:green", "317:red", "316:green", "317:red"], "red": "tests/test_register_schema_conformance.py::test_the_status_column_is_a_claim_from_a_declared_vocabulary", "repo": "vault", "session": "A1"}
+NOT CLOSED: F58-TRACKED-LIVE-STORES stays OPEN to A4 — finish what is listed above

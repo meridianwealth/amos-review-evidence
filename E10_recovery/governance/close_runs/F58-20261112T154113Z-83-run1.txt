@@ -1,0 +1,9 @@
+HANDOFF CHECK F58-TRACKED-LIVE-STORES (session A4, HEAD 00be3dd3): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  316 file(s): RUN DIED: pytest exited 1 with no summary; last test finished tests/test_done_index.py::test_every_built_claim_names_the_commit_that_satisfied_it (PASSED) on one worker of a parallel run; stderr empty
+  ok  A  addendum 1176, 7 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-12
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+NOT CLOSED: F58-TRACKED-LIVE-STORES stays OPEN to A4 — finish what is listed above

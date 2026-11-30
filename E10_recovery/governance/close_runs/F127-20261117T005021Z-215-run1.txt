@@ -1,0 +1,27 @@
+  phase: verify started 2026-11-20T12:33:26Z
+  phase: verify finished 2026-11-20T13:34:40Z
+HANDOFF CHECK F127-HOLD-ROUTE-IN-PASS-READERS (session A4, HEAD 31d02c64): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_health_benchmark.py::test_every_logged_fault_has_a_class_and_no_class_is_invented [red at HEAD and in the live tree] - AssertionError: fault-log rows with no class — give each one a class in adaptive_apex/health/benchmark.py FAULT_CLASS, or K00 with a reason; red only in the live tree (green at HEAD, another session's uncommitted lines): ['tests/test_register_order_is_derived.py::test_the_written_column_matches_what_the_register_implies', 'tests/test_register_order_is_derived.py::test_done_ness_is_derived_from_status_and_cannot_disagree', 'tests/test_f21_ninth_fold.py::test_cl533_an_unguarded_script_is_compiled_never_run', 'tests/test_f48_cited_evidence_unstaged.py::test_my_addendum_citing_an_untracked_file_is_refused_until_passed']
+  ok  A  addendum 1198, 5 cited commit(s) at HEAD
+  ok  L  3 line(s), each tagged
+  ok  H  report received 2026-11-13
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  phase: red cause started 2026-11-20T13:34:40Z
+  red cause: locating tests/test_register_order_is_derived.py::test_the_written_column_matches_what_the_register_implies over 1225 commit(s) (824 code, 401 vault), trying an earlier close's turn a2502085be first
+  red cause: tests/test_register_order_is_derived.py::test_the_written_column_matches_what_the_register_implies finished in 2549 s, 1 probe(s): ENV
+  red cause: locating tests/test_register_order_is_derived.py::test_done_ness_is_derived_from_status_and_cannot_disagree over 1225 commit(s) (824 code, 401 vault), trying an earlier close's turn a2502085be first
+  red cause: tests/test_register_order_is_derived.py::test_done_ness_is_derived_from_status_and_cannot_disagree finished in 73 s, 1 probe(s): ENV
+  red cause: locating tests/test_f21_ninth_fold.py::test_cl533_an_unguarded_script_is_compiled_never_run over 1025 commit(s) (624 code, 401 vault)
+  red cause: tests/test_f21_ninth_fold.py::test_cl533_an_unguarded_script_is_compiled_never_run finished in 71 s, 1 probe(s): ENV
+  red cause: locating tests/test_f48_cited_evidence_unstaged.py::test_my_addendum_citing_an_untracked_file_is_refused_until_passed over 878 commit(s) (477 code, 401 vault)
+  red cause: tests/test_f48_cited_evidence_unstaged.py::test_my_addendum_citing_an_untracked_file_is_refused_until_passed finished in 61 s, 1 probe(s): ENV
+  red cause: localisation total 2754 s over 4 red(s), 4 probe(s), 1350 commit selection(s)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["1225:green"], "red": "tests/test_register_order_is_derived.py::test_the_written_column_matches_what_the_register_implies", "repo": null, "seconds": 2549.4, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["1225:green"], "red": "tests/test_register_order_is_derived.py::test_done_ness_is_derived_from_status_and_cannot_disagree", "repo": null, "seconds": 73.4, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["1025:green"], "red": "tests/test_f21_ninth_fold.py::test_cl533_an_unguarded_script_is_compiled_never_run", "repo": null, "seconds": 70.8, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["878:green"], "red": "tests/test_f48_cited_evidence_unstaged.py::test_my_addendum_citing_an_untracked_file_is_refused_until_passed", "repo": null, "seconds": 60.7, "session": null}
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "not located: over the 4-red budget", "kind": "test", "label": "UNKNOWN", "probes": [], "red": "tests/test_health_benchmark.py::test_every_logged_fault_has_a_class_and_no_class_is_invented", "repo": null, "seconds": null, "session": null}
+  phase: red cause finished 2026-11-20T14:22:55Z
+NOT CLOSED: F127-HOLD-ROUTE-IN-PASS-READERS stays OPEN to A4 — finish what is listed above

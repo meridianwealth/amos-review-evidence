@@ -1,0 +1,1 @@
+{"pid": 28904, "script": "scripts/cost_sensitivity_weekly.py", "log": "data/health/cost_sensitivity_run.log", "started_at": 1795148272, "create_time": 1795148272.0948653, "git_commit": "9af1181e4a4d4f355c79e097e775d8609eae70cc", "source_fp": "4dfb5cfff9daab6a", "release": "r20261118-9af1181", "root": "C:\\dev\\AdaptiveApex\\releases\\r20261118-9af1181"}

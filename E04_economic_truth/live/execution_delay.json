@@ -1,0 +1,59 @@
+{
+ "as_of": "2026-11-03",
+ "as_of_s": 1793750400.0,
+ "horizon_rule": {
+  "ibkr": {
+   "legs": {
+    "ENTRY": "UNMEASURED",
+    "EXIT": "UNMEASURED"
+   },
+   "reason": {
+    "ENTRY": "no entry order on the journal",
+    "EXIT": "no exit order on the journal"
+   },
+   "venue": "ibkr",
+   "verdict": "WAITS_ON_EXECUTION"
+  },
+  "kraken": {
+   "legs": {
+    "ENTRY": "UNMEASURED",
+    "EXIT": "UNMEASURED"
+   },
+   "reason": {
+    "ENTRY": "no entry order on the journal",
+    "EXIT": "no exit order on the journal"
+   },
+   "venue": "kraken",
+   "verdict": "WAITS_ON_EXECUTION"
+  }
+ },
+ "journal": {
+  "corrupt_lines": [],
+  "exists": false,
+  "path": "data\\live\\order_events.jsonl",
+  "rows": 0,
+  "torn_tail": false
+ },
+ "n_legs": 0,
+ "summaries": {},
+ "thresholds": {
+  "confidence": 0.95,
+  "fast_quantile": 0.9,
+  "fast_s": 300.0,
+  "slow_quantile": 0.5,
+  "slow_s": 900.0
+ },
+ "venue_side_probes": [
+  {
+   "accept_to_fill_s": 0.0,
+   "file": "data/tester/probe_sell_leg.json",
+   "ordertype": "market"
+  },
+  {
+   "accept_to_fill_s": 0.0,
+   "file": "data/tester/probe2_sell_leg.json",
+   "ordertype": "market"
+  }
+ ],
+ "window_days": 30
+}

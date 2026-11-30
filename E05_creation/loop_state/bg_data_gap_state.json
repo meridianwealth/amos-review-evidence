@@ -1,0 +1,399 @@
+{
+ "as_of": "2026-11-29",
+ "kinds": {
+  "AUX_FEED": {
+   "missing": "a current non-price series the family's rule reads (hash rate, NYSE TRIN, the VIX, a leader's price, own volume)",
+   "where_from": "a producer that refreshes the feed on a schedule (each park names the feed, its file, its last date and its producer, or that it has none)",
+   "rejudgement": "the WHOLE judge re-runs only on data that did not select the cell: a new-calendar block sized at the registered Sharpe 1.0 (2.71 years), or a frozen pre-sample block with the configuration fixed and the boundary fixed by date; every look is a counted trial (CL-41 (i), addendum 665)",
+   "open_item": "CL-214",
+   "cells_parked": 512,
+   "instruments_parked": 456,
+   "top_instruments": [
+    [
+     "AAPL.US",
+     2
+    ],
+    [
+     "ABBV.US",
+     2
+    ],
+    [
+     "ADBE.US",
+     2
+    ],
+    [
+     "AIQUY.US",
+     2
+    ],
+    [
+     "AMAT.US",
+     2
+    ],
+    [
+     "AMD.US",
+     2
+    ],
+    [
+     "AMGN.US",
+     2
+    ],
+    [
+     "ASML.US",
+     2
+    ],
+    [
+     "ATEYY.US",
+     2
+    ],
+    [
+     "AVGO.US",
+     2
+    ],
+    [
+     "AZN.US",
+     2
+    ],
+    [
+     "BTC-USD.CC",
+     2
+    ]
+   ],
+   "families": {
+    "aux_extreme": 408,
+    "aux_trend": 1,
+    "volume_spike": 103
+   },
+   "checks": {
+    "aux_feed_stale": 512
+   },
+   "shortfall_median": {},
+   "judged_short": 0,
+   "tier_1": 0,
+   "unblocks_ranked": [],
+   "ranking": "tier 1 (own near-miss, never FAIL-screened) first, then the paper pool's n, then how close it came; the milestone readout is not read and no void evidence counts (CL-41 (i))"
+  },
+  "CLEAN_SERIES": {
+   "missing": "a clean series: a refetch, or a dated record that repairs the defect the gate found",
+   "where_from": "a refetch from the vendor (route 5), or a dated split / swap / redenomination record in config/series_records.yaml that the data confirm",
+   "rejudgement": "the WHOLE judge re-runs only on data that did not select the cell: a new-calendar block sized at the registered Sharpe 1.0 (2.71 years), or a frozen pre-sample block with the configuration fixed and the boundary fixed by date; every look is a counted trial (CL-41 (i), addendum 665)",
+   "open_item": "CL-213",
+   "cells_parked": 350,
+   "instruments_parked": 177,
+   "top_instruments": [
+    [
+     "AUD-USD.CC",
+     5
+    ],
+    [
+     "AUD.US",
+     5
+    ],
+    [
+     "GBP-USD.CC",
+     5
+    ],
+    [
+     "JPYCAD.FOREX",
+     5
+    ],
+    [
+     "KEY-USD.CC",
+     5
+    ],
+    [
+     "LIT-USD.CC",
+     5
+    ],
+    [
+     "LUNA-USD.CC",
+     5
+    ],
+    [
+     "MULTI-USD.CC",
+     5
+    ],
+    [
+     "NANO-USD.CC",
+     5
+    ],
+    [
+     "NJDCY.US",
+     5
+    ],
+    [
+     "NTRN-USD.CC",
+     5
+    ],
+    [
+     "OMNI-USD.CC",
+     5
+    ]
+   ],
+   "families": {},
+   "checks": {
+    "frozen_feed": 17,
+    "identity": 10,
+    "quantised": 2,
+    "splice_seam": 72,
+    "stale_age_days": 249
+   },
+   "shortfall_median": {},
+   "judged_short": 0,
+   "tier_1": 0,
+   "unblocks_ranked": [],
+   "ranking": "tier 1 (own near-miss, never FAIL-screened) first, then the paper pool's n, then how close it came; the milestone readout is not read and no void evidence counts (CL-41 (i))"
+  },
+  "MORE_HISTORY": {
+   "missing": "more calendar history for the instrument (or a deeper vendor history that extends DEVELOPMENT only)",
+   "where_from": "the calendar passing (the knock-again is new bars), or a deeper vendor history, whose extension goes to development only with the holdout boundary fixed by date",
+   "rejudgement": "the WHOLE judge re-runs only on data that did not select the cell: a new-calendar block sized at the registered Sharpe 1.0 (2.71 years), or a frozen pre-sample block with the configuration fixed and the boundary fixed by date; every look is a counted trial (CL-41 (i), addendum 665)",
+   "open_item": "CL-212",
+   "cells_parked": 44181,
+   "instruments_parked": 969,
+   "top_instruments": [
+    [
+     "373220.KO",
+     119
+    ],
+    [
+     "CEG.US",
+     93
+    ],
+    [
+     "ASTR-USD.CC",
+     90
+    ],
+    [
+     "GEV.US",
+     84
+    ],
+    [
+     "ARM.US",
+     83
+    ],
+    [
+     "GEHC.US",
+     83
+    ],
+    [
+     "HKD.US",
+     83
+    ],
+    [
+     "HLN.US",
+     83
+    ],
+    [
+     "KVUE.US",
+     83
+    ],
+    [
+     "OP-USD.CC",
+     83
+    ],
+    [
+     "PYTH-USD.CC",
+     83
+    ],
+    [
+     "RDDT.US",
+     83
+    ]
+   ],
+   "families": {
+    "abnormal_drop": 172,
+    "abnormal_fall_fx": 142,
+    "aux_extreme": 16,
+    "bollinger_squeeze": 2809,
+    "breakout": 2409,
+    "dead_cat": 3117,
+    "divergence": 2685,
+    "hull_ma": 2649,
+    "intraday_momentum": 139,
+    "lead_lag": 174,
+    "log_corridor": 3148,
+    "low_vol_rank": 2,
+    "ma_cross": 2678,
+    "ma_crossover": 2964,
+    "macd": 2643,
+    "martingale_dca": 901,
+    "opex_week": 15,
+    "rsi2_trend": 25,
+    "rsi_reversion": 2485,
+    "seasonality": 2438,
+    "stoch_rsi": 2638,
+    "stretch_reversion": 2396,
+    "ts_momentum": 2451,
+    "vcp": 2776,
+    "volume_spike": 42,
+    "vrp_timing": 2
+   },
+   "checks": {
+    "depth_park": 7394,
+    "history_floor": 2265,
+    "variant_cap": 34522
+   },
+   "shortfall_median": {
+    "bars": 451.0,
+    "years": 2.053
+   },
+   "judged_short": 1413,
+   "tier_1": 14,
+   "unblocks_ranked": [
+    {
+     "instrument": "FUJIY.US",
+     "family": "rsi_reversion",
+     "interval": "1d",
+     "strategy_id": "S-BG-13075",
+     "calendar_multiple": 1.1405767040541743,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "COHR.US",
+     "family": "stoch_rsi",
+     "interval": "1d",
+     "strategy_id": "S-BG-11967",
+     "calendar_multiple": 1.2545175193621054,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "AMAT.US",
+     "family": "stoch_rsi",
+     "interval": "1d",
+     "strategy_id": "S-BG-21514",
+     "calendar_multiple": 1.2791848165357023,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "CHFSGD.FOREX",
+     "family": "stretch_reversion",
+     "interval": "1d",
+     "strategy_id": "S-BG-18758",
+     "calendar_multiple": 1.396407614635812,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "SNPS.US",
+     "family": "stretch_reversion",
+     "interval": "1d",
+     "strategy_id": "S-BG-25788",
+     "calendar_multiple": 1.4730913516240947,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "GLW.US",
+     "family": "ma_cross",
+     "interval": "1d",
+     "strategy_id": "S-BG-25335",
+     "calendar_multiple": 1.5572846822129733,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "SKFRY.US",
+     "family": "stoch_rsi",
+     "interval": "1d",
+     "strategy_id": "S-BG-15616",
+     "calendar_multiple": 1.665787897903525,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "FUJIY.US",
+     "family": "stoch_rsi",
+     "interval": "1d",
+     "strategy_id": "S-BG-13077",
+     "calendar_multiple": 1.7941751906647687,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "SNPS.US",
+     "family": "rsi_reversion",
+     "interval": "1d",
+     "strategy_id": "S-BG-26319",
+     "calendar_multiple": 1.9545702816996495,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "TRI.TO",
+     "family": "rsi_reversion",
+     "interval": "1d",
+     "strategy_id": "S-BG-16438",
+     "calendar_multiple": 2.3025199115431425,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "TRI.TO",
+     "family": "stretch_reversion",
+     "interval": "1d",
+     "strategy_id": "S-BG-16435",
+     "calendar_multiple": 2.313292243019858,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "CTAS.US",
+     "family": "stoch_rsi",
+     "interval": "1d",
+     "strategy_id": "S-BG-12075",
+     "calendar_multiple": 2.3928126256434696,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "EQIX.US",
+     "family": "stoch_rsi",
+     "interval": "1d",
+     "strategy_id": "S-BG-12733",
+     "calendar_multiple": 2.5102423643250864,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "SC-USD.CC",
+     "family": "lead_lag",
+     "interval": "1d",
+     "strategy_id": "S-BG-30197",
+     "calendar_multiple": 3.783353377593453,
+     "near_miss": true,
+     "tier": "TIER 1 \u2014 FIX NOW, WORTH THE DATA",
+     "pool_n": 0
+    },
+    {
+     "instrument": "HLAL.US",
+     "family": "stoch_rsi",
+     "interval": "4h",
+     "strategy_id": "S-BG-11532",
+     "calendar_multiple": 1.0011487196622866,
+     "near_miss": false,
+     "tier": "TIER 2",
+     "pool_n": 0
+    }
+   ],
+   "ranking": "tier 1 (own near-miss, never FAIL-screened) first, then the paper pool's n, then how close it came; the milestone readout is not read and no void evidence counts (CL-41 (i))"
+  }
+ },
+ "owed": [],
+ "basis": "F03: CL-39 sub-ruling 7 and CL-41 (i), addendum 665"
+}

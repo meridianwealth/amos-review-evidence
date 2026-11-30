@@ -1,0 +1,11 @@
+HANDOFF CHECK F22-HARNESS-HYGIENE (session A2, HEAD c1991be5): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_git_env_census.py::test_no_unscrubbed_git_site_and_no_git_dir_setter_in_the_tree [red at HEAD and in the live tree] - AssertionError: scripts/mc_f22_sixth_fold.py:229 SETS_GIT_DIR — GIT_DIR / GIT_WORK_TREE set outside git_env.pointed
+  ok  A  addendum 1163, 8 cited commit(s) at HEAD
+  ok  L  4 line(s), each tagged
+  ok  H  report received 2026-11-11
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  red cause: locating tests/test_git_env_census.py::test_no_unscrubbed_git_site_and_no_git_dir_setter_in_the_tree over 73 commit(s) (8 code, 65 vault)
+RED CAUSE {"candidates": [], "cluster": null, "commit": null, "evidence": "green on a clean probe at the same commits: the red came from what the close read beyond them (a live store, an unsaved vault edit) or a flake", "kind": "test", "label": "ENV", "probes": ["73:green"], "red": "tests/test_git_env_census.py::test_no_unscrubbed_git_site_and_no_git_dir_setter_in_the_tree", "repo": null, "session": null}
+NOT CLOSED: F22-HARNESS-HYGIENE stays OPEN to A2 — finish what is listed above

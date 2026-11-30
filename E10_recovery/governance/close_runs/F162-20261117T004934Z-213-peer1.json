@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_cl410_series_clock.py::test_crypto_and_unmapped_venues_end_at_utc_midnight` reads red since code commit acc626a23f by A1 (F198-PILOT-TRADE-UNIT-WIRING)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F162-REENTRANT-TIME-LIMIT close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit acc626a23f of A1 (F198-PILOT-TRADE-UNIT-WIRING); probes 431:red, 431:unlinked red, 0:green, 215:green, 323:green, 377:red, 350:green, 363:red, 356:green, 359:green, 361:red, 360:red, 359:green, 360:red, refine 22:green, refine 33:green, refine 39:green, refine 42:green, refine 43:green, refine 44:green, refine 44:green, refine 45:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F198-PILOT-TRADE-UNIT-WIRING"
+}

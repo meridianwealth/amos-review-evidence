@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_protocol_lens.py::test_k17_is_a_class_twinned_and_the_nine_reference_rows_moved_to_it` reads red since code commit b5ca020144 by amos-assistant (F193-GATE-MEASUREMENT-UNCALLED)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F96-SUITE-WRITES-REPO-CACHE close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit b5ca020144 of amos-assistant (F193-GATE-MEASUREMENT-UNCALLED); probes 549:red, 549:unlinked red, 0:green, 274:green, 411:green, 480:green, 514:green, 531:red, 522:red, 518:green, 520:red, 519:green, 519:green, 520:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F193-GATE-MEASUREMENT-UNCALLED"
+}

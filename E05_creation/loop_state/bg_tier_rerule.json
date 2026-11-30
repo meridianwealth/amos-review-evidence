@@ -1,0 +1,60 @@
+{
+ "opening_split": {
+  "known_known": 0.5,
+  "known_unknown": 0.35,
+  "unknown_unknown": 0.15
+ },
+ "spawned": {
+  "known_known": 3521,
+  "known_unknown": 5739,
+  "unknown_unknown": 0
+ },
+ "survived": {
+  "known_known": 5,
+  "known_unknown": 6,
+  "unknown_unknown": 0
+ },
+ "rows_without_tier": 5996,
+ "floor": 30,
+ "floor_basis": "30 TRIES (pilot or judged attempts) per tier before re-ruling, RULED by Hussain 2026-10-13 as R-CL14-FLOOR (ledger addendum 702); the re-ruling is RECORDED, never applied by this loop",
+ "refused": "unknown_unknown: 0 forward strategies against a minimum of 30 (30 TRIES (pilot or judged attempts) per tier before re-ruling, RULED by Hussain 2026-10-13 as R-CL14-FLOOR (ledger addendum 702); the re-ruling is RECORDED, never applied by this loop). The WHOLE re-ruling refuses \u2014 re-ruling two tiers o",
+ "run_on": "2026-11-29",
+ "decisions": [
+  {
+   "phase": "2026-Q4",
+   "spawned": {
+    "known_known": 2356,
+    "known_unknown": 3702,
+    "unknown_unknown": 0
+   },
+   "survived": {
+    "known_known": 5,
+    "known_unknown": 6,
+    "unknown_unknown": 0
+   },
+   "split": {
+    "known_known": 0.5,
+    "known_unknown": 0.35,
+    "unknown_unknown": 0.15
+   },
+   "p": null,
+   "ratio": null,
+   "look": null,
+   "floor": 30,
+   "floor_basis": "30 TRIES (pilot or judged attempts) per tier before re-ruling, RULED by Hussain 2026-10-13 as R-CL14-FLOOR (ledger addendum 702); the re-ruling is RECORDED, never applied by this loop",
+   "rule": "R-CL48-1 (ledger addendum 764)",
+   "action": "REFUSED",
+   "reason": "below the floor of 30 tries on unknown_unknown (30 TRIES (pilot or judged attempts) per tier before re-ruling, RULED by Hussain 2026-10-13 as R-CL14-FLOOR (ledger addendum 702); the re-ruling is RECORDED, never applied by this loop); the split holds"
+  }
+ ],
+ "sweeps": [],
+ "split_in_force": {
+  "known_known": 0.5,
+  "known_unknown": 0.35,
+  "unknown_unknown": 0.15
+ },
+ "switchback_reading": {
+  "reading": "NO SPLIT APPLIED",
+  "reason": "the opening split is in force; nothing to assess"
+ }
+}

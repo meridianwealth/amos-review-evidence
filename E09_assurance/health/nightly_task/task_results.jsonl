@@ -1,0 +1,33 @@
+{"last_result": 267014, "last_run": "2026-10-28T02:30:01", "limit": "PT3H", "observed_at": "2026-10-28T20:11:02", "result": "TERMINATED AT THE LIMIT (0x41306)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 267014, "last_run": "2026-10-29T02:30:01", "limit": "PT3H", "observed_at": "2026-10-29T05:31:01", "result": "TERMINATED AT THE LIMIT (0x41306)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 267014, "last_run": "2026-10-30T02:30:01", "limit": "PT3H", "observed_at": "2026-10-30T05:31:01", "result": "TERMINATED AT THE LIMIT (0x41306)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 267014, "last_run": "2026-10-31T02:30:01", "limit": "PT3H", "observed_at": "2026-10-31T05:31:02", "result": "TERMINATED AT THE LIMIT (0x41306)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 267014, "last_run": "2026-11-01T02:30:01", "limit": "PT3H", "observed_at": "2026-11-01T05:31:01", "result": "TERMINATED AT THE LIMIT (0x41306)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 267014, "last_run": "2026-11-02T02:30:01", "limit": "PT3H", "observed_at": "2026-11-02T05:31:01", "result": "TERMINATED AT THE LIMIT (0x41306)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 267014, "last_run": "2026-11-03T02:30:01", "limit": "PT3H", "observed_at": "2026-11-03T05:31:01", "result": "TERMINATED AT THE LIMIT (0x41306)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 267014, "last_run": "2026-11-04T02:30:01", "limit": "PT3H", "observed_at": "2026-11-04T05:31:02", "result": "TERMINATED AT THE LIMIT (0x41306)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-05T02:30:01", "limit": "PT3H", "observed_at": "2026-11-05T03:56:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-06T02:30:01", "limit": "PT3H", "observed_at": "2026-11-06T03:41:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-07T02:30:01", "limit": "PT3H", "observed_at": "2026-11-07T04:51:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-08T02:30:01", "limit": "PT3H", "observed_at": "2026-11-08T03:46:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-09T02:30:01", "limit": "PT3H", "observed_at": "2026-11-09T03:41:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-10T02:30:02", "limit": "PT3H", "observed_at": "2026-11-10T04:26:02", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-11T02:30:01", "limit": "PT3H", "observed_at": "2026-11-11T03:06:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-12T02:30:01", "limit": "PT3H", "observed_at": "2026-11-12T04:01:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 267014, "last_run": "2026-11-13T02:30:01", "limit": "PT3H", "observed_at": "2026-11-13T05:31:02", "result": "TERMINATED AT THE LIMIT (0x41306)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 1, "last_run": "2026-11-14T02:30:01", "limit": "PT3H", "observed_at": "2026-11-14T02:31:01", "result": "non-zero result 0x1", "task": "AMOS Health Checker Nightly"}
+{"last_result": 1, "last_run": "2026-11-15T02:30:01", "limit": "PT3H", "observed_at": "2026-11-15T02:31:01", "result": "non-zero result 0x1", "task": "AMOS Health Checker Nightly"}
+{"last_result": 1, "last_run": "2026-11-16T02:30:01", "limit": "PT3H", "observed_at": "2026-11-16T02:31:01", "result": "non-zero result 0x1", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-17T02:30:01", "limit": "PT3H", "observed_at": "2026-11-17T04:31:02", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-18T02:30:01", "limit": "PT3H", "observed_at": "2026-11-18T03:41:02", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-19T02:30:01", "limit": "PT3H", "observed_at": "2026-11-19T03:06:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-20T02:30:01", "limit": "PT3H", "observed_at": "2026-11-20T03:26:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-21T02:30:01", "limit": "PT3H", "observed_at": "2026-11-21T03:46:02", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-22T02:30:02", "limit": "PT3H", "observed_at": "2026-11-22T03:56:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-23T02:30:01", "limit": "PT3H", "observed_at": "2026-11-23T04:01:02", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-24T02:30:01", "limit": "PT3H", "observed_at": "2026-11-24T04:06:03", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-25T02:30:01", "limit": "PT3H", "observed_at": "2026-11-25T04:11:02", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-26T02:30:01", "limit": "PT3H", "observed_at": "2026-11-26T04:46:03", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-27T02:30:01", "limit": "PT3H", "observed_at": "2026-11-27T04:26:03", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-28T02:30:01", "limit": "PT3H", "observed_at": "2026-11-28T04:16:01", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}
+{"last_result": 0, "last_run": "2026-11-29T02:30:01", "limit": "PT3H", "observed_at": "2026-11-29T04:36:02", "result": "completed (0x0)", "task": "AMOS Health Checker Nightly"}

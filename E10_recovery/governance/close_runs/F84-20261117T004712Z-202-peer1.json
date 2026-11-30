@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_done_index.py::test_no_row_in_the_register_is_a_false_done` reads red since vault commit a796aff78e by A8 (F02-GATES-THAT-CANNOT-FAIL)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F84-QUOTE-SAMPLER-SESSION close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by vault commit a796aff78e of A8 (F02-GATES-THAT-CANNOT-FAIL); probes 419:red, 419:unlinked red, 0:green, 209:green, 314:green, 366:green, 392:red, 379:green, 385:green, 388:green, 390:red, 389:green, 389:green, 390:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F02-GATES-THAT-CANNOT-FAIL"
+}

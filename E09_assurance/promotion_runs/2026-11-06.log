@@ -1,0 +1,313 @@
+PROMOTE b3f44a3af828 (HEAD) on 2026-11-06 — ARCH-06 §28.A–28.B (v1.7, ledger addendum 932)
+  anchor: current release r20261028-c10a975 c10a9752c97d
+  1/3 sealed suite, both lanes ...
+      hermetic: RAN {'passed': 11719, 'failed': 12, 'error': 4, 'skipped': 16, 'collected': 11751}
+      live: RAN {'passed': 178, 'failed': 6, 'error': 0, 'skipped': 0, 'collected': 184}
+  2/3 changed-module simulation gates ...
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-rxbaqhst\estate_copy ... 13 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 11; absent from live: none
+  export b3f44a3af828 -> <HOME>\AppData\Local\Temp\amos-release-inventory-rxbaqhst\releases\r20261106-b3f44a3 ... 9 s, 2846 files, the folder is the commit
+      history carried: DIRTY
+  gate scripts/mc_account_fee_state.py: GREEN rc 0 in 4.7 s
+  gate scripts/mc_allocator_learning.py: GREEN rc 0 in 0.6 s
+  gate scripts/mc_append_only_monitor.py: GREEN rc 0 in 20.5 s
+  gate scripts/mc_ask_plants.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_asset_class.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_alerts.py: GREEN rc 0 in 31.3 s
+  gate scripts/mc_barclose.py: GREEN rc 0 in 1.2 s
+  gate scripts/mc_cache_pair_write.py: GREEN rc 0 in 25.4 s
+  gate scripts/mc_cited_values.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_cl07_pool_deflation.py: GREEN rc 0 in 171.6 s
+  gate scripts/mc_cl118_rejudge_ids.py: GREEN rc 0 in 4.6 s
+  gate scripts/mc_cl123_regime_loops.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_cl132_sitting_route.py: GREEN rc 0 in 3.4 s
+  gate scripts/mc_cl134_salted_seeds.py: GREEN rc 0 in 18.2 s
+  gate scripts/mc_cl163_promotion_judge_check.py: GREEN rc 0 in 8.6 s
+  gate scripts/mc_cl172_frozen_stop.py: NEEDS_ARGS rc 2 in 0.2 s
+  gate scripts/mc_cl196_ledger_raises.py: GREEN rc 0 in 9.0 s
+  gate scripts/mc_cl199_forward_stopout.py: NEEDS_ARGS rc 2 in 0.2 s
+  gate scripts/mc_cl207_cost_block_unit.py: GREEN rc 0 in 115.0 s
+  gate scripts/mc_bar_latency_edge.py: GREEN rc 0 in 428.3 s
+  gate scripts/mc_cl216_cost_notional_basis.py: GREEN rc 0 in 69.0 s
+  gate scripts/mc_cl219_design.py: GREEN rc 0 in 63.5 s
+  gate scripts/mc_cl225_containment_fidelity.py: GREEN rc 0 in 115.5 s
+  gate scripts/mc_cl226_inflight_poll.py: GREEN rc 0 in 372.7 s
+  gate scripts/mc_cl219_cross_rule_kc4.py: GREEN rc 0 in 649.4 s
+  gate scripts/mc_cl230_kill_switch_missing_file.py: GREEN rc 0 in 5.2 s
+  gate scripts/mc_cl231_series_scope.py: GREEN rc 0 in 2.9 s
+  gate scripts/mc_cl237_ignore_designs.py: GREEN rc 0 in 1.7 s
+  gate scripts/mc_cl240_floor_lock.py: GREEN rc 0 in 60.5 s
+  gate scripts/mc_cl244_release_model.py: GREEN rc 0 in 11.0 s
+  gate scripts/mc_cl228_ibkr_fill_time.py: GREEN rc 0 in 273.8 s
+  gate scripts/mc_cl249_published_check.py: GREEN rc 0 in 40.9 s
+  gate scripts/mc_cl251_switch_observers.py: GREEN rc 0 in 1.6 s
+  gate scripts/mc_cl255_census_reach.py: GREEN rc 0 in 26.3 s
+  gate scripts/mc_cl258_fidelity_readers.py: GREEN rc 0 in 7.3 s
+  gate scripts/mc_cl245_weekly_cadence.py: RED rc 1 in 296.2 s
+  gate scripts/mc_cl259_adjusted_source.py: GREEN rc 0 in 185.8 s
+  gate scripts/mc_cl267_cl268_bom_and_reread.py: GREEN rc 0 in 20.6 s
+  gate scripts/mc_cl276_venue_fill_cost.py: GREEN rc 0 in 0.4 s
+  gate scripts/mc_cl265_cl270_rung.py: GREEN rc 0 in 118.3 s
+  gate scripts/mc_cl279_money_path_source.py: GREEN rc 0 in 81.8 s
+  gate scripts/mc_cl285_presample_seam.py: GREEN rc 0 in 93.2 s
+  gate scripts/mc_cl308_held_book_data.py: GREEN rc 0 in 61.6 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 151.2 s
+  gate scripts/mc_cl313_ruling_anchor.py: GREEN rc 0 in 61.0 s
+  gate scripts/mc_cl329_fx_floor_form.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_cl312_citation_site.py: GREEN rc 0 in 171.4 s
+  gate scripts/mc_cl358_git_isolation.py: GREEN rc 0 in 35.7 s
+  gate scripts/mc_cl351_cache_pair_journal.py: GREEN rc 0 in 155.9 s
+  gate scripts/mc_cl359_cache_pair_joint_read.py: GREEN rc 0 in 146.4 s
+  gate scripts/mc_cl365_366_release_reading.py: GREEN rc 0 in 170.8 s
+  gate scripts/mc_cl378_sealed_suite.py: GREEN rc 0 in 11.3 s
+  gate scripts/mc_cl382_ruling_quote.py: GREEN rc 0 in 74.1 s
+  gate scripts/mc_cl388_row_move.py: GREEN rc 0 in 17.3 s
+  gate scripts/mc_cl391_fence_long_path.py: GREEN rc 0 in 5.7 s
+  gate scripts/mc_cl392_store_guard_spelling.py: GREEN rc 0 in 2.2 s
+  gate scripts/mc_cl393_receipt_chain_lock.py: GREEN rc 0 in 4.8 s
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 2.8 s
+  gate scripts/mc_cl395_void_reach.py: GREEN rc 0 in 2.3 s
+  gate scripts/mc_cl368_nightly_backup.py: RED rc 1 in 461.1 s
+  gate scripts/mc_cl400_live_store_head.py: GREEN rc 0 in 6.5 s
+  gate scripts/mc_cl396_g4_accounting.py: GREEN rc 0 in 462.3 s
+  gate scripts/mc_cl406_adopt_negation.py: GREEN rc 0 in 5.1 s
+  gate scripts/mc_cl405_receipt_chain_watch.py: GREEN rc 0 in 208.9 s
+  gate scripts/mc_cl413_partial_scope.py: GREEN rc 0 in 43.7 s
+  gate scripts/mc_cl417_fence_identity.py: GREEN rc 0 in 19.8 s
+  gate scripts/mc_cl412_carried_decisions.py: GREEN rc 0 in 77.1 s
+  gate scripts/mc_cl452_handoff_key.py: GREEN rc 0 in 1.3 s
+  gate scripts/mc_cl430_daily_join.py: GREEN rc 0 in 298.9 s
+  gate scripts/mc_cl464_fence_roots.py: GREEN rc 0 in 483.1 s
+  gate scripts/mc_cl472_store_name_resolution.py: GREEN rc 0 in 39.3 s
+  gate scripts/mc_cl473_swing_families.py: GREEN rc 0 in 33.5 s
+  gate scripts/mc_cl475_daily_budget.py: GREEN rc 0 in 0.5 s
+  gate scripts/mc_cl460_label_drift.py: GREEN rc 0 in 864.2 s
+  gate scripts/mc_cl476_fill_convention.py: GREEN rc 0 in 141.6 s
+  gate scripts/mc_cl479_close_safety.py: GREEN rc 0 in 151.1 s
+  gate scripts/mc_cl481_hold_selection.py: GREEN rc 0 in 2.6 s
+  gate scripts/mc_cl479_order_session.py: GREEN rc 0 in 66.9 s
+  gate scripts/mc_cl482_forward_trusted_prefix.py: GREEN rc 0 in 431.6 s
+  gate scripts/mc_cl487_bar_clock.py: GREEN rc 0 in 10.2 s
+  gate scripts/mc_cl484_premium_data_block.py: GREEN rc 0 in 430.5 s
+  gate scripts/mc_cl491_baseline_reach.py: GREEN rc 0 in 52.3 s
+  gate scripts/mc_adopt_under_cooldown.py: GREEN rc 0 in 4443.8 s
+  gate scripts/mc_cl172_retire_option.py: GREEN rc 0 in 4642.7 s
+  gate scripts/mc_cl496_wilder_seed.py: GREEN rc 0 in 533.7 s
+  gate scripts/mc_cl498_500_record_gaps.py: GREEN rc 0 in 7.8 s
+  gate scripts/mc_cl501_anchor_ambiguity.py: GREEN rc 0 in 24.8 s
+  gate scripts/mc_cl490_whole_window.py: RED rc 1 in 647.9 s
+  gate scripts/mc_cl504_bound_coverage.py: GREEN rc 0 in 376.0 s
+  gate scripts/mc_cl505_mechanism_reading.py: GREEN rc 0 in 13.3 s
+  gate scripts/mc_cl50_convention_circuit.py: GREEN rc 0 in 0.5 s
+  gate scripts/mc_cl517_intraday_family.py: RED rc 1 in 0.4 s
+  gate scripts/mc_cl518_clock_bars.py: GREEN rc 0 in 16.6 s
+  gate scripts/mc_cl523_twin_delay.py: GREEN rc 0 in 37.3 s
+  gate scripts/mc_cl540_daemon_pages.py: GREEN rc 0 in 1.5 s
+  gate scripts/mc_cl545_period_word.py: GREEN rc 0 in 8.0 s
+  gate scripts/mc_cl554_suite_time.py: GREEN rc 0 in 0.6 s
+  gate scripts/mc_cl65_sesoi_v2.py: GREEN rc 0 in 60.8 s
+  gate scripts/mc_cl88_pool_witness.py: GREEN rc 0 in 13.0 s
+  gate scripts/mc_closure_chain.py: GREEN rc 0 in 1.0 s
+  gate scripts/mc_command_args.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_cl242_sitting_reach.py: GREEN rc 0 in 1182.0 s
+  gate scripts/mc_commit_route.py: GREEN rc 0 in 164.5 s
+  gate scripts/mc_component_grade.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_component_implementation.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_cost_band.py: GREEN rc 0 in 1.5 s
+  gate scripts/mc_cost_block_symbol_ns.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_cost_by_instrument_and_size.py: GREEN rc 0 in 4.2 s
+  gate scripts/mc_cost_corrections.py: GREEN rc 0 in 22.9 s
+  gate scripts/mc_cost_coverage.py: GREEN rc 0 in 111.9 s
+  gate scripts/mc_cost_model_false_negatives.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_cost_schedule_config.py: GREEN rc 0 in 0.8 s
+  gate scripts/mc_cost_sensitivity.py: GREEN rc 0 in 2.0 s
+  gate scripts/mc_cost_surface.py: GREEN rc 0 in 1.5 s
+  gate scripts/mc_creation_completeness.py: GREEN rc 0 in 0.7 s
+  gate scripts/mc_crew_activity.py: GREEN rc 0 in 15.2 s
+  gate scripts/mc_crew_probes.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_data_need.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_cl502_hold_run_record.py: TIMEOUT rc None in 900.4 s
+  gate scripts/mc_door_record.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_cl404_receipt_chain_anchor.py: RED rc 1 in 1356.5 s
+  gate scripts/mc_discrimination.py: GREEN rc 0 in 224.3 s
+  gate scripts/mc_exception_handling.py: GREEN rc 0 in 3.4 s
+  gate scripts/mc_f01_selection_overfit.py: GREEN rc 0 in 13.2 s
+  gate scripts/mc_f02_gates.py: GREEN rc 0 in 5.2 s
+  gate scripts/mc_f02_wiring.py: GREEN rc 0 in 75.1 s
+  gate scripts/mc_edge_hunting.py: GREEN rc 0 in 277.7 s
+  gate scripts/mc_f03_data_gate.py: GREEN rc 0 in 93.9 s
+  gate scripts/mc_f04_provisional.py: GREEN rc 0 in 138.5 s
+  gate scripts/mc_f05_spawn_route.py: GREEN rc 0 in 76.2 s
+  gate scripts/mc_f07_hunt_allocator.py: GREEN rc 0 in 43.3 s
+  gate scripts/mc_f08_ratified_limits.py: GREEN rc 0 in 92.8 s
+  gate scripts/mc_f04_shape_map.py: RED rc 1 in 462.5 s
+  gate scripts/mc_f101_sizer_fixed_fee.py: GREEN rc 0 in 0.3 s
+  gate scripts/mc_f105_money_path_root.py: GREEN rc 0 in 65.9 s
+  gate scripts/mc_f107_code_identity.py: GREEN rc 0 in 15.0 s
+  gate scripts/mc_f108_environment_pins.py: GREEN rc 0 in 1.8 s
+  gate scripts/mc_f10_cost_input.py: GREEN rc 0 in 104.0 s
+  gate scripts/mc_f10_cost_knowledge_and_bounds.py: GREEN rc 0 in 19.9 s
+  gate scripts/mc_f121_agent_law.py: GREEN rc 0 in 32.1 s
+  gate scripts/mc_f129_activity_feed.py: GREEN rc 0 in 61.2 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.3 s
+  gate scripts/mc_f132_t2_reads_and_journal.py: GREEN rc 0 in 44.9 s
+  gate scripts/mc_f14_fetch_and_time.py: GREEN rc 0 in 15.6 s
+  gate scripts/mc_f14_fx_candle.py: GREEN rc 0 in 10.0 s
+  gate scripts/mc_f12_ensemble_rule.py: GREEN rc 0 in 531.7 s
+  gate scripts/mc_f21_governance_tooling.py: GREEN rc 0 in 57.7 s
+  gate scripts/mc_f22_harness_hygiene.py: GREEN rc 0 in 132.8 s
+  gate scripts/mc_f22_third_fold.py: GREEN rc 0 in 1.6 s
+  gate scripts/mc_f16_holder_restatement.py: GREEN rc 0 in 279.0 s
+  gate scripts/mc_f25_cited_rulings.py: GREEN rc 0 in 3.0 s
+  gate scripts/mc_f28_live_path.py: GREEN rc 0 in 23.0 s
+  gate scripts/mc_f33_cross_asset_panel.py: GREEN rc 0 in 3.5 s
+  gate scripts/mc_f40_cross_asset_scales.py: GREEN rc 0 in 11.1 s
+  gate scripts/mc_f23_testing_engine.py: GREEN rc 0 in 76.5 s
+  gate scripts/mc_f43_trusted_prefix.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_cl409_g4_intraday.py: GREEN rc 0 in 2209.5 s
+  gate scripts/mc_f41_struck_heading_parse.py: GREEN rc 0 in 81.1 s
+  gate scripts/mc_f45_citation_paths.py: GREEN rc 0 in 75.0 s
+  gate scripts/mc_f47_held_book_series.py: GREEN rc 0 in 1.1 s
+  gate scripts/mc_f44_merged_correction.py: GREEN rc 0 in 212.4 s
+  gate scripts/mc_f49_windowed_rho.py: RED rc 1 in 4.0 s
+  gate scripts/mc_f48_cited_evidence.py: GREEN rc 0 in 120.9 s
+  gate scripts/mc_f51_register_order_eol.py: GREEN rc 0 in 2.4 s
+  gate scripts/mc_f52_executor_writes.py: GREEN rc 0 in 62.3 s
+  gate scripts/mc_f53_milestone_score.py: GREEN rc 0 in 9.2 s
+  gate scripts/mc_f55_order_admission.py: GREEN rc 0 in 58.5 s
+  gate scripts/mc_f57_proxy_fidelity.py: GREEN rc 0 in 0.4 s
+  gate scripts/mc_f58_live_stores.py: GREEN rc 0 in 47.1 s
+  gate scripts/mc_f59_regime_proposals.py: RED rc 1 in 133.1 s
+  gate scripts/mc_f60_regime_window.py: GREEN rc 0 in 174.7 s
+  gate scripts/mc_f50_forward_judge.py: GREEN rc 0 in 565.0 s
+  gate scripts/mc_f64_return_units.py: GREEN rc 0 in 33.4 s
+  gate scripts/mc_f66_artifact_records.py: GREEN rc 0 in 252.6 s
+  gate scripts/mc_f65_occasion_size.py: GREEN rc 0 in 303.2 s
+  gate scripts/mc_f67_rule_fidelity.py: GREEN rc 0 in 222.1 s
+  gate scripts/mc_f68_forward_cost_basis.py: GREEN rc 0 in 2.8 s
+  gate scripts/mc_f67_martingale_ladder.py: GREEN rc 0 in 280.2 s
+  gate scripts/mc_f69_ghost_identity.py: GREEN rc 0 in 8.0 s
+  gate scripts/mc_f70_data_acts.py: GREEN rc 0 in 46.1 s
+  gate scripts/mc_f72_fill_capture.py: GREEN rc 0 in 93.1 s
+  gate scripts/mc_f81_us_equity_spread_point.py: GREEN rc 0 in 0.5 s
+  gate scripts/mc_f82_non_us_equity_cost.py: GREEN rc 0 in 166.0 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 6.8 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 2.9 s
+  gate scripts/mc_f88_creation_form.py: GREEN rc 0 in 0.7 s
+  gate scripts/mc_cl415_sibling_identity.py: GREEN rc 0 in 1644.3 s
+  gate scripts/mc_f77_breadth_schedule.py: GREEN rc 0 in 399.6 s
+  gate scripts/mc_f93_fx_conversion.py: RED rc 1 in 19.1 s
+  gate scripts/mc_f95_paper_fx_notional.py: GREEN rc 0 in 1.9 s
+  gate scripts/mc_cl410_series_clock.py: RED rc 1 in 3663.5 s
+  gate scripts/mc_f91_session_accountability.py: GREEN rc 0 in 326.2 s
+  gate scripts/mc_fault_intake.py: GREEN rc 0 in 46.9 s
+  gate scripts/mc_fee_floor.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_fee_ladder.py: GREEN rc 0 in 2.2 s
+  gate scripts/mc_fit_arms.py: GREEN rc 0 in 8.5 s
+  gate scripts/mc_fix_loop_detector.py: GREEN rc 0 in 1.0 s
+  gate scripts/mc_forward_exposure.py: GREEN rc 0 in 25.4 s
+  gate scripts/mc_gap_escalation.py: GREEN rc 0 in 0.9 s
+  gate scripts/mc_gate_power_ceiling.py: GREEN rc 0 in 7.4 s
+  gate scripts/mc_f98_store_writes.py: GREEN rc 0 in 321.2 s
+  gate scripts/mc_governance_interval.py: GREEN rc 0 in 2.0 s
+  gate scripts/mc_health_visibility.py: GREEN rc 0 in 0.8 s
+  gate scripts/mc_hunt_allocation.py: GREEN rc 0 in 10.2 s
+  gate scripts/mc_impact_band_coverage.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_impact_form.py: GREEN rc 0 in 0.4 s
+  gate scripts/mc_j1_session_vacuity.py: GREEN rc 0 in 20.5 s
+  gate scripts/mc_joint_cadence.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_git_promotion.py: GREEN rc 0 in 146.7 s
+  gate scripts/mc_cl416_clock_joins.py: GREEN rc 0 in 683.3 s
+  gate scripts/mc_joint_signal_replay_v2.py: GREEN rc 0 in 240.8 s
+  gate scripts/mc_live_edge_monitor.py: GREEN rc 0 in 21.3 s
+  gate scripts/mc_joint_signal_replay.py: GREEN rc 0 in 293.9 s
+  gate scripts/mc_loop_stages.py: GREEN rc 0 in 0.2 s
+  gate scripts/mc_orchestration.py: GREEN rc 0 in 117.1 s
+  gate scripts/mc_order_races.py: GREEN rc 0 in 3.1 s
+  gate scripts/mc_owner_tasks.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_part_coverage.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_pending_expiry.py: GREEN rc 0 in 1.4 s
+  gate scripts/mc_loop_stage_noop.py: RED rc 1 in 154.1 s
+  gate scripts/mc_pilot_trade_unit.py: GREEN rc 0 in 0.6 s
+  gate scripts/mc_pit_replay.py: GREEN rc 0 in 1.1 s
+  gate scripts/mc_pooled_floor.py: GREEN rc 0 in 1.0 s
+  gate scripts/mc_per_strategy_limits.py: GREEN rc 0 in 248.0 s
+  gate scripts/mc_productive_increment.py: GREEN rc 0 in 103.3 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.0 s
+  gate scripts/mc_roll_identification.py: GREEN rc 0 in 5.9 s
+  gate scripts/mc_rulings_queue.py: GREEN rc 0 in 1.8 s
+  gate scripts/mc_s28f_tree_binding.py: GREEN rc 0 in 67.4 s
+  gate scripts/mc_executor.py: GREEN rc 0 in 1121.1 s
+  gate scripts/mc_f109_adopt_authority.py: RED rc 1 in 1.7 s
+  gate scripts/mc_portfolio_risk_thresholds.py: GREEN rc 0 in 435.2 s
+  gate scripts/mc_screen_core.py: GREEN rc 0 in 17.3 s
+  gate scripts/mc_secret_env.py: GREEN rc 0 in 2.3 s
+  gate scripts/mc_section8_symbol_namespace.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_shadow_proposals.py: GREEN rc 0 in 6.9 s
+  gate scripts/mc_size_by_evidence.py: RED rc 1 in 1.3 s
+  gate scripts/mc_size_verdict.py: RED rc 1 in 0.3 s
+  gate scripts/mc_spawn_provenance.py: RED rc 1 in 0.2 s
+  gate scripts/mc_s28f_worktree_tool.py: GREEN rc 0 in 143.5 s
+  gate scripts/mc_t0_parity_lesson_identity.py: GREEN rc 0 in 1.4 s
+  gate scripts/mc_tiered_cost_pass_rate.py: RED rc 1 in 0.9 s
+  gate scripts/mc_two_log_register.py: GREEN rc 0 in 1.4 s
+  gate scripts/mc_venue_fee_adapters.py: GREEN rc 0 in 0.1 s
+  gate scripts/mc_strategy_risk_fit.py: GREEN rc 0 in 598.7 s
+  gate scripts/mc_f12_station.py: GREEN rc 0 in 4179.4 s
+  gate scripts/mc_f102_averaged_trading.py: GREEN rc 0 in 5620.1 s
+  gate scripts/mc_f21_commit_route.py: GREEN rc 0 in 341.7 s
+  gate scripts/mc_f29_restated_caches.py: GREEN rc 0 in 32.0 s
+  gate scripts/mc_f13_breadth.py: GREEN rc 0 in 1526.0 s
+  gate scripts/mc_f36_stage_report_notes.py: GREEN rc 0 in 810.0 s
+  gate scripts/mc_f46_register_shape.py: GREEN rc 0 in 777.6 s
+  gate scripts/mc_f66b_scratch_and_sites.py: GREEN rc 0 in 472.8 s
+  gate scripts/mc_f56_done_credit.py: GREEN rc 0 in 1091.4 s
+  gate scripts/mc_hunt_by_shape.py: GREEN rc 0 in 2346.7 s
+      FAIL failing ['scripts/mc_cl307_ruling_record.py', 'scripts/mc_cl368_nightly_backup.py', 'scripts/mc_cl394_ruled_negation.py', 'scripts/mc_cl404_receipt_chain_anchor.py', 'scripts/mc_cl490_whole_window.py', 'scripts/mc_cl502_hold_run_record.py', 'scripts/mc_cl517_intraday_family.py', 'scripts/mc_f04_shape_map.py', 'scripts/mc_f100_vault_readers.py', 'scripts/mc_f109_adopt_authority.py', 'scripts/mc_f49_windowed_rho.py', 'scripts/mc_f86_build_retirement.py', 'scripts/mc_f86_order_retirement.py', 'scripts/mc_f93_fx_conversion.py', 'scripts/mc_loop_stage_noop.py', 'scripts/mc_register_row_shape.py', 'scripts/mc_size_verdict.py', 'scripts/mc_spawn_provenance.py', 'scripts/mc_tiered_cost_pass_rate.py']
+  3/3 decision replay against the current release ...
+      RUN
+  promotion_fail: chain seq 6
+    REFUSED under ARCH-06 §28.A–28.B (v1.7, ledger addendum 932): the changed modules' simulation gates read FAIL (failing ['scripts/mc_cl307_ruling_record.py', 'scripts/mc_cl368_nightly_backup.py', 'scripts/mc_cl394_ruled_negation.py', 'scripts/mc_cl404_receipt_chain_anchor.py', 'scripts/mc_cl490_whole_window.py', 'scripts/mc_cl502_hold_run_record.py', 'scripts/mc_cl517_intraday_family.py', 'scripts/mc_f04_shape_map.py', 'scripts/mc_f100_vault_readers.py', 'scripts/mc_f109_adopt_authority.py', 'scripts/mc_f49_windowed_rho.py', 'scripts/mc_f86_build_retirement.py', 'scripts/mc_f86_order_retirement.py', 'scripts/mc_f93_fx_conversion.py', 'scripts/mc_loop_stage_noop.py', 'scripts/mc_register_row_shape.py', 'scripts/mc_size_verdict.py', 'scripts/mc_spawn_provenance.py', 'scripts/mc_tiered_cost_pass_rate.py'], missing none); a promotion needs PASS or NONE
+    REFUSED under ARCH-06 §28.A–28.B (v1.7, ledger addendum 932): 41 failing node(s) not carried by name with a fault id: gate:scripts/mc_cl307_ruling_record.py, gate:scripts/mc_cl368_nightly_backup.py, gate:scripts/mc_cl394_ruled_negation.py, gate:scripts/mc_cl404_receipt_chain_anchor.py, gate:scripts/mc_cl490_whole_window.py, gate:scripts/mc_cl502_hold_run_record.py, gate:scripts/mc_cl517_intraday_family.py, gate:scripts/mc_f04_shape_map.py, gate:scripts/mc_f100_vault_readers.py, gate:scripts/mc_f109_adopt_authority.py, gate:scripts/mc_f49_windowed_rho.py, gate:scripts/mc_f86_build_retirement.py ...
+    gate:scripts/mc_cl307_ruling_record.py <- ['adaptive_apex/alerts/rulings.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/assignments.py', 'adaptive_apex/governance/fold_claims.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/id_registry.py', 'adaptive_apex/governance/live_stores.py', 'adaptive_apex/governance/merged_correction.py', 'adaptive_apex/governance/repo_watch.py', 'adaptive_apex/governance/ruling_record.py', 'adaptive_apex/governance/safe_commit.py', 'adaptive_apex/governance/sanction_ladder.py', 'adaptive_apex/governance/session_binding.py', 'adaptive_apex/governance/shell_law.py']
+    gate:scripts/mc_cl368_nightly_backup.py <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/governance/git_env.py']
+    gate:scripts/mc_cl394_ruled_negation.py <- ['adaptive_apex/alerts/rulings.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/assignments.py', 'adaptive_apex/governance/fold_claims.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/id_registry.py', 'adaptive_apex/governance/live_stores.py', 'adaptive_apex/governance/merged_correction.py', 'adaptive_apex/governance/repo_watch.py', 'adaptive_apex/governance/ruling_record.py', 'adaptive_apex/governance/safe_commit.py', 'adaptive_apex/governance/sanction_ladder.py', 'adaptive_apex/governance/session_binding.py', 'adaptive_apex/governance/shell_law.py', 'scripts/mc_cl394_ruled_negation.py']
+    gate:scripts/mc_cl404_receipt_chain_anchor.py <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/live_stores.py', 'adaptive_apex/governance/merged_correction.py']
+    gate:scripts/mc_cl490_whole_window.py <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/t0_parity.py', 'scripts/mc_cl490_whole_window.py']
+    gate:scripts/mc_cl502_hold_run_record.py <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/kappa_estimate.py', 'adaptive_apex/execution/spread_estimate.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/prospecting/cost_coverage.py', 'adaptive_apex/research/cell_cost.py', 'adaptive_apex/research/creation_score.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/family_mechanism.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/g4_clock.py', 'adaptive_apex/research/hold_route.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/judgement_record.py', 'adaptive_apex/research/loop_record.py', 'adaptive_apex/research/pool_deflation.py', 'adaptive_apex/research/premium_stage.py', 'adaptive_apex/research/shape_family_map.py', 'adaptive_apex/series/bar_clock.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'scripts/mc_cl502_hold_run_record.py']
+    gate:scripts/mc_cl517_intraday_family.py <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/kappa_estimate.py', 'adaptive_apex/execution/spread_estimate.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/prospecting/cost_coverage.py', 'adaptive_apex/research/cell_cost.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/family_scope.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/intraday_scope.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/series/bar_clock.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/promotion_judge.py', 'scripts/mc_cl517_intraday_family.py']
+    gate:scripts/mc_f04_shape_map.py <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/kraken_reference.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/kappa_estimate.py', 'adaptive_apex/execution/spread_estimate.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/prospecting/cost_coverage.py', 'adaptive_apex/research/cell_cost.py', 'adaptive_apex/research/creation_gate.py', 'adaptive_apex/research/creation_score.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/family_convention.py', 'adaptive_apex/research/family_mechanism.py', 'adaptive_apex/research/family_scope.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/g4_clock.py', 'adaptive_apex/research/hold_route.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/hunt_allocation.py', 'adaptive_apex/research/intraday_scope.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/loop_record.py', 'adaptive_apex/research/pool_deflation.py', 'adaptive_apex/research/premium_stage.py', 'adaptive_apex/research/shape_family_map.py', 'adaptive_apex/research/spawn_priors.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/research/sweep_preparation.py', 'adaptive_apex/research/tier_budget.py', 'adaptive_apex/series/bar_clock.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/minute_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/series/trusted_series.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/t0_parity.py', 'scripts/loop_background.py']
+    gate:scripts/mc_f100_vault_readers.py <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/id_registry.py', 'scripts/mc_f100_vault_readers.py']
+    gate:scripts/mc_f109_adopt_authority.py <- ['adaptive_apex/alerts/rulings.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/assignments.py', 'adaptive_apex/governance/fold_claims.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/id_registry.py', 'adaptive_apex/governance/live_stores.py', 'adaptive_apex/governance/merged_correction.py', 'adaptive_apex/governance/repo_watch.py', 'adaptive_apex/governance/ruling_record.py', 'adaptive_apex/governance/safe_commit.py', 'adaptive_apex/governance/sanction_ladder.py', 'adaptive_apex/governance/session_binding.py', 'adaptive_apex/governance/shell_law.py', 'scripts/mc_f109_adopt_authority.py']
+    gate:scripts/mc_f49_windowed_rho.py <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py']
+    gate:scripts/mc_f86_build_retirement.py <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/kappa_estimate.py', 'adaptive_apex/execution/venue_fee_measure.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/governance/id_registry.py', 'adaptive_apex/health/full_assurance.py', 'adaptive_apex/testing/forward_exposure.py']
+    gate:scripts/mc_f86_order_retirement.py <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/governance/id_registry.py']
+    gate:scripts/mc_f93_fx_conversion.py <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/kappa_estimate.py', 'adaptive_apex/execution/spread_estimate.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/prospecting/cost_coverage.py', 'adaptive_apex/research/cell_cost.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/series/bar_clock.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'scripts/mc_f93_fx_conversion.py']
+    gate:scripts/mc_loop_stage_noop.py <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/gate_report.py', 'adaptive_apex/research/loop_record.py', 'adaptive_apex/research/loop_sandbox.py']
+    gate:scripts/mc_register_row_shape.py <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/id_registry.py']
+    gate:scripts/mc_size_verdict.py <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/gate_report.py']
+    gate:scripts/mc_spawn_provenance.py <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/family_mechanism.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/hunt_allocation.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/shape_family_map.py', 'adaptive_apex/research/spawn_priors.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/research/tier_budget.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/t0_parity.py']
+    gate:scripts/mc_tiered_cost_pass_rate.py <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/gate_report.py']
+    tests/test_adopt_authority.py::test_plant_a_junction_re_pointed_by_hand_reads_amber <- ['adaptive_apex/alerts/rulings.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/assignments.py', 'adaptive_apex/governance/fold_claims.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/id_registry.py', 'adaptive_apex/governance/live_stores.py', 'adaptive_apex/governance/merged_correction.py', 'adaptive_apex/governance/repo_watch.py', 'adaptive_apex/governance/ruling_record.py', 'adaptive_apex/governance/safe_commit.py', 'adaptive_apex/governance/sanction_ladder.py', 'adaptive_apex/governance/session_binding.py', 'adaptive_apex/governance/shell_law.py']
+    tests/test_availability_verdict.py::test_the_live_corpus_is_mostly_silent_and_the_basis_says_so <- NO CHANGED MODULE (the fault door owns it)
+    tests/test_backup.py::test_an_ordinary_change_passes_pushes_and_the_remote_matches <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/live_stores.py', 'adaptive_apex/governance/merged_correction.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/t0_parity.py']
+    tests/test_band_bound_is_declared.py::test_the_uniform_correction_is_ARITHMETICALLY_right_and_REFUTED_HERE <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py']
+    tests/test_claude_md_makes_no_stale_claims.py::test_a_every_file_path_mentioned_exists <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/git_env.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_plants_turn_their_clause_red[cost-row] <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_plants_turn_their_clause_red[double-send] <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_plants_turn_their_clause_red[drop-fill] <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_plants_turn_their_clause_red[forming-bar] <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_plants_turn_their_clause_red[miss-as-fill] <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_plants_turn_their_clause_red[no-bar] <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_plants_turn_their_clause_red[send-before-intent] <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_plants_turn_their_clause_red[silent-journal] <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_plants_turn_their_clause_red[unknown-as-refused] <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f132_t2_reads_and_journal.py::test_the_order_worlds_hold_as_built <- ['adaptive_apex/connectors/ibkr_adapter.py', 'adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/auction_capacity.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/execution/live_ibkr_adapter.py', 'adaptive_apex/execution/live_order_router.py', 'adaptive_apex/execution/order_session.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/data_gate.py', 'adaptive_apex/research/fill_convention.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/runtime/live_bot.py', 'adaptive_apex/runtime/live_lifecycle.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/capital_framework.py', 'adaptive_apex/testing/exchange_rate_wire.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/promotion_judge.py', 'adaptive_apex/testing/t0_parity.py', 'adaptive_apex/testing/t1_paper.py', 'adaptive_apex/testing/telemetry_store.py', 'scripts/mc_f132_t2_reads_and_journal.py', 'scripts/t2_live_run.py', 'tests/test_f132_t2_reads_and_journal.py']
+    tests/test_f58_live_stores.py::test_the_estates_default_monitor_keeps_its_baseline_out_of_the_tree <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/fold_claims.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/live_stores.py', 'adaptive_apex/governance/merged_correction.py', 'adaptive_apex/governance/safe_commit.py', 'scripts/daemon_manager.py']
+    tests/test_import_closure.py::test_every_registered_loop_watches_every_file_it_loads <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py']
+    tests/test_l_emitter_chaos.py::test_killing_one_store_degrades_honestly[Documents/AMOS-vault/01-architecture/00-ARCH-06-index.md] <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/t0_parity.py']
+    tests/test_l_metamorphic.py::test_a_loop_writing_between_the_two_builds_cannot_move_a_key <- ['adaptive_apex/data_vendors/freshness.py', 'adaptive_apex/data_vendors/market_data.py', 'adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/research/data_defects.py', 'adaptive_apex/research/hold_selection.py', 'adaptive_apex/research/intraday_session.py', 'adaptive_apex/research/station_doors.py', 'adaptive_apex/series/clock_bars.py', 'adaptive_apex/series/provenance.py', 'adaptive_apex/series/seam_repair.py', 'adaptive_apex/series/series_clock.py', 'adaptive_apex/testing/forward_exposure.py', 'adaptive_apex/testing/forward_holds.py', 'adaptive_apex/testing/holder_restatement.py', 'adaptive_apex/testing/t0_parity.py']
+    tests/test_r24_proposal_legs.py::test_the_nonconforming_note_count_only_falls_and_no_note_regresses <- NO CHANGED MODULE (the fault door owns it)
+    tests/test_repo_watch.py::test_what_a_harness_must_never_do_reads_suspect_by_its_kind[a pin on a commit that is not a proof] <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/repo_watch.py']
+    tests/test_repo_watch.py::test_what_a_harness_must_never_do_reads_suspect_by_its_kind[a rewound branch] <- ['adaptive_apex/execution/account_conversion.py', 'adaptive_apex/execution/cost_registry.py', 'adaptive_apex/governance/git_env.py', 'adaptive_apex/governance/repo_watch.py']

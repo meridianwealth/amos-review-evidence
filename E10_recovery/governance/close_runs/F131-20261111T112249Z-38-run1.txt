@@ -1,0 +1,9 @@
+HANDOFF CHECK F131-INTRADAY-HORIZON (session adaptive-apex-oneclick-prod-a1, HEAD 279ec316): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  383 file(s): 6181 passed, 2 skipped, 1 warning in 1239.12s (0:20:39); then serially: 1 deselected in 0.21s
+  ok  A  addendum 1131, 8 cited commit(s) at HEAD
+  ok  L  4 line(s), each tagged
+  ok  H  report received 2026-11-11
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+NOT CLOSED: F131-INTRADAY-HORIZON stays OPEN to adaptive-apex-oneclick-prod-a1 — finish what is listed above

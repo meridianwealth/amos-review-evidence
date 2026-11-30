@@ -1,0 +1,18 @@
+live tree: C:\dev\AdaptiveApex\Adaptive_Apex_OneClick_Prod
+releases:  C:\dev\AdaptiveApex\releases
+current:   r20261118-9af1181  previous: r20261111-b88fad4
+  r20261017-3ced892      commit 3ced892e exported 2026-10-17 files  2319 gate PASS
+  r20261017-556c49d      commit 556c49d7 exported 2026-10-17 files  2326 gate PASS
+  r20261020-0f2d6e1      commit 0f2d6e1d exported 2026-10-20 files  2412 gate FAIL
+  r20261020-2cda514      commit 2cda5148 exported 2026-10-20 files  2401 gate FAIL
+  r20261027-21e165f      commit 21e165fb exported 2026-10-27 files  2571 gate FAIL
+  r20261028-8b3c5e4      commit 8b3c5e4c exported 2026-10-28 files  2632 gate FAIL
+  r20261028-c10a975      commit c10a9752 exported 2026-10-28 files  2621 gate FAIL
+  r20261029-dad8600      commit dad86005 exported 2026-10-29 files  2657 gate FAIL
+  r20261111-b88fad4      commit b88fad4a exported 2026-11-11 files  2962 gate FAIL
+  r20261118-9af1181      commit 9af1181e exported 2026-11-18 files  3677 gate FAIL  <-- CURRENT
+  r20261118-abce320      commit abce3208 exported 2026-11-18 files  3677 gate UNRUN
+  r20261119-784e31a      commit 784e31aa exported 2026-11-19 files  3851 gate FAIL
+environment of r20261118-9af1181: SAME — interpreter and every distribution as recorded
+
+[exit 0]

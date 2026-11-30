@@ -1,0 +1,1 @@
+{"hand": "F153-BROKER-BAR-CUTOVER#1", "next": "Start at step 2/3 research. Brief is the assistant's message of 2026-11-11: Kraken 1m live bars; IBKR bars wait on login; cutover; bound; CL-541. Read kraken_ohlc_fallback.py first. No IBKR bar reader exists.", "progress_on": "2026-11-11 11:24:28Z", "session": "adaptive-apex-oneclick-prod-a1", "step": 3}

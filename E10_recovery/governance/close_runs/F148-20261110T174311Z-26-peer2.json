@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_r24_two_way.py::test_the_health_gates_nonconforming_count_only_falls` reads red since code commit e514d39fe2 by adaptive-apex-oneclick-prod-3c (F147-NR7-SINGLE-VARIANT)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F148-CONTINUITY-SPINE close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit e514d39fe2 of adaptive-apex-oneclick-prod-3c (F147-NR7-SINGLE-VARIANT); refined from the selected commit 5165f24eb4 over 4 unselected commits; probes 62:red, 62:unlinked red, 0:green, 31:green, 46:green, 54:red, 50:red, 48:red, 47:green, 47:green, 48:red, refine 2:green, refine 3:red, refine 2:green, refine 3:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F147-NR7-SINGLE-VARIANT"
+}

@@ -1,0 +1,6 @@
+{
+ "week": "2026-W48",
+ "k": 120,
+ "ruled_on": "2026-11-23",
+ "basis": "p75 of last 7 recorded days' distinct instruments [35, 78, 141, 147, 174, 183, 195] -> 183; x1.15, clamp [20,120] (tablesim rev 2)"
+}

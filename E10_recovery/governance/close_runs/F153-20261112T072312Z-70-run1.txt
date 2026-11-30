@@ -1,0 +1,49 @@
+  gate record: 181 of 232 head gate(s) read from the record for c1991be5 (181 by closure key), not re-run
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-ovcylzdm\estate_copy ... 12 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export c1991be5ba5c -> <HOME>\AppData\Local\Temp\amos-release-inventory-ovcylzdm\releases\r20261112-c1991be ... 9 s, 3076 files, the folder is the commit
+  gate scripts/mc_cl172_frozen_stop.py: NEEDS_ARGS rc 2 in 0.2 s
+  gate scripts/mc_cl199_forward_stopout.py: NEEDS_ARGS rc 2 in 0.2 s
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 2.9 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 91.4 s
+  gate scripts/mc_cl517_intraday_family.py: GREEN rc 0 in 33.2 s
+  gate scripts/mc_cl396_g4_accounting.py: GREEN rc 0 in 300.7 s
+  gate scripts/mc_cost_corrections.py: GREEN rc 0 in 16.4 s
+  gate scripts/mc_cl490_whole_window.py: RED rc 1 in 487.7 s
+  gate scripts/mc_f10_cost_knowledge_and_bounds.py: GREEN rc 0 in 24.9 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 12.1 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.9 s
+  gate scripts/mc_f93_fx_conversion.py: RED rc 1 in 17.2 s
+  gate scripts/mc_joint_signal_replay.py: GREEN rc 0 in 272.9 s
+  gate scripts/mc_cl584_one_point_station.py: RED rc 1 in 749.0 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.4 s
+  gate scripts/mc_spawn_provenance.py: RED rc 1 in 0.3 s
+  gate scripts/mc_joint_signal_replay_v2.py: GREEN rc 0 in 247.9 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 900.8 s
+  gate scripts/mc_f102_averaged_trading.py: RED rc 1 in 6145.4 s
+  base: 11 of 232 gate(s), those failing at the head
+  estate copy -> <HOME>\AppData\Local\Temp\amos-release-inventory-xdiwaw4s\estate_copy ... 20 s
+  artifacts copied; skipped over the cap: ['constituent_volume_raw.csv', 'paper_test/decisions.jsonl']
+  declared gate state carried: 14; absent from live: none
+  export ce0392a1a31d -> <HOME>\AppData\Local\Temp\amos-release-inventory-xdiwaw4s\releases\r20261112-ce0392a ... 11 s, 3003 files, the folder is the commit
+  gate scripts/mc_cl394_ruled_negation.py: RED rc 1 in 3.1 s
+  gate scripts/mc_cl307_ruling_record.py: RED rc 1 in 99.4 s
+  gate scripts/mc_cl490_whole_window.py: RED rc 1 in 474.7 s
+  gate scripts/mc_f86_build_retirement.py: RED rc 1 in 9.4 s
+  gate scripts/mc_f86_order_retirement.py: RED rc 1 in 5.3 s
+  gate scripts/mc_f93_fx_conversion.py: RED rc 1 in 14.6 s
+  gate scripts/mc_register_row_shape.py: RED rc 1 in 1.2 s
+  gate scripts/mc_spawn_provenance.py: RED rc 1 in 0.2 s
+  gate scripts/mc_cl584_one_point_station.py: RED rc 1 in 614.1 s
+  gate scripts/mc_f100_vault_readers.py: TIMEOUT rc None in 901.0 s
+  gate scripts/mc_f102_averaged_trading.py: RED rc 1 in 5762.4 s
+HANDOFF CHECK F153-BROKER-BAR-CUTOVER (session A6, HEAD c1991be5): PASS
+  ok  R  every row folded
+  ok  B  board DONE
+  ok  T  431 file(s) pass but for 1 red(s) another OPEN fault owns (R-F91-7): tests/test_r24_proposal_legs.py::test_the_nonconforming_note_count_only_falls_and_no_note_regresses [red at HEAD and in the live tree] -> CL-322 (F74-STANDING-REDS-UNOWNED, LEGACY)
+  ok  A  addendum 1164, 2 cited commit(s) at HEAD
+  ok  L  4 line(s), each tagged
+  ok  H  report received 2026-11-11
+  ok  G  221 of 232 selected gate(s) pass at the fold's head; RED before the fold, named: scripts/mc_cl307_ruling_record.py (RED at base and head; CL-510) [head: budget 900 s, ran 91.4 s, rc 1; base: budget 900 s, ran 99.4 s, rc 1]; scripts/mc_cl394_ruled_negation.py (RED at base and head; CL-585) [head: budget 900 s, ran 2.9 s, rc 1; base: budget 900 s, ran 3.1 s, rc 1]; scripts/mc_cl490_whole_window.py (RED at base and head; CL-588) [head: budget 900 s, ran 487.7 s, rc 1; base: budget 900 s, ran 474.7 s, rc 1]; scripts/mc_cl584_one_point_station.py (RED at base and head; NO fault row names it) [head: budget 900 s, ran 749.0 s, rc 1; base: budget 900 s, ran 614.1 s, rc 1]; scripts/mc_f100_vault_readers.py (TIMEOUT at base and head; CL-562) [head: budget 900 s, ran 900.8 s, rc None; base: budget 900 s, ran 901.0 s, rc None]; scripts/mc_f102_averaged_trading.py (RED at base and head; CL-361, CL-362) [head: budget 13005 s, ran 6145.4 s, rc 1; base: budget 13005 s, ran 5762.4 s, rc 1]; scripts/mc_f86_build_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 12.1 s, rc 1; base: budget 900 s, ran 9.4 s, rc 1]; scripts/mc_f86_order_retirement.py (RED at base and head; CL-511) [head: budget 900 s, ran 5.9 s, rc 1; base: budget 900 s, ran 5.3 s, rc 1]; scripts/mc_f93_fx_conversion.py (RED at base and head; CL-586) [head: budget 900 s, ran 17.2 s, rc 1; base: budget 900 s, ran 14.6 s, rc 1]; scripts/mc_register_row_shape.py (RED at base and head; CL-509) [head: budget 900 s, ran 1.4 s, rc 1; base: budget 900 s, ran 1.2 s, rc 1]; scripts/mc_spawn_provenance.py (RED at base and head; CL-512) [head: budget 900 s, ran 0.3 s, rc 1; base: budget 900 s, ran 0.2 s, rc 1]; 8 commit(s) set aside for their own close: F152-METHOD-SKILL, F154-SESSION-ROUTING-LINES
+CLOSED F153-BROKER-BAR-CUTOVER (A6, 2026-11-12); the nightly re-verifies it

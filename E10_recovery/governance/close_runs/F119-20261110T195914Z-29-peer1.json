@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_46_7_not_satisfiable.py::test_no_module_computes_a_precision_or_recall_figure` reads red since code commit 19007f0196 by adaptive-apex-oneclick-prod-3d (F149-AGENT-ROLE-REGISTRY)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F119-S28-RELEASE-FLOW close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit 19007f0196 of adaptive-apex-oneclick-prod-3d (F149-AGENT-ROLE-REGISTRY); refined from the selected commit 4130af0e3a over 12 unselected commits; probes 47:red, 47:unlinked red, 0:green, 23:green, 35:green, 41:red, 38:green, 39:red, 38:green, 39:red, refine 6:green, refine 9:green, refine 10:green, refine 11:red, refine 10:green, refine 11:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F149-AGENT-ROLE-REGISTRY"
+}

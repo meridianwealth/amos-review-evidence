@@ -1,0 +1,160 @@
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-10-29: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-10-30: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-10-31: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-01: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-02: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-03: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-04: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-05: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-06: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-07: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-08: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-09: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-10: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-11: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-12: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-13: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-14: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-15: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-16: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "OK",
+ "severity": null,
+ "why": "2026-11-17: copy verified; pushes matched"
+}
+{
+ "state": "OK",
+ "severity": null,
+ "why": "2026-11-18: copy verified; pushes matched"
+}
+{
+ "state": "OK",
+ "severity": null,
+ "why": "2026-11-19: copy verified; pushes matched"
+}
+{
+ "state": "OK",
+ "severity": null,
+ "why": "2026-11-20: copy verified; pushes matched"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-21: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-22: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-23: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-24: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-25: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-26: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-27: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-28: a secret pattern in the outgoing range; nothing was pushed"
+}
+{
+ "state": "REFUSED",
+ "severity": "RED",
+ "why": "2026-11-29: a secret pattern in the outgoing range; nothing was pushed"
+}

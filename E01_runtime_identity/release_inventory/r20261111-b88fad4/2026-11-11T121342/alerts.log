@@ -1,0 +1,1 @@
+2026-11-11T12:21:23 {"activity": "sent", "candidates": 38, "commands": 0, "decisions": {"hold": 34, "resolved": 2, "send": 4}, "diagnostics": 1, "digest": null, "failed": 0, "pipe_red": false, "register_snapshot": {"cost-and-paper-build-order.md": "unchanged", "m14-stage1-items.md": "unchanged", "open-items.md": "unchanged", "retired-items.md": "unchanged"}, "sent": 4}

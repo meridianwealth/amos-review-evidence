@@ -1,0 +1,11 @@
+  phase: verify started 2026-11-20T03:13:31Z
+  phase: verify finished 2026-11-20T03:54:49Z
+HANDOFF CHECK F120-NIGHTLY-OVER-ITS-LIMIT (session A6, HEAD a323b93c): FAIL
+  ok  R  every row folded
+  ok  B  board DONE
+  BAD T  1 failing test(s) of this cluster's selection: tests/test_f199_stepping_view.py::test_census_no_production_engine_steps_a_rule_unviewed [red at HEAD and in the live tree] - AssertionError: assert ['scripts/rep...ed_row.py:76'] == []; red only in the live tree (green at HEAD, another session's uncommitted lines): ['tests/test_f21_ninth_fold.py::test_cl533_an_unguarded_script_is_compiled_never_run', 'tests/test_health_nightly_smoke.py::test_the_real_nightly_runs_clean_in_an_estate_copy']
+  ok  A  addendum 1242, 7 cited commit(s) at HEAD
+  ok  L  2 line(s), each tagged
+  ok  H  report received 2026-11-16
+  BAD G  NOT RUN: T already failed, so the close cannot pass; G runs when every other check passes
+  phase: red cause started 2026-11-20T03:54:49Z

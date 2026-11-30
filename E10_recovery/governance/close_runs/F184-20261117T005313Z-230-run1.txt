@@ -1,0 +1,15 @@
+  phase: verify started 2026-11-23T07:32:04Z
+  phase: T started 2026-11-23T07:32:21Z
+  phase: T finished 2026-11-23T08:08:05Z
+  phase: verify finished 2026-11-23T08:08:05Z
+HANDOFF CHECK F184-FORWARD-EXPECTATION-BASIS (session A6, HEAD 2b0dafe9): FAIL
+  BAD R  open row(s) ['CL-978']
+  BAD B  the board does not read the cluster DONE
+  ok  T  273 file(s): 4471 passed, 1 skipped in 2126.40s (0:35:26)
+  ok  A  addendum 1301, 10 cited commit(s) at HEAD
+  BAD L  the addendum carries no LEFTOVERS block (addendum 700)
+  ok  H  report received 2026-11-18
+  BAD G  NOT RUN: R, B, L already failed, so the close cannot pass; G runs when every other check passes
+  phase: red cause started 2026-11-23T08:08:05Z
+  phase: red cause finished 2026-11-23T08:08:05Z
+NOT CLOSED: F184-FORWARD-EXPECTATION-BASIS stays OPEN to A6 — finish what is listed above

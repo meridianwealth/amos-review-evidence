@@ -1,0 +1,13 @@
+{
+ "fault": "**[GOVERNANCE]** `tests/test_cl351_cache_pair_journal.py::test_no_standing_loop_reads_the_cache_with_a_plain_open` reads red since code commit bd42c7ade3 by A10 (F172-CLEAR-PER-CLUSTER)",
+ "where": "`<decide: the module the fix changes>`",
+ "today": "The F96-SUITE-WRITES-REPO-CACHE close read it red and could not close; its own work does not cause it",
+ "evidence": "located by the close's culprit finding (adaptive_apex/governance/red_cause.py): turned red by code commit bd42c7ade3 of A10 (F172-CLEAR-PER-CLUSTER); refined from the selected commit 4016f1665d over 32 unselected commits; probes 165:red, 165:unlinked red, 0:green, 82:green, 123:green, 144:red, 133:green, 138:red, 135:green, 136:green, 137:green, 137:green, 138:red, refine 16:green, refine 24:red, refine 20:red, refine 18:red, refine 17:red, refine 16:green, refine 17:red",
+ "why": "<decide>",
+ "owner": "eng",
+ "needs_ruling": "no",
+ "fault_class": "<decide>",
+ "class_comment": "<decide>",
+ "owner_module": "<decide>",
+ "cluster": "F172-CLEAR-PER-CLUSTER"
+}

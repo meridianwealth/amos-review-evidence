@@ -1,0 +1,4 @@
+{"fetched_on": "2026-09-18", "fund": "SPUS", "url": "https://www.sp-funds.com/wp-content/uploads/data/TidalFG_Holdings_SPUS.csv", "status": "OK", "holdings_dated": "2026-09-18", "securities": 219, "wrote": "catalogue_spus.json"}
+{"fetched_on": "2026-09-18", "fund": "SPWO", "url": "https://www.sp-funds.com/wp-content/uploads/data/TidalFG_Holdings_SPWO.csv", "status": "OK", "holdings_dated": "2026-09-18", "securities": 379, "wrote": "catalogue_certified_spwo.json"}
+{"fetched_on": "2026-09-18", "fund": "ISUS", "url": "https://www.ishares.com/uk/individual/en/products/251399/ishares-msci-usa-islamic-ucits-etf/1478358465952.ajax?fileType=csv", "status": "DECLARED_GAP", "why": "HTTP 500 (2026-09-18, with and without Accept-Encoding)"}
+{"fetched_on": "2026-09-18", "fund": "HLAL", "url": "https://www.wahedinvest.com/hlal", "status": "DECLARED_GAP", "why": "HTTP 403 (2026-09-18); funds.wahed.com does not resolve"}
