@@ -102,3 +102,12 @@ AMOS uses the **Client Portal Gateway** (REST, `https://127.0.0.1:5000`), not TW
 5. **Sandbox:** carry out the pending OS-level isolation action.
 
 Engineering items that need no ruling to start: the IBKR down-alert going silent after two pages; the stale vendor-plan comment; a WebSocket client with reconnect (only if live strategies need it); re-running the IBKR quote, commission and fee measurements now that the gateway is up.
+
+---
+
+## Dated correction, 2026-11-30 (found by R02's independent verification pass)
+
+- **I4 and I7: the "0700.HK" sample was not HKEX.** The IBKR quote sample of 2026-10-20 used contract 823072172, taken from a Frankfurt (FWB) search. It measured the Frankfurt listing of the share, not the HKEX line. I4's "0700.HK delayed" and I7's "HKEX contracts were resolved" therefore do not describe HKEX. **No valid HKEX sample exists.**
+- **The same sampler's "XAUUSD.FOREX" row used contract 58430358, an OTC stock, not spot gold.** No valid IBKR gold quote has been sampled.
+- The source is the `conid_source` field of the 2026-10-20 rows in `data/health/ibkr_quote_spreads.jsonl`.
+- SPY, AMD, SGLN.LSE and EURUSD are unaffected.
